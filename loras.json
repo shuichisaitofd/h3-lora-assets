@@ -1,6 +1,6 @@
 {
   "release": "h3-loras-v1",
-  "updated": "2026-11-23",
+  "updated": "2026-12-02",
   "loras": [
     {
       "filename": "BJ_v3.safetensors",
@@ -1295,6 +1295,41 @@
         "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md (README, TenStrip)"
       ],
       "civitai_url": null,
+      "source_verified": true
+    },
+    {
+      "filename": "PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors",
+      "sha256": "bcc0f764971a4c790d156d303547e3827b44eb8f6c74bc55062d051f827319a4",
+      "size": 9741720,
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors",
+      "name": "PornMaster MMH3 Fast Motion Slider V1",
+      "author": "iamddtla",
+      "source_url": "https://civarchive.com/models/2948513?modelVersionId=3339145",
+      "base_model": "MiniMax H3",
+      "triggers": [
+        "the person moves at fast speed, performing the action quickly and energetically. fast motion.",
+        "the person moves at slow speed, performing the action slowly and deliberately. slow motion."
+      ],
+      "strength": {
+        "recommended": null,
+        "range": [
+          -5,
+          5
+        ],
+        "source": "version description (Civitai / CivArchive)。±5超は速すぎ／遅すぎ。推奨の単一値は配布元に記載なし",
+        "sample_metadata_weights": null
+      },
+      "usage": "動きの速さスライダーLoRA（PornMaster MMH3 Fast Motion Slider V1、作者 iamddtla）。H3 に内蔵の fast / slow motion をより極端にするもので、新しい概念は追加しない。LoRA強度のプラスで動作が速く、マイナスで遅くなる。作者の範囲は +5〜−5（±5を超えると速すぎ／遅すぎになる）。トリガー語は不要（作者）。任意で、プラス強度のとき 'the person moves at fast speed, performing the action quickly and energetically. fast motion.'、マイナス強度のとき 'the person moves at slow speed, performing the action slowly and deliberately. slow motion.' を入れられる。強度を変える場合は全編に効く（動画の途中だけ変えるのは不可。作者は分割生成を推奨）。同作者に V2（範囲 +10〜−10、ファイルが小さく背景への影響を減らした版、別ハッシュ）があるが、本リリースのファイルは V1（SHA256一致）。サンプル動画にプロンプトメタデータは無く、プロンプト例は作者のトリガー文のみ。既存の H3_speed_slider_1.1（FrogOnStilts）とは別の作者のスライダー。",
+      "prompt_examples": [
+        "the person moves at fast speed, performing the action quickly and energetically. fast motion.",
+        "the person moves at slow speed, performing the action slowly and deliberately. slow motion."
+      ],
+      "trigger_required": false,
+      "fire_hint": "トリガー不要。強度の符号で速度を指定（＋で速く、−で遅く、範囲 ±5）。任意でトリガー文を添える",
+      "example_sources": [
+        "https://civarchive.com/models/2948513?modelVersionId=3339145 (version description のトリガー文。サンプル画像74件にプロンプトメタデータなし、modelVersionId=3339145)"
+      ],
+      "civitai_url": "https://civitai.com/models/2948513?modelVersionId=3339145",
       "source_verified": true
     }
   ]
