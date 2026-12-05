@@ -1,6 +1,6 @@
 {
   "release": "h3-loras-v1",
-  "updated": "2026-12-02",
+  "updated": "2026-12-05",
   "loras": [
     {
       "filename": "BJ_v3.safetensors",
@@ -1330,6 +1330,56 @@
         "https://civarchive.com/models/2948513?modelVersionId=3339145 (version description のトリガー文。サンプル画像74件にプロンプトメタデータなし、modelVersionId=3339145)"
       ],
       "civitai_url": "https://civitai.com/models/2948513?modelVersionId=3339145",
+      "source_verified": true
+    },
+    {
+      "filename": "h3_base_dildo_v1.0_9250.safetensors",
+      "sha256": "7225366303616fb9cd432c3e3d2fcca7878cc4768c6fb1f6d0131e2f47939051",
+      "size": 155110304,
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/h3_base_dildo_v1.0_9250.safetensors",
+      "name": "v1.0-H3 Solo Dildo",
+      "author": "Generation3dX",
+      "source_url": "https://civitai.com/models/1707303?modelVersionId=3378450",
+      "base_model": "MiniMax H3",
+      "triggers": [],
+      "strength": {
+        "recommended": 1.0,
+        "range": null,
+        "source": "model page (Civitai)。作者『全テスト・作例で強度1.0を使用。他の強度は効果が変わる可能性があるので実験を』",
+        "sample_metadata_weights": null
+      },
+      "usage": "ディルドが膣に出入りする動きを出すLoRA（Solo Dildo の MiniMax H3 版 v1.0、作者 Generation3dX）。H3ベース(Int8 convrot)に ai-toolkit で学習。ステップ0–3000: 仰向けでおもちゃを挿入した実写の女性31本(5秒)、3000–6000: 横向き(後ろから)24本、6000–9250: 吸盤ディルドの上で上下に跳ねる48本。作者は TenStrip の 10ErosMax との併用を強く推奨（H3ベースでも使えるが、H3は陰唇・膣の広がりをほぼ理解しておらずLoRAだけでは補えない。10Eros単体ではこの動作が苦手で、10Eros＋本LoRAが最良）。FL2VA と Ref2VA の両方で動作（10Erosはハイブリッド）。2人が映るカットはH3では緻密な構造のプロンプトが必要（作者の作例を参照）。同じモデルページに LTX 版・Wan2.2 版もあるが別ファイル（本ファイルは H3 版 v1.0、9250ステップ）。H3版に trainedWords は無い。サンプル動画にプロンプトのメタデータは無い。",
+      "prompt_examples": [],
+      "trigger_required": null,
+      "fire_hint": "トリガー語の記載なし（H3版に trainedWords なし）。ディルドが膣に出入りする動作を自然文で書く。10ErosMax と併用、強度1.0",
+      "example_sources": [],
+      "civitai_url": "https://civitai.com/models/1707303?modelVersionId=3378450",
+      "source_verified": true
+    },
+    {
+      "filename": "MM-H3.2520-.2520Dildo.2520Ride.safetensors",
+      "sha256": "99e00ccfe03e0e1da34def7509c88a998d68b1bec033e3d80dc24457b98eee8a",
+      "size": 155110296,
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/MM-H3.2520-.2520Dildo.2520Ride.safetensors",
+      "name": "Dildo Ride Minimax H3",
+      "author": "kermitfrog1202",
+      "source_url": "https://civarchive.com/models/3000176?modelVersionId=3403118",
+      "base_model": "MiniMax H3",
+      "triggers": [
+        "She rides a dildo, moving her body up and down as the dildo slides in and out of her vagina."
+      ],
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "source": null,
+        "sample_metadata_weights": null
+      },
+      "usage": "女性がディルドにまたがり、体を上下させてディルドが膣に出入りする動作のLoRA（作者 kermitfrog1202）。作者記載のトリガー文を書き、視点は 'viewed from the front' / 'viewed from behind' / 'viewed from a high angle' / 'viewed from a low angle' のいずれかを加えて指定する。作者は自作の Free Pussy LoRA との併用を推奨。利用者コメント: Ref2V でも動く（強度は下げた方がよい。ディルド等の物体を参照画像に足せる）。推奨強度は配布元に記載なし。サンプルにプロンプトのメタデータは無い。元作者はCivitaiでBAN済みで、CivArchive経由で確認（SHA256一致）。",
+      "prompt_examples": [],
+      "trigger_required": true,
+      "fire_hint": "作者記載のトリガー文をそのまま書き、視点（front / behind / high angle / low angle）を追加",
+      "example_sources": [],
+      "civitai_url": "https://civitai.com/models/3000176?modelVersionId=3403118",
       "source_verified": true
     }
   ]

@@ -1,0 +1,2897 @@
+{
+  "updated": "2026-12-05",
+  "description": "MiniMax H3 用LoRAの説明書（機械可読版）。各LoRAについて、説明・使い方・トリガーと発火条件・作者推奨の強さ・作者と配布元のURL・プロンプト例・内容が重なる他のLoRAをまとめている。group: personal=このリリース（h3-loras-v1）向けに集めた個人LoRA40本、tenstrip_eros=TenStripさんの Eros / Sulphur3 専用 MLP パッチLoRA一式21本（Hugging Face: TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches）。tenstrip_eros は Eros / Sulphur3 系のマージ・調整モデル専用で、通常のMiniMax H3本体に重ねる用途ではない（モデルカードより）。そのうちリリースにあるのは8本（Eros_*.safetensors）。filename: 対象Aはリリース上の実際のファイル名（APIの値）、リリースにないものは確認できたファイル名。tenstrip_eros は HF Files の表記。display_name は依頼時の表記。sha256は配布元またはAPIの値で、分かるものだけ。確度の定義: 確実=ハッシュ一致など、ファイルと出典ページの対応が確認できたもの。推定=名前や作者シリーズで出典ページを特定したが、ハッシュ照合はできていないもの（説明の中身は出典ページから取る）。不明=根拠なし。trigger.required: true=必須、false=不要、null=配布元に記載なし。strength は配布元（作者）に書かれている値だけで、サンプル動画のメタデータにある値は note に参考として記す。null は配布元に記載なし。作者の author_url は、Civitai のプロフィール（API で実在を確認）、または Hugging Face のユーザーページ。kermitfrog1202 は Civitai で BAN 済みのため CivArchive のプロフィール、CxyGodKiss は公式の HF ページ。tenstrip_eros の original_authors が元LoRAの作者、converter が変換者（TenStrip）。official_url は配布元、original_url は元LoRAのページ。overlaps は内容が重なるLoRAの一覧。件数: 全61本（確実57／推定3／不明1）。",
+  "loras": [
+    {
+      "group": "personal",
+      "filename": "BJ_v3.safetensors",
+      "display_name": "BJ_v3",
+      "in_release": true,
+      "sha256": "fbb93a67b429c79145c95598e9ac38388ad49d6df1c09c96cf989cce99277d53",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/BJ_v3.safetensors",
+      "name": "MM-H3 - Blowjob v3",
+      "description": "フェラ（口淫）の動作を出すLoRA。T2V学習だがRef2Vでも動く報告あり。強度1.0が作者の目安。",
+      "usage": "フェラ(口淫)動作LoRA。トリガー bl0w_j0b 必須（元ページ記載）。強度1.0。サンプルはT2Vだが Ref2Vでも動作報告あり。元作者 kermitfrog1202 はBAN済、CivArchive経由で確認。",
+      "trigger": {
+        "words": [
+          "bl0w_j0b"
+        ],
+        "required": true,
+        "condition": "プロンプトに bl0w_j0b を入れ、フェラの動作を記述"
+      },
+      "strength": {
+        "recommended": 1.0,
+        "range": null,
+        "note": "1.0。出典: model page (CivArchive)。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.3, 0.65, 0.7, 0.75, 1"
+      },
+      "author": "kermitfrog1202 (original; account banned). Civitai repost by ronaldgobine73 (deleted)",
+      "author_url": "https://civarchive.com/users/kermitfrog1202",
+      "official_url": "https://civarchive.com/models/2845331?modelVersionId=3285598",
+      "source_urls": [
+        "https://civarchive.com/models/2845331?modelVersionId=3285598",
+        "https://civitai.com/models/2845331?modelVersionId=3285598",
+        "https://civitai.com/images/144128234",
+        "https://civitai.com/images/141635977"
+      ],
+      "prompt_examples": [
+        "subject_definitions:\n<Subject 1> is the woman whose face, eyes, nose, mouth, and hairline come from <Picture 4> and whose body, breasts, and red triangle bikini come from <Picture 1>: oval face, wide-set green-hazel eyes, natural unpierced nose, full lips, long sunlit wavy chestnut-brown hair with wet strands on her cheeks, fair skin, large breasts in a tiny red triangle bikini top and red side-tie bottoms. bl0w_j0b giver. She kneels on all fours on the terrace floor and works him aggressive and eager: fast hungry bobs, a sharp pull-off, then she lunges back onto the cock. Every time her lips travel on the shaft they smear the saliva already on it and leave a fresh clear-milky coat on the skin they pass. Head angle, bob, pull-off, spit-string, lunge-back-in, and take follow the kneeling woman in <Video 1>. Head-to-cock scale follows <Picture 5>. Her voice is generated to match her vocal timing in <Video 1>: the wet plop and short cry when the cock leaves her mouth.\n<Subject 2> is the man whose hairy lower belly, dense dark pubic hair, hairy thighs, and thick veined erect cock come from <Picture 2>. Length-to-thickness stays the <Picture 2> ratio. Overall size is the <Picture 5> scale versus <Subject 1>'s head. Bare from the waist down. High-angle body-cam and the later hand-on-shaft follow the man in <Video 1>. A thick clear-milky saliva glaze already coats the glans and upper shaft.\n<Subject 3> is the terrace from <Picture 3>: terracotta tile floor, patterned kilim, white st …(truncated; full prompt at source)",
+        "A point-of-view shot looking down at a person with vibrant, messy blue hair and a white t-shirt, on their knees in a dimly lit room with a black pillow nearby. At first they are focused downward on the oral sex, their hands gripping the man's penis. Then they slowly lift their head, their gaze meeting the camera lens and starts to suck on the ip of their penis in a  bl0w_j0b. Finally they look up and smile, a slow blink and a tilt of the head conveying amusement. The frame never moves. The lighting is soft and natural, coming from the side. Audio: the sound of shallow breathing, the rustle of her white t-shirt, and the quiet ambient noise of the room. Sloppy blowjob sounds."
+      ],
+      "overlaps_with": [
+        "throatfuck_e995_r11.safetensors",
+        "deepthroat_v02.safetensors",
+        "Deepthroat_Ultimate_v1.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "deepthroat_v02.safetensors",
+      "display_name": "deepthroat_v02",
+      "in_release": true,
+      "sha256": "1fd239662f6290255b0bb3a220764fb53aab2859378f7fd3024030c1e1991cb2",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/deepthroat_v02.safetensors",
+      "name": "Daring's Deepthroat H3/LTX2.3 (MiniMax H3 FL2VA v0.2)",
+      "description": "映像と音声を同時に作るディープスロート用。15秒まで動作が続き、MMF/FFMにも対応する。",
+      "usage": "映像+音声同時生成のディープスロートLoRA（FL2VA v0.2）。トリガー語なし（配布元に記載なし）。'maintain eye contact' が有効フレーズ。15秒まで動作維持。MMF/FFM対応。音量は小さめ（後で正規化）。シード差が大きいので書き直す前にリロール推奨。推奨強度は配布元に記載なし。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "ディープスロート/フェラの動作を記述。'maintain eye contact' で目線固定"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.65, 0.9, 1"
+      },
+      "author": "daring_l",
+      "author_url": "https://civitai.com/user/daring_l",
+      "official_url": "https://civitai.com/models/2476698?modelVersionId=3226989",
+      "source_urls": [
+        "https://civarchive.com/models/2476698?modelVersionId=3226989",
+        "https://civitai.com/models/2476698?modelVersionId=3226989",
+        "https://civitai.com/images/140145548"
+      ],
+      "prompt_examples": [
+        "[source image: https://civitai.red/images/139560484]\n\n<Picture 1> (from [Shot 1]) aligns with the 00:00.000-second mark of the target video.\n\nintegrated_multimodal_description:\n\n[Shot 1] Live-action, cinematic, a medium close-up frames a young woman and a young man. The man is loudly moaning with pleasure, rhythmically thrusting his hips up and down, inserting and withdrawing the penis from her mouth while holding her head with both hands forcing her to deepthroat. The wet sounds of sucking and penis sliding her mouth are prominent. His groin and scrotum are thickly covered in semen, as is her face, while she maintains eye contact with someone away the frame. The man says, while keeps holding her head and moaning, \"Yeah, babe, you throat is magnificent... I know, it's third time in a row... Oh! But I just can't get enough, let's do it just once more!\" and as he utters the last word, he begins rapidly thrusting his hips up and down, deeply inserting and withdrawing the penis from her mouth like a jackhammer while holding her head with both hands, causing his groin to smash against the woman's mouth with a wet smacking sound. Such speed up causing woman's eyes widen sharply in shock before she closes them and frowns, expressing discomfort. The rest of the video man keeps thrusting his hips rapidly sliding his shaft deep inside her mouth simultaneously bobbing her head vertically with both hands to increase deepness of penetration and continuously smashing his groin against woma …(truncated; full prompt at source)"
+      ],
+      "overlaps_with": [
+        "throatfuck_e995_r11.safetensors",
+        "BJ_v3.safetensors",
+        "Deepthroat_Ultimate_v1.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Finger_BEAN_v1.safetensors",
+      "display_name": "Finger_BEAN_v1",
+      "in_release": true,
+      "sha256": "914e3ecb0b515ad1a40c0185a8d23a34f87a1ced370db8bfb0ed3b5845dbf0a2",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Finger_BEAN_v1.safetensors",
+      "name": "BEANFLK — Masturbation & Finger Insertion + Audio (H3)",
+      "description": "指を挿入する女性オナニーを音声付きで出す。手が触れていない最初のフレームからでも始められる。",
+      "usage": "指挿入オナニー（音声付き）。トリガー BEANFLK を全大文字で先頭に置く（必須）。H3では0.40で挿入が発火（サンプルメタデータでは0.7使用例も）。手が触れていない初期フレームからでも動作開始可。",
+      "trigger": {
+        "words": [
+          "BEANFLK"
+        ],
+        "required": true,
+        "condition": "プロンプト先頭に BEANFLK（大文字）→場面→SHOTごとに指の挿入動作"
+      },
+      "strength": {
+        "recommended": 0.4,
+        "range": null,
+        "note": "0.4（H3で挿入が発火する値）。出典: model page。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.3, 0.35, 0.4, 0.7, 1"
+      },
+      "author": "LORAGEEK",
+      "author_url": "https://civitai.com/user/LORAGEEK",
+      "official_url": "https://civitai.com/models/2829335?modelVersionId=3267091",
+      "source_urls": [
+        "https://civarchive.com/models/2829335?modelVersionId=3267091",
+        "https://civitai.com/models/2829335?modelVersionId=3267091",
+        "https://civitai.com/images/140840780",
+        "https://civitai.com/images/140884710"
+      ],
+      "prompt_examples": [
+        "BEANFLK. A woman in a red velvet dress sits back on a bar stool in a dim bar, legs spread wide, breasts bare, bottles and warm lights behind her.\n\nSHOT 1: She slides two fingers between her labia and pushes them in deep, her knuckles pressing against her, hips rolling up to meet her hand. Her free hand grips the back of the stool.\n\nSHOT 2: She fucks herself with those two fingers, fast and wet, her hips rising and falling against her hand.\n\nSHOT 3: She bucks hard as she cums, her pussy clenching around her fingers in waves, her head tipping back.\n\nSHOT 4: She draws her fingers out slowly, glistening wet, thin clear strands stretching back to her pussy.\n\nSounds: wet sounds of her pussy, moaning and gasping breath, the low murmur of the bar behind her.",
+        "BEANFLK. Extreme close-up of a pale woman's vulva filling the frame, natural dark pubic hair and small pink inner labia, her hand resting over her mound from above in soft daylight.\n\nSHOT 1: She dips her fingers in to gather some lubrication from her wet pussy. She pulls them out glistening wet. Her index fingertip settles on her clit and circles it slowly. Her other fingers stay resting flat on her mound, her hand steady, only that one fingertip moving.\n\nSHOT 2: Her index fingertip circles her clit faster now, tight quick circles over and over, her other fingers still resting flat on her mound, her wetness starting to glisten on her labia.\n\nSHOT 3: She rubs her clit and labia with that same index fingertip in fast tight circles again and again, her hips rocking up against it, her other fingers still flat on her mound.\n\nSHOT 4: She cums, her vulva clenching and contracting in waves while her index fingertip keeps circling her clit, her hips pressing up hard.\n\nSounds: soft rubbing sounds, moaning and gasping breath."
+      ],
+      "overlaps_with": [
+        "Finger_Insert_3323149.safetensors",
+        "MM-H3.-.Fingering.v4.safetensors",
+        "Orgasm_Masturbate_v1.4.safetensors",
+        "Panties_v1.safetensors",
+        "Squirt_HM_v2.safetensors.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "HMCumshot_V2.safetensors",
+      "display_name": "HMCumshot_V2",
+      "in_release": true,
+      "sha256": "d2fa3bc9a5303db16099179d1e1f3897caadb93e7168f3402f440a18746ee788",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/HMCumshot_V2.safetensors",
+      "name": "HMCumshot - Cumshot LoRA for MiniMax H3 V2",
+      "description": "射精シーン用のアクションLoRAのV2。学習データを増やし対応する体位が増えた。女性視点は弱い。",
+      "usage": "射精シーン用アクションLoRA（V2）。データセット拡大で対応ポジションが増えた。トレーニング方針はv1と同じ。Female POV（女性視点）は弱い（ときどき効く）。trainedWords は cumshot だが作者V2サンプルには含まれず、射精の自然文記述で発火。推奨強度は配布元に記載なし（サンプルにも強度メタデータなし）。",
+      "trigger": {
+        "words": [
+          "cumshot"
+        ],
+        "required": false,
+        "condition": "射精の瞬間・精液の量/質感・着地点・体位を平易な直接表現で詳しく書く（cumshot は任意。Female POVは避ける）"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし。出典: 配布元に記載なし（V2。モデルページの0.7/R2V 0.9はv1.0の推奨設定）"
+      },
+      "author": "HearmemanAI",
+      "author_url": "https://civitai.com/user/HearmemanAI",
+      "official_url": "https://civitai.com/models/2857340?modelVersionId=3441237",
+      "source_urls": [
+        "https://civarchive.com/models/2857340?modelVersionId=3441237",
+        "https://civitai.com/models/2857340?modelVersionId=3441237",
+        "https://civitai.com/images/147423994",
+        "https://civitai.com/images/147425235"
+      ],
+      "prompt_examples": [
+        "integrated_multimodal_description: [Shot 1] She lies on her back on her bed, arms raised, stroking two thick, veiny erect cocks, one in each small fist, pumping fast twice a second, while two more men kneel lower beside her waist stroking themselves over her body. OVERHEAD, FIXED CAM, LOW-FI: dim, murky, low-quality webcam-style footage from about 1.5 meters, slightly off-center and tilted. Heavy noise crawls in the shadows, the blacks are crushed, the colors are muddy, the image is blocky and compressed, and the focus is soft. A bold cursive hot-pink watermark reading \"CumQueens\" sits in the bottom-left corner. One dim warm bedside lamp shines from off frame left and a cold blue laptop glow comes from the right. A 24-year-old white woman with a petite, slim adult frame, about 150 cm tall: a narrow waist, flared hips and perky natural breasts with pink nipples. She has long, messy chestnut-brown hair, smudged eyeliner, flushed tanned skin with a sweat sheen, a pink lace bra pulled down and fishnet thigh-highs. Her shaved armpits are exposed. Four large naked men around 28 kneel around her on tangled grey sheets, two by her head and two by her waist, cropped at the frame edges. At 00:00 she looks up into the camera, giggles, and says (S1, breathy and playful): <d>[English] <laughs> Oh my god... <pause> all of you?</d> At 00:03 the lower-left man spurts: a long, thick, pearly-white rope across her stomach and a creamy glob that pools in her navel. At 00:04 the left cock in her fist jerks, ropes slap her armpit and breast, and a slick, translucent string dribbles off the tip. At 00:06 the lower-right man splatters her breasts in sticky droplets and a heavy rope across her nipple. At 00:07 the right cock in her fist fires: a long rope across her nose, a dense spurt onto her lips and tongue, and a thick ooze onto her chin. Glossy strands web her lips and stringy drips stretch off her chin. She flinches at each one, giggling harder, then bursts into breathless laughter, with cum stringing between her fingers. It ends on her wink, laughing and covered.\n\noverall_soundscape: Thin, hissy, compressed audio. Overlapping wet stroking close to the mic from 00:00. Four male groans at 00:03, 00:04, 00:06 and 00:07, mid-distance, each followed by wet splats. Her giggles rise after each one, with full laughter from 00:08. Sticky finger sounds and bedspring creaks.\n\nnon_diegetic_music: N/A",
+        "integrated_multimodal_description: [Shot 1] FIRST-PERSON POV + HARSH FLASH: handheld wide footage from his chest looking straight down between his thighs, framed tight. A small, hard white flash pool blasts her pussy, inner thighs and his glans, and the edges fall into grainy, underexposed shadow on a floral-print sheet. His thick, veiny, circumcised cock in his right fist rises from the bottom center, huge and foreshortened, its swollen pink head shiny. Just past it, a 24-year-old white woman lies on her back with her legs spread wide, her pale inner thighs flushed red. Her shaved pussy is puffy, with swollen pink inner lips glistening wet. Her left hand, with short lilac nails, rubs her clit in fast circles at about three per second, and her thighs twitch. She moans (S1, off-screen, breathy and needy, 00:02.0–00:04.0): <d>[English] <pants> Right there... <pause> <softer>cum all over it.</softer></d> At 00:05 his cock throbs and seven heavy spurts of semen erupt. The cum is thick, opaque milky-white at the core of each rope, thinning to translucent, watery-clear edges, with a glossy wet shine that flares in the flash. Spurt one is a long, dense rope that slaps across her clit and belly. Spurt two floods her spread lips. Spurts three and four are stringy and elastic, webbing between her fingers. Spurts five through seven pump out gelatinous, clumpy globs that pile up on her mound. A huge pool of white semen with clear, runny edges sags down between her lips and drips in slow, viscous streams toward her ass. Sticky strands stretch and snap as she keeps rubbing it in. The shot holds on the drenched mess.\n\noverall_soundscape: Fast, wet clicking from her rubbing, his stroking slick, her rising moans, a deep groan at 00:05, seven wet splats, thick, sticky squelching, then her shaky exhale.\n\nnon_diegetic_music: N/A"
+      ],
+      "overlaps_with": [
+        "cum_merge_e995_r8.safetensors",
+        "Cumshot_HM_v1.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Motion_FL2VA_v2.safetensors",
+      "display_name": "Motion_FL2VA_v2",
+      "in_release": true,
+      "sha256": "f6a6897162b921d2b74abe1fdebcd80c8189147e70e0e0738200756c250336c3",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Motion_FL2VA_v2.safetensors",
+      "name": "Faster! Harder! Shake Harder! | H3 Motion Booster V0.2",
+      "description": "動きを速く強くするモーションブースター（実写版V0.2）。リズム・接触・反動・音を強める。",
+      "usage": "H3 Motion Booster V2（V0.2, 実写版）。トリガー dynv2。推奨0.6–0.8（開始0.7）。I2V推奨：正しいポーズの参照画像から、動きの方向・リズム・接触・反動・音を記述。音声対応（喘ぎは overall_soundscape でなくアクション内のセリフとして書くと口が動く）。",
+      "trigger": {
+        "words": [
+          "dynv2"
+        ],
+        "required": true,
+        "condition": "dynv2 を入れ、動きの方向・リズム・接触・反動を具体的に記述（I2V推奨）"
+      },
+      "strength": {
+        "recommended": 0.7,
+        "range": "0.6〜0.8",
+        "note": "0.6〜0.8（開始0.7）。出典: model page。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.35, 0.5, 0.95, 1"
+      },
+      "author": "FourBunny",
+      "author_url": "https://civitai.com/user/FourBunny",
+      "official_url": "https://civitai.com/models/2840146?modelVersionId=3228867",
+      "source_urls": [
+        "https://civarchive.com/models/2840146?modelVersionId=3228867",
+        "https://civitai.com/models/2840146?modelVersionId=3228867",
+        "https://civitai.com/images/142181756"
+      ],
+      "prompt_examples": [
+        "dynv2. For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nsummary:\n[keyframe completion + reference generation] A 6-second high-speed explicit sex scene. The woman remains on top in a cowgirl position and drives continuous rapid vertical hip motion while being penetrated. Soft muffled moans throughout. Maximum speed from the first frame.\n\n\n画面里一个穿着女仆装的白色短发女孩。\n女孩被男人抱着以“全纳尔逊式”的性爱姿势与男人进行性爱。\n男人不断有力的将阴茎插进女孩的阴道里，女孩的身体和乳房随着男人的动作不断上下晃动。\n\ndetailed_description:\nThe target video is a continuous 6-second explicit sex scene at real-time speed with no slow motion.\n[Shot 1] The shot opens matching the reference pose: <Subject 1> is straddling <Subject 2> in a full nelson, looking down toward the camera. His cock is already fully inserted deep inside her anus and stays clearly penetrating her for the entire duration. From the very first frame she drives continuous rapid vertical hip lifts and drops with short aggressive strokes, minimal dwell time, and instant rebound. Maximum high-cadence rhythm is maintained without any build-up. Her bare breasts bounce and shake heavily with every impact. She lets out continuous soft muffled moans and breathy whimpers while keeping her eyes on the camera. The camera holds a low-angle full-body view looking up at her, clearly showing her face, bouncing breasts, and the rapid wet penetration through 00:6.000.\n\noverall_soundscape:\nDense rhythmic wet skin-on-skin impacts are tightly synchronized with …(truncated; full prompt at source)"
+      ],
+      "overlaps_with": [
+        "motion_booster_v2_mlp_e995_r8.safetensors",
+        "final_cut_e995_r6.safetensors",
+        "smooth_slowmotion_e995_r8.safetensors",
+        "Ending_Reaction_Booster.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Mystic_FL2VA_v4.safetensors",
+      "display_name": "Mystic_FL2VA_v4",
+      "in_release": true,
+      "sha256": "fc3e856d14c6c19557c888f48662d591e4794e281233ec0d987be5003068afba",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Mystic_FL2VA_v4.safetensors",
+      "name": "[MMH3] Mystic XXX v4.0",
+      "description": "リアル系の汎用NSFW（v4.0、FL2VA）。特定の行為に限らずリアルな性描写全般を強める。",
+      "usage": "汎用リアル系NSFW（V4, FL2VA）。トリガー語なし。推奨開始1.0、低めも可。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー不要。性行為を自然文で詳細に記述"
+      },
+      "strength": {
+        "recommended": 1.0,
+        "range": "0.2〜1.0",
+        "note": "1.0から開始（0.2〜1.0）。出典: version page"
+      },
+      "author": "alcaitiff",
+      "author_url": "https://civitai.com/user/alcaitiff",
+      "official_url": "https://civitai.com/models/2856467?modelVersionId=3266628",
+      "source_urls": [
+        "https://civarchive.com/models/2856467?modelVersionId=3266628",
+        "https://civitai.com/models/2856467?modelVersionId=3266628",
+        "https://civitai.com/images/141054460"
+      ],
+      "prompt_examples": [
+        "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced. <Picture 1> aligns with 0.00-second mark. <Picture 2> aligns with 3.50-second mark.\n\nSmartphone homemade 1:1 vertical clip, 8 seconds, casual morning bedroom with bright natural window light flooding the room, no cinematic blur, no filters, raw phone-camera texture with slight digital noise and occasional micro-shake. At 0.00s the mobile camera is already in a tight side-profile close-up on the face of the 18-year-old police officer from <Picture 1>, her dark brown hair messy against the pillow, thick glossy white cum covering her forehead, both eyelids, the bridge of her nose, both cheeks, her slightly open mouth with a string of cum connecting upper and lower lip, more cum dripping from her chin onto her neck and the open dark-blue police shirt; a metal handcuff still locked around her raised right wrist. Camera executes a slow shaky Tracking Shot Left + small amplitude + medium speed, sliding left along her body while staying in tight close-up, revealing more thick white cum smeared across her collarbones, both bare breasts, and the soft skin of her stomach, the cum looking wet, viscous and slightly stringy under the bright morning light. At approximately 3.50s the camera reaches her lower abdomen and pelvis; she is wearing an extremely thin black dental-floss micro-thong that barely covers anything, the fabric already soaked and translucent with cum. <Picture 2> i …(truncated; full prompt at source)"
+      ],
+      "overlaps_with": [
+        "NSFWunlocked3_e995_r12.safetensors",
+        "final_cut_e995_r6.safetensors",
+        "MysticXXX_MMH3-V5.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Nipple_v2.safetensors",
+      "display_name": "Nipple_v2",
+      "in_release": true,
+      "sha256": "7c30c92178e01e33cfbc4684a7b3fb1b71368293443b2941a5b889db3fbd3b18",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Nipple_v2.safetensors",
+      "name": "Nipple Play - MiniMax H3 v2.0",
+      "description": "乳首を指先で弾く・つまむ動作を出す。吸う動作は不安定なので吸う系LoRAとの併用が推奨。",
+      "usage": "乳首を指先で弾く・つまむ。トリガー語なし。強度1.0（他は未検証、溶けたら下げる）。吸う動作は不安定→吸引系LoRAと併用。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "指先で乳首を弾く/つまむ/転がす動作を具体的に書く"
+      },
+      "strength": {
+        "recommended": 1.0,
+        "range": null,
+        "note": "1.0（崩れたら下げる）。出典: version page。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 1"
+      },
+      "author": "1and3run",
+      "author_url": "https://civitai.com/user/1and3run",
+      "official_url": "https://civitai.com/models/2888071?modelVersionId=3295051",
+      "source_urls": [
+        "https://civarchive.com/models/2888071?modelVersionId=3295051",
+        "https://civitai.com/models/2888071?modelVersionId=3295051",
+        "https://civitai.com/images/141767623"
+      ],
+      "prompt_examples": [
+        "integrated_multimodal_description:\nA beautiful woman with smooth flawless glowing skin and large perfectly shaped soft breasts is topless. She teases both nipples with only her index fingertips, one index fingertip on each nipple, flicking and lightly rubbing them. Both nipples are fully erect, firm and symmetrical, with smooth rounded tips and soft natural pink areolas. Soft natural lighting, medium close-up on her chest and index fingertips. Both nipples stay visible. The background stays the same as the first frame. Same room, same wall, same lighting.\n\noverall_soundscape:\nSoft breathing and quiet low moaning.\n\nnon_diegetic_music:\nNone."
+      ],
+      "overlaps_with": [
+        "breastplay_e995_r8.safetensors",
+        "slop_bounce_e995_r8.safetensors",
+        "lactation-minimax_h3-v1.e02850_rank6.safetensors",
+        "titfuck101_e995_r8.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Orgasm_Masturbate_v1.4.safetensors",
+      "display_name": "Orgasm_Masturbate_v1.4",
+      "in_release": true,
+      "sha256": "3216dedb116e8da8f343bde4551001dd39b2e84d2392af9766d6380ea24007c7",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Orgasm_Masturbate_v1.4.safetensors",
+      "name": "H3 Female Masturbation/Orgasmic Contractions v1.0",
+      "description": "女性オナニーと絶頂時の収縮を出す。電マ・マッサージガン・手を使った流れを順に書く。",
+      "usage": "女性オナニー＋絶頂時の収縮。trainedWordsの文を流れに沿って使う。収縮/肛門は出たり出なかったり。機械音対策に 'Background audio is her breathing and sighing only. No mechanical hum. No engine noise.' を追加。推奨強度は配布元に記載なし（サンプルメタデータで1.0）。",
+      "trigger": {
+        "words": [
+          "she is sitting with open legs while masturbating with a wand massager / massage gun / her hand",
+          "her pussy and anus to have strong orgasmic contractions visibly tightening and releasing rhythmically",
+          "She has an orgasm that causes her to ...",
+          "she falls back into a relaxed state, audibly catching her breath"
+        ],
+        "required": true,
+        "condition": "開脚で座りオナニー→ She has an orgasm that causes her pussy and anus to have strong orgasmic contractions... の流れで書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 1"
+      },
+      "author": "anonymist",
+      "author_url": "https://civitai.com/user/anonymist",
+      "official_url": "https://civitai.com/models/2926109?modelVersionId=3311155",
+      "source_urls": [
+        "https://civarchive.com/models/2926109?modelVersionId=3311155",
+        "https://civitai.com/models/2926109?modelVersionId=3311155",
+        "https://civitai.com/images/142294945"
+      ],
+      "prompt_examples": [
+        "s1, a mixed-race woman with curly hair and a slim build, leans back in a leather armchair in a dimly lit law office. She is nude from the waist down, topless, rubbing her clit vigorously with one hand. Her breathing is soft. She mutters, \"Just one more before I sign this settlement.\" Then her pace quickens. She repeats, \"oh shoot oh shoot oh shoot fuck fuck ugh.\" Her body tenses. She has an orgasm that causes her pussy and anus to have strong orgasmic contractions with muscles visibly tightening and releasing in tight pulses. Her head falls back, eyes squeezed shut, face contorted in ecstasy. She gasps, \"oh my god oh my god.\" Background is her soft breathing and gentle sighing only. No mechanical hum. No engine noise."
+      ],
+      "overlaps_with": [
+        "Finger_BEAN_v1.safetensors",
+        "Finger_Insert_3323149.safetensors",
+        "MM-H3.-.Fingering.v4.safetensors",
+        "Panties_v1.safetensors",
+        "Squirt_HM_v2.safetensors.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Panties_v1.safetensors",
+      "display_name": "Panties_v1",
+      "in_release": true,
+      "sha256": "f2bf0b4fc7d0ab6f3f91300b0a810dcd76e61f6e8fe39f7dbbd480245987447f",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Panties_v1.safetensors",
+      "name": "Hand in Panties Masturbation (Minimax H3)",
+      "description": "パンツの中に手を入れて女性器をこするオナニーの動作を出す。トリガー文を3種類使い分ける。",
+      "usage": "パンツの中に手を入れてのオナニー。トリガー文3種。推奨強度は配布元に記載なし（サンプルメタデータで0.5–0.7）。元作者BAN、CivArchiveで確認。",
+      "trigger": {
+        "words": [
+          "She has her hand in her panties.",
+          "She slides her hand in her panties.",
+          "She rubs her vagina."
+        ],
+        "required": true,
+        "condition": "She slides her hand in her panties. She rubs her vagina. と書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.5, 0.7"
+      },
+      "author": "kermitfrog1202",
+      "author_url": "https://civarchive.com/users/kermitfrog1202",
+      "official_url": "https://civarchive.com/models/2839440?modelVersionId=3205014",
+      "source_urls": [
+        "https://civarchive.com/models/2839440?modelVersionId=3205014",
+        "https://civitai.com/models/2839440?modelVersionId=3205014",
+        "https://civitai.com/images/141445464",
+        "https://civitai.com/images/140101514"
+      ],
+      "prompt_examples": [
+        "integrated_mult_description:\n    \n    [Shot 1] single continuous cinematic, yet candid shot from above of a 24-year old woman on her bed. The shot begins in complete silence, exactly as depicted in <Image 1>. The camera is handheld and static, with subtle handheld movement, but no tilt, pan, or zoom.\n    \n    Subject: 24-year-old college woman as depicted in <Image 1>. She has soft, smooth skin and a cute face without shiny or wet spots.\n    \n    The cute 24-year old woman's hand is under the waistband of her panties, fingering herself under her panties. She continues masturbating herself under her panties throughout the video, with her fingers moving faster and then her entire moving up and down slightly. Her breasts jiggle naturally with each arm movement.\n    \n    [0s - 4s] Her other hand is gripping the corner of her white pillow.\n    \n    [4s - 8s] The hand gripping the pillow moves so it is playing with her own breast and nipple.\n    \n    [10s - 11s] The woman's masturbation is very rapid. Her moans are intense as she experiences orgasm.\n    \n    The woman's face, body, hair, clothes, and her surroundings are governed by <Image 1>.\n    \n    overall_soundscape: Only the sound of her sexy heavy breathing, moaning, and whimpering.\n        \n    non_diegetic_music: N/A. None. No music. No non-diegetic sounds.",
+        "masterpiece, best quality, highly detailed, sharp focus, 1girl, 1boy,\nBREAK, 1girl, AnnaXL, ((solo)),orange hair, blue eyes, freckles, laying on her back on a bed, watching porn on television, getting aroused, wet pussy, aggressively fingering own pussy, female masturbation, screaming, realistic, anus, close-up,mole on thigh, in a luxury hotel room (pillows, white bed linens), low angle, wide angle perspective, She is wearing a pastel pink lace bra and panties, panties pulled aside, exposed vagina, She rubs her vagina. nighttime, cinematic lighting, depth of field, raw photo, photorealistic, immersive, (volumetric fog), elegant atmosphere"
+      ],
+      "overlaps_with": [
+        "MM-H3.-.Fingering.v4.safetensors",
+        "Finger_BEAN_v1.safetensors",
+        "Finger_Insert_3323149.safetensors",
+        "Orgasm_Masturbate_v1.4.safetensors",
+        "Squirt_HM_v2.safetensors.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Passionate_Kiss.safetensors",
+      "display_name": "Passionate_Kiss",
+      "in_release": true,
+      "sha256": "71b3435525ef8907d35f12cfb9cb81ee9931761ecb27039fc6919b55dd8cda75",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Passionate_Kiss.safetensors",
+      "name": "Passionate Kissing (Minimax H3)",
+      "description": "情熱的なキスの動作を出す。男女・女女は強度1.0、男男は約0.7が作者の目安になっている。",
+      "usage": "情熱的なキス。トリガー文 'They kiss passionately.'。男女/女女は1.0、男男は約0.7。元作者BAN、CivArchiveで確認。",
+      "trigger": {
+        "words": [
+          "They kiss passionately."
+        ],
+        "required": true,
+        "condition": "They kiss passionately. と書く"
+      },
+      "strength": {
+        "recommended": 1.0,
+        "range": "0.7〜1.0",
+        "note": "1.0（男男は約0.7）。出典: model page。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.45, 0.5, 0.7, 0.75, 1"
+      },
+      "author": "kermitfrog1202",
+      "author_url": "https://civarchive.com/users/kermitfrog1202",
+      "official_url": "https://civarchive.com/models/2908508?modelVersionId=3289478",
+      "source_urls": [
+        "https://civarchive.com/models/2908508?modelVersionId=3289478",
+        "https://civitai.com/models/2908508?modelVersionId=3289478",
+        "https://civitai.com/images/145390987"
+      ],
+      "prompt_examples": [
+        "They kiss passionately, For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] <live-action, medium close-up to waist-up, static camera fixed on the woman centered in frame; the man’s head remains out of frame throughout. The woman is on a white bed in a sunlit bedroom with windows behind her. She wears black lace lingerie, then removes it to be fully nude except for a black thong and thigh-highs. Her movements are slow, deliberate, and rhythmic, synchronized with the camera’s unchanging gaze. (0.0–0.2 s) She sits upright, mouth slightly open, eyes fixed forward, hands resting on her thighs. (0.2–2.0 s) She slowly lifts both hands to her chest, fingers gently gripping the edges of her black lace bra, pulling it down just enough to expose her breasts fully while maintaining direct eye contact. (2.0–4.0 s) She slides the bra off her shoulders and lets it fall to her lap, then shifts her weight forward onto her knees, leaning slightly toward the camera, one hand sliding down her thigh while the other remains near her hip. (4.0–6.1 s) She arches her back slightly, lifting her chest higher, then lowers it again with controlled breath, her gaze never breaking from the lens; her lips part briefly as if exhaling softly. (6.1–8.1 s) She leans back slightly, then forward again, now with one hand reaching toward the camera lens as if to touch it, while the other rests on her thigh; her he …(truncated; full prompt at source)"
+      ],
+      "overlaps_with": [
+        "tongue_kiss_merge_e995_r8.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Penis_HM_v2.safetensors",
+      "display_name": "Penis_HM_v2",
+      "in_release": true,
+      "sha256": "017dd1adddc1be3ec0605dd2e7de97138eb2c6c6ba24be402cf47f103ac1f1b3",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Penis_HM_v2.safetensors",
+      "name": "HMPenis - Penis/Cock LoRA v2.0",
+      "description": "男性器の形を補正する解剖学LoRA（v2）。正面・後ろ・横の向きを明記し、中〜大サイズ向き。",
+      "usage": "男性器の解剖学補正（v2）。トリガー HMPenis を先頭に（モデル説明）、バージョンtrainedWordsは penis。向き Front(POV)/Back/Side を明記。中〜大サイズ向き。推奨強度は配布元に記載なし（サンプルメタデータで0.5–0.6）。",
+      "trigger": {
+        "words": [
+          "HMPenis",
+          "penis"
+        ],
+        "required": true,
+        "condition": "HMPenis で始め、向き（Front/Back/Side）を指定"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.9, 1"
+      },
+      "author": "HearmemanAI",
+      "author_url": "https://civitai.com/user/HearmemanAI",
+      "official_url": "https://civitai.com/models/2849923?modelVersionId=3247473",
+      "source_urls": [
+        "https://civarchive.com/models/2849923?modelVersionId=3247473",
+        "https://civitai.com/models/2849923?modelVersionId=3247473",
+        "https://civitai.com/images/140235121"
+      ],
+      "prompt_examples": [
+        "integrated_multimodal_description: An amateur smartphone video captured with a 24mm-equivalent wide lens at f/1.8, held at chest height in a vertical 9:16 orientation. The camera is handheld, exhibiting natural walking jitter and slight horizon drift as a man moves across a sun-bleached sandy beach. The lighting is harsh and direct from a high midday sun, creating deep shadows and high-contrast highlights on the crystalline sand. In the mid-ground, several women in vibrant bikinis are reclined on colorful towels, their skin glistening with sun oil. At the 2-second mark, the camera tilts down sharply to a low-angle POV, framing the man’s lower torso; his thick, fully erect penis is prominently displayed over the waistband of his swim trunks, catching the bright light with a slight specular sheen. At the 3.5-second mark, the camera tilts back up as he approaches a woman with tanned skin and blonde hair lounge-sitting on a blue towel. She looks up, her face squinting slightly against the sun before breaking into a wide, joyful grin, her eyes bright with recognition and amusement. The image features slight digital noise in the shadow areas and a brief autofocus hunt as the camera transitions from the close-up anatomy back to the woman’s face.\n\noverall_soundscape: The heavy, rhythmic crunch of footsteps on dry sand, the distant, muffled roar of crashing surf, and the high-pitched intermittent cries of seagulls. Wind buffets the smartphone microphone, creating low-frequency rumblin …(truncated; full prompt at source)"
+      ],
+      "overlaps_with": [
+        "plora_mlp_e995_r4.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Pussy_HM_v1.safetensors",
+      "display_name": "Pussy_HM_v1",
+      "in_release": true,
+      "sha256": "373c3cad3bf27047fdd754fe111443d97e70e3108a8829f2ec63c48832466eb3",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Pussy_HM_v1.safetensors",
+      "name": "HMPussy V1 - Stills only",
+      "description": "女性器の見た目を補正するLoRA（V1、静止画で学習）。剃毛・有毛・肛門にも対応する。",
+      "usage": "女性器補正 V1（静止画学習）。trainedWords: pussy。静止画版は1.0（動作の保持には動画版 0.35 を併用、と作者）。シェーブ/有毛・肛門にも対応。",
+      "trigger": {
+        "words": [
+          "pussy"
+        ],
+        "required": null,
+        "condition": "pussy を含め、女性器の形状・陰毛・角度を具体的に描写"
+      },
+      "strength": {
+        "recommended": 1.0,
+        "range": null,
+        "note": "1.0（静止画版。動画版0.35と併用）。出典: model page（バージョン共通の記載、版指定なし）。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.9, 0.95"
+      },
+      "author": "HearmemanAI",
+      "author_url": "https://civitai.com/user/HearmemanAI",
+      "official_url": "https://civitai.com/models/2846342?modelVersionId=3252213",
+      "source_urls": [
+        "https://civarchive.com/models/2846342?modelVersionId=3252213",
+        "https://civitai.com/models/2846342?modelVersionId=3252213",
+        "https://civitai.com/images/140561203"
+      ],
+      "prompt_examples": [
+        "integrated_multimodal_description: One continuous take, 14 seconds, landscape 1056x608, amateur smartphone video using a 26mm-equivalent wide lens at f/2.0, camera propped completely still on the floor at 0.25m height, 1.2m from subject, tilted up 18 degrees with a slight 3-degree off-level horizon. The frame is low-angle from the foot of a bed, looking up along the body. A gorgeous adult female supermodel, early 20s, completely naked, light olive skin with soft sheen on inner thighs, long dark brown hair fanned back on a white duvet, reclined on her back with knees bent and spread wide toward lens, feet planted near camera. Her face is visible throughout in the upper third of the frame, head propped on a pillow, direct eye contact to lens. Her pussy is the visual anchor in the lower-center foreground, occupying ~35% of frame height, sharply focused, labia majora full and smooth with faint natural texture, labia minora pink and slightly darker at the edges, glistening wet, clitoris hooded, perineum taut, anus just below, small, puckered, light brown-pink with fine radial folds and a faint sheen of moisture. Lighting is mixed practical: warm bedside lamp camera-left creating soft side-light catching wetness on labia and thigh creases, cooler daylight spill from a window behind, causing uneven white balance and fuzzy dark corners.\n\n0-5s baseline: she holds a large fresh cucumber, dark green bumpy skin with water droplets, 20cm long, in her right hand, knuckles pale from grip, l …(truncated; full prompt at source)"
+      ],
+      "overlaps_with": [
+        "synth_pussy_e995_r8.safetensors",
+        "HMPussyV2.safetensors",
+        "Squirt_HM_v2.safetensors.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Squirt_HM_v2.safetensors.safetensors",
+      "display_name": "Squirt_HM_v2",
+      "in_release": true,
+      "sha256": "f0e4bfbe5baebe972880d2250a227e2f475aa8c18d6d01ed897288d9741659d2",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Squirt_HM_v2.safetensors.safetensors",
+      "name": "HMMasturbation - Squirting and Female Masturbation v2.0",
+      "description": "女性オナニーと潮吹きを出す実験的なv2.0。Turbo LoRAとHMPussyの併用がほぼ必須。",
+      "usage": "オナニー＋潮吹き（v2.0、実験的）。トリガー語なし。本体の推奨強度は配布元に記載なし。Turbo LoRA 0.5、HMPussy 0.4–0.8 を併用（必須級）。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "指挿入オナニー→潮吹きを具体的に描写。HMPussy併用"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "記載なし（併用: Turbo 0.5、HMPussy 0.4〜0.8）。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.5, 0.55, 0.6, 0.7"
+      },
+      "author": "HearmemanAI",
+      "author_url": "https://civitai.com/user/HearmemanAI",
+      "official_url": "https://civitai.com/models/2893742?modelVersionId=3310312",
+      "source_urls": [
+        "https://civarchive.com/models/2893742?modelVersionId=3310312",
+        "https://civitai.com/models/2893742?modelVersionId=3310312",
+        "https://civitai.com/images/142272829"
+      ],
+      "prompt_examples": [
+        "One continuous grainy low-resolution shot, camera resting on the tiled bathroom floor at a tilted dutch angle, looking up into a white enamel tub. Immediately in frame: a cute 21-year-old blonde college girl, completely nude, reclined back against the sloped end of the tub, her middle and ring fingers already inserted deeply into her pussy, pumping in a vigorous fast rhythm, wet skin slapping softly, water sloshing around her hips. Her feet rest on the tub edge above the frame. Her other hand grips her breast firmly, kneading, fingers pressing dimples into the soft flesh, nipple stiff. Her hair sticks damp to her flushed cheeks, mouth open, breath quick and rising into small high whimpers, \"oh—oh god.\" Behind her, cheap shampoo and body-wash bottles line the tub edge, a silver tap drips at the far end, a pale shower curtain hangs half-drawn, condensation on the tiles, water beaded on her thighs. Her thighs tremble and tense, hips lifting, her fingers driving faster, wrist blurring. The awkward low framing catches her stomach clenching. Then she squirts—clear female ejaculation with a thin water-like texture arcing up and out, splashing across the tub and spattering directly onto the lens, droplets streaking the view as her body shudders and she gasps out a shaky laugh, still twitching against her own hand."
+      ],
+      "overlaps_with": [
+        "Pussy_HM_v1.safetensors",
+        "HMPussyV2.safetensors",
+        "Finger_BEAN_v1.safetensors",
+        "Finger_Insert_3323149.safetensors",
+        "MM-H3.-.Fingering.v4.safetensors",
+        "Orgasm_Masturbate_v1.4.safetensors",
+        "Panties_v1.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "MM-H3.-.Fingering.v4.safetensors",
+      "display_name": "MM-H3 - Fingering v4",
+      "in_release": true,
+      "sha256": "02b1fe9e5df8588cce1424c7bffb8a3fbb2c89e719a9af7fbbfd939b3d6caf87",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/MM-H3.-.Fingering.v4.safetensors",
+      "name": "Fingering (Minimax H3 v4)",
+      "description": "2本の指を膣に出し入れする指挿入オナニーを出す（v4）。トリガー文をそのまま書いて使う。",
+      "usage": "指挿入（v4）。トリガー文をそのまま記述。推奨強度は配布元に記載なし（サンプルメタデータでは1.0）。元作者BAN、CivArchiveで確認。",
+      "trigger": {
+        "words": [
+          "She slides two fingers into her vagina. She moves her fingers in and out of her vagina."
+        ],
+        "required": true,
+        "condition": "She slides two fingers into her vagina. She moves her fingers in and out of her vagina. をそのまま書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.4, 0.8, 1"
+      },
+      "author": "kermitfrog1202",
+      "author_url": "https://civarchive.com/users/kermitfrog1202",
+      "official_url": "https://civarchive.com/models/2923170?modelVersionId=3342915",
+      "source_urls": [
+        "https://civarchive.com/models/2923170?modelVersionId=3342915",
+        "https://civitai.com/models/2923170?modelVersionId=3342915",
+        "https://civitai.com/images/143355385"
+      ],
+      "prompt_examples": [
+        "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] She slides two fingers into her vagina. She moves her fingers in and out of her vagina, her wrist rocking as the penetration continues. Her spread legs hold their seated position while her hips shift slightly with each motion. Her parted lips stay parted as her breathing quickens, and her twintails sway gently with her movements.\n\noverall_soundscape: Soft wet rhythmic sounds along with quickened breathing.\n\nnon_diegetic_music: N/A"
+      ],
+      "overlaps_with": [
+        "Panties_v1.safetensors",
+        "Finger_BEAN_v1.safetensors",
+        "Finger_Insert_3323149.safetensors",
+        "Orgasm_Masturbate_v1.4.safetensors",
+        "Squirt_HM_v2.safetensors.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Cumshot_HM_v1.safetensors",
+      "display_name": "Cumshot_HM_v1",
+      "in_release": false,
+      "sha256": "634c39cfcbfd9421a2d7b5adc62573fc232384c4c75e003c2e11d3408ad0765c",
+      "download_url": null,
+      "name": "HMCumshot v1.0",
+      "description": "射精シーン用アクションLoRAの旧版v1.0。精液の質感描写が効き、HMPenis/HMPussy併用が前提。",
+      "usage": "射精シーン用アクションLoRA（v1.0）。このバージョンに trainedWords なし→射精の自然文記述で発火。推奨0.7（T2V/I2V、Turbo 8step 0.85併用）、R2Vは0.9。精液の質感描写が効く。音が大きすぎる場合は音の記述を明示。HMPenis/HMPussy と併用前提。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー語なし。射精の様子（精液の質感・量・着地点）を自然文で具体的に書く。HMPenis / HMPussy と併用"
+      },
+      "strength": {
+        "recommended": 0.7,
+        "range": "0.7〜0.9",
+        "note": "0.7（R2Vは0.9）。出典: model/version page。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.7"
+      },
+      "author": "HearmemanAI",
+      "author_url": "https://civitai.com/user/HearmemanAI",
+      "official_url": "https://civitai.com/models/2857340?modelVersionId=3329529",
+      "source_urls": [
+        "https://civarchive.com/models/2857340?modelVersionId=3329529"
+      ],
+      "prompt_examples": [
+        "integrated_multimodal_description: [Shot 1] SMARTPHONE POV + LOW ANGLE + HARSH FLASH: shot vertically on a handheld smartphone held at the man's crotch level, front-facing LED flash blasting a small, harsh, uneven pool of white light that hotspots on her forehead, cheekbones, and the glistening shaft of his erect penis while the purple bedroom walls behind her fall into muddy underexposed shadow. Heavy digital grain, slight rolling-shutter wobble, compressed lowlight noise, greenish-magenta chroma smear in the corners, tiny lens smudge softening the highlight bloom. The frame is dominated in its lower two-thirds by his thick, veined erect penis pointing straight up toward the camera, foreshortened huge by the wide phone lens, the flushed pink head shining wet with a bead of pre-cum at the slit. Above it, filling the upper third, is a petite adult blonde woman (S1), completely naked, kneeling between his thighs on rumpled pale sheets, small pert breasts with pink nipples, pale freckled skin, pigtailed blonde hair tied with a black hair band, thin silver necklace resting on her collarbone. Her small right hand grips the base of his cock, fingers barely meeting around the girth, and she strokes slowly upward with a firm wet squeeze, wrist twisting at the top, thumb dragging over the ridge of the head, foreskin sliding, a shiny film of lube stretching between her knuckles. She looks straight down the lens with big pale eyes, lips parted in a soft smirk. Two more slow deliberate s …(truncated; full prompt at source)"
+      ],
+      "overlaps_with": [
+        "cum_merge_e995_r8.safetensors",
+        "HMCumshot_V2.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Deepthroat_Ultimate_v1.safetensors",
+      "display_name": "Deepthroat_Ultimate_v1",
+      "in_release": true,
+      "sha256": "c94e43ba18cb1e7d6dc5b376821bf593a997f60b09b662a2c5fc5b6a4bfb6105",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Deepthroat_Ultimate_v1.safetensors",
+      "name": "Ultimate DeepThroat + Frenulum Vers - MiniMax H3 - K3NK",
+      "description": "喉の奥まで咥えるディープスロートと、裏筋を舐める版をまとめたLoRA。動作を書けば発火する。",
+      "usage": "ディープスロート+裏筋。トリガー語なし（配布元に記載なし）、動作記述で発火。推奨強度は配布元に記載なし。作者サンプルは integrated_multimodal_description 形式＋時刻指定の詳細プロンプト。ワークフローは作者動画に埋め込み。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "deepthroat / 喉奥まで咥える動作・喉の動きを時刻付きで具体的に記述"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし"
+      },
+      "author": "K3NK",
+      "author_url": "https://civitai.com/user/K3NK",
+      "official_url": "https://civitai.com/models/2904180?modelVersionId=3284171",
+      "source_urls": [
+        "https://civarchive.com/models/2904180?modelVersionId=3284171",
+        "https://civitai.com/models/2904180?modelVersionId=3284171",
+        "https://civitai.com/images/141418039",
+        "https://civitai.com/images/141508461"
+      ],
+      "prompt_examples": [
+        "How the reference picture aligns with the target video — Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video.\n\nsubject_definitions:\n<Subject 1> is the young woman matching Picture 1 — young woman, kneeling, looking up, mouth closed.\n<Subject 2> is the large erect fair-skinned penis — visible veins and round testicles clearly visible.\n<Subject 3> is a second young woman kneeling to the right of <Subject 1>, watching and smiling.\n\nintegrated_multimodal_description:\nPOV deepthroat. At 00:00.000, the video starts matching Picture 1 — <Subject 1> is kneeling, looking up at the viewer, mouth slightly open. <Subject 3> positions to her right, watching with a smile, her body angled toward <Subject 1>. At 00:01.000, <Subject 1> says <d>[British english] \"You want to see what I'm capable of?\"</d> with a playful expression, while <Subject 3> giggles softly and looks at the viewer. At 00:02.000, <Subject 1> finishes speaking and smiles, opening her mouth wider, exhaling softly. <Subject 3> leans slightly closer, placing a hand on <Subject 1>'s shoulder, watching intently. At 00:03.000, a large erect fair-skinned penis matching <Subject 2> slides up from the BOTTOM of the frame. The penis appears from below, visible with veins and testicles clearly visible. <Subject 3> watches the penis approach, her expression excited. At 00:04.000, <Subject 1> opens her mouth wide and takes the penis into her mouth, her lips stretching around the shaft, taking him deep into her …(truncated; full prompt at source)",
+        "integrated_multimodal_description:\nA blonde woman with fair skin leans forward, her mouth open around the penis, eyes closed, cheeks flushed. The penis enters from the side, medium-sized, pale pink, with visible veins. Her hands grip the man’s thighs. She actively deepthroats, throat visibly moving as she pulls back and pushes forward. No quacking sound is visible or audible. No gagging reflex is visible; her head remains steady. The scene takes place in a room with beige walls and no other furniture or objects visible.\n\noverall_soundscape:\nwet oral sucking sounds starting at 0.0s, heavy breathing from him, wet tongue movements, lip smacking sounds, nose pressing against skin sounds with each head movement, hip thrusting sounds, saliva dripping sounds, gagging sounds, wet throat sounds.\n\nnon_diegetic_music:\nN/A"
+      ],
+      "overlaps_with": [
+        "throatfuck_e995_r11.safetensors",
+        "BJ_v3.safetensors",
+        "deepthroat_v02.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Finger_Insert_3323149.safetensors",
+      "display_name": "Finger_Insert_3323149",
+      "in_release": true,
+      "sha256": "2f69376ce473d8a9a9ba4e3b306fabfc65c8d9252decff06f413d73741533540",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Finger_Insert_3323149.safetensors",
+      "name": "Minimax H3 - Perfect Fingering v1.0",
+      "description": "指を挿入するオナニー（Perfect Fingering v1.0）。潮吹きの描写を任意で加えることもできる。",
+      "usage": "指挿入（Perfect Fingering）。作者記載のプロンプト先頭 sensual_fingering を使用。任意で潮吹き描写追加可。推奨強度は配布元に記載なし。",
+      "trigger": {
+        "words": [
+          "sensual_fingering"
+        ],
+        "required": true,
+        "condition": "sensual_fingering, fingering her vagina with her two middle fingers, ... を書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 1"
+      },
+      "author": "hboxgames132",
+      "author_url": "https://civitai.com/user/hboxgames132",
+      "official_url": "https://civitai.com/models/2935787?modelVersionId=3323149",
+      "source_urls": [
+        "https://civarchive.com/models/2935787?modelVersionId=3323149",
+        "https://civitai.com/models/2935787?modelVersionId=3323149",
+        "https://civitai.com/models/2935787",
+        "https://civitai.com/images/143535304"
+      ],
+      "prompt_examples": [
+        "sensual_fingering, fingering her vagina with her two middle fingers, her fingers are sliding in and out of her vagina,",
+        "optional : water is squirting out of her vagina each time her fingers slides out",
+        "sensual_fingering,\nfingering her vagina with her two middle fingers, her fingers are sliding in and out of her vagina,\nZoom in on the girl, zoom in on the belly,\n(female masturbation), perfect breasts ,   barefoot, medium breasts, ahegao, saliva,  rolling eyes, tongue out, heavy breathing , open mouth, thin black eyebrows,"
+      ],
+      "overlaps_with": [
+        "Finger_BEAN_v1.safetensors",
+        "MM-H3.-.Fingering.v4.safetensors",
+        "Orgasm_Masturbate_v1.4.safetensors",
+        "Panties_v1.safetensors",
+        "Squirt_HM_v2.safetensors.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "JerkOff_H3.safetensors",
+      "display_name": "JerkOff_H3",
+      "in_release": true,
+      "sha256": "d9145b17a8eca7fe252cb1c2a51e64745484df819db9bce0f90699263800e8aa",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/JerkOff_H3.safetensors",
+      "name": "Jerking Off (Minimax H3)",
+      "description": "男性器を手でしごく手コキ・オナニーの動作を出す。作者はペニスLoRAとの併用を勧めている。",
+      "usage": "手コキ/オナニー（男性器）。トリガー文 '[He/She] is jerking off.'。ペニスLoRA併用推奨（作者）。推奨強度は配布元に記載なし（サンプルメタデータでは1.0/0.35）。",
+      "trigger": {
+        "words": [
+          "[He/She] is jerking off."
+        ],
+        "required": true,
+        "condition": "He is jerking off. / She is jerking off. と書き、手で竿をしごく動作を記述"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.35, 0.4, 0.7, 1"
+      },
+      "author": "kermitfrog1202",
+      "author_url": "https://civarchive.com/users/kermitfrog1202",
+      "official_url": "https://civarchive.com/models/2933701?modelVersionId=3320556",
+      "source_urls": [
+        "https://civarchive.com/models/2933701?modelVersionId=3320556",
+        "https://civitai.com/models/2933701?modelVersionId=3320556",
+        "https://civitai.com/images/144263976"
+      ],
+      "prompt_examples": [
+        "A goth transgender woman is standing in a public bathroom and filming a mirror selfie video with her phone. She is nervous and flustered. She is quickly stroking her huge penis, she moves her hand back and forth along the shaft of the penis in a fast, rhythmic motion. She is jerking off. She ejaculates and a thick, white stream of semen shoots from her penis into the sink. Panting and breathing heavily, she looks down at her penis. A 40-year-old janitor enters the frame, the woman doesn't notice him. Janitor says with a very displeased tone (S1): <d>[English] What the fuck are you doing?</d>. The woman gasps from shock as she hears his voice, she covers her mouth with her hand and turns towards him. Janitor opens his eyes wide from surprise as he looks down at her huge penis, he says with disbelief (S1): <d>[English] Holy shit!</d>."
+      ],
+      "overlaps_with": [
+        "plora_mlp_e995_r4.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "M3_Unlocked_v2.safetensors",
+      "display_name": "M3_Unlocked_v2",
+      "in_release": true,
+      "sha256": "8138e5ec1c6cc79706f1129311e90dcd04cc0ef708336c494161b09057f34c07",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/M3_Unlocked_v2.safetensors",
+      "name": "MiniMax H3 NSFW Unlocked (M3_V1)",
+      "description": "H3全体のNSFW表現を解放・強化する汎用LoRA。nudeやnakedなどの語を被写体の記述に混ぜる。",
+      "usage": "汎用NSFWアンロック。コアトリガー: nude, topless, bare breasts, naked, completely unclothed（被写体・動作記述に混ぜる）。強度0.3–1（開始0.5）。Euler_ancestral + 4–8 turbo steps。",
+      "trigger": {
+        "words": [
+          "nude",
+          "topless",
+          "bare breasts",
+          "naked",
+          "completely unclothed"
+        ],
+        "required": false,
+        "condition": "nude / topless / bare breasts 等を被写体記述に入れる"
+      },
+      "strength": {
+        "recommended": 0.5,
+        "range": "0.3〜1.0",
+        "note": "0.3〜1.0（開始0.5）。出典: model page（バージョン共通の記載、版指定なし）。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.5, 0.7"
+      },
+      "author": "The_Midnight_Lab",
+      "author_url": "https://civitai.com/user/The_Midnight_Lab",
+      "official_url": "https://civitai.com/models/2925727?modelVersionId=3310653",
+      "source_urls": [
+        "https://civarchive.com/models/2925727?modelVersionId=3310653",
+        "https://civitai.com/models/2925727?modelVersionId=3310653",
+        "https://civitai.com/images/143199458"
+      ],
+      "prompt_examples": [
+        "Picture 1 (from Shot 1) aligns with the 0.00-second mark of the target video; Picture 2 (from Shot 1) aligns with the 15.00-second mark of the target video.bare breasts.\n\nintegrated_multimodal_description: Cinematic live-action style, shot from a high-angle POV looking down at a cluttered desk. The scene opens with a woman lying on her back; her white ribbed turtleneck sweater is pushed up to expose her large white breasts and distinct areolas. A man is positioned between her legs, engaging in missionary-style intercourse (his white shirt is visible at the top of the frame). As he thrusts vigorously into her vagina, her breasts bounce and sway rhythmically with the powerful back-and-forth motion. Breathing heavily, she whispers, <d>[English] It feels amazing... give me more.</d>. The camera slowly zooms in with subtle movement, focusing on the center of the action. At the 0:05.000 mark, the camera tilts slightly downward to capture the act from a closer perspective. At 0:07.500, the man cups her breasts with both hands and begins caressing her nipples while simultaneously quickening the pace of his thrusting. The woman's expression shifts from passive to active, and her lips part slightly. When the man removes his hands from her breasts at 0:10.000, she gazes into the camera lens with a sultry, melting look and moans loudly. For the final two seconds, the camera remains fixed in a high-angle shot as the vigorous thrusting continues unabated. She smiles at the camera.\n\noverall …(truncated; full prompt at source)"
+      ],
+      "overlaps_with": [
+        "NSFWunlocked3_e995_r12.safetensors",
+        "final_cut_e995_r6.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "HMNSFW-AIO-V2.5.safetensors",
+      "display_name": "HMNSFW-AIO-V2.5",
+      "in_release": false,
+      "sha256": "a07732a84fd733085eb5d910f602f918fa7a3658117116927e4329f5951a9d2d",
+      "download_url": null,
+      "name": "HMNSFW - AIO Sex LoRA V2.5",
+      "description": "散文のプロンプトから音声と動きの付いたセックスシーンを作る汎用AIO版V2.5。I2Vで特に良好。",
+      "usage": "汎用NSFW（AIO）V2.5。トリガー語なし。強度0.5–0.9（バージョン説明）。設定: Euler/simple, 12 steps, shift 6, Turbo LoRA 0.5。I2Vが特に良好。プロンプトの質が結果を左右、埋め込みワークフローの例を参考に。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー語なし。散文のプロンプトで場面・人物・行為を書く（質が結果を左右。埋め込みワークフローの例を参考に）"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.5〜0.9",
+        "note": "0.5〜0.9。出典: version page。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.5, 0.7, 0.8"
+      },
+      "author": "HearmemanAI",
+      "author_url": "https://civitai.com/user/HearmemanAI",
+      "official_url": "https://civitai.com/models/2834417?modelVersionId=3268303",
+      "source_urls": [
+        "https://civarchive.com/models/2834417?modelVersionId=3268303"
+      ],
+      "prompt_examples": [
+        "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced. <Picture 1> aligns with 0.00-second mark. <Picture 2> aligns with 3.50-second mark.\n\nSmartphone homemade 1:1 vertical clip, 8 seconds, casual morning bedroom with bright natural window light flooding the room, no cinematic blur, no filters, raw phone-camera texture with slight digital noise and occasional micro-shake. At 0.00s the mobile camera is already in a tight side-profile close-up on the face of the 18-year-old police officer from <Picture 1>, her dark brown hair messy against the pillow, thick glossy white cum covering her forehead, both eyelids, the bridge of her nose, both cheeks, her slightly open mouth with a string of cum connecting upper and lower lip, more cum dripping from her chin onto her neck and the open dark-blue police shirt; a metal handcuff still locked around her raised right wrist. Camera executes a slow shaky Tracking Shot Left + small amplitude + medium speed, sliding left along her body while staying in tight close-up, revealing more thick white cum smeared across her collarbones, both bare breasts, and the soft skin of her stomach, the cum looking wet, viscous and slightly stringy under the bright morning light. At approximately 3.50s the camera reaches her lower abdomen and pelvis; she is wearing an extremely thin black dental-floss micro-thong that barely covers anything, the fabric already soaked and translucent with cum. <Picture 2> i …(truncated; full prompt at source)"
+      ],
+      "overlaps_with": [
+        "NSFWunlocked3_e995_r12.safetensors",
+        "final_cut_e995_r6.safetensors",
+        "HMNSFW-Extreme-Realism.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "breastplayjiggle_h3_v2.safetensors",
+      "display_name": "breastplayjiggle_h3_v2",
+      "in_release": true,
+      "sha256": "18832302cd509749b5c6925f5593c2265bf3d9ee1e4f2a8599b576b835aa61c3",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/breastplayjiggle_h3_v2.safetensors",
+      "name": "Breast Play & Jiggle for MiniMax H3 v2.0",
+      "description": "胸を揉む・吸うなどの胸への愛撫を出すv2.0。揺れより愛撫重視で、舐める動作は不安定。",
+      "usage": "v2.0（v1から新規学習）。v2.0は揺れ/バウンドより胸を揉む・吸う等の「ブレストプレイ」重視、吸う動作は良好・舐めは不安定（モデル説明のV2.0節）。トリガー語なし。FL2V向け学習、Ref利用時は強度を下げる。v2.0の推奨強度は配布元に記載なし（サンプルメタデータでは0.75–0.85）。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "胸を掴む/揉む/持ち上げる/乳首を吸う等の動作を自然文で具体的に書く（トリガー語なし）"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "記載なし（Ref使用時は下げる）。出典: 配布元に記載なし（v2.0）。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.75, 0.8, 0.85"
+      },
+      "author": "definitelynotadog",
+      "author_url": "https://civitai.com/user/definitelynotadog",
+      "official_url": "https://civitai.com/models/2856004?modelVersionId=3278283",
+      "source_urls": [
+        "https://civarchive.com/models/2856004?modelVersionId=3278283",
+        "https://civitai.com/models/2856004?modelVersionId=3278283",
+        "https://civitai.com/images/141215966"
+      ],
+      "prompt_examples": [
+        "summary:\nA woman with very large breasts reclines on a brown leather sofa.\n\ndetailed_description:\nShe grabs her right breast with both hands and lifts it up, and sucks onto her left nipple with her lips twice.\nAt 00:04.000 she then closes her mouth and lifts up her other breast, she sticks her tongue out and licks her nipple. The camera is handheld and slowly moves closer to her throughout the duration of the shot.\n\noverall_soundscape:\nN/A\n\nnon_diegetic_music:\nN/A"
+      ],
+      "overlaps_with": [
+        "breastplay_e995_r8.safetensors",
+        "slop_bounce_e995_r8.safetensors",
+        "lactation-minimax_h3-v1.e02850_rank6.safetensors",
+        "titfuck101_e995_r8.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "minimax-timefreeze_000003020.safetensors",
+      "display_name": "minimax-timefreeze_000003020",
+      "in_release": true,
+      "sha256": "838bd5aa8428047ff5055a6ee82991ec92b2e2bc3575ea20d7cbb4f415606ae3",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/minimax-timefreeze_000003020.safetensors",
+      "name": "Timefreezes (minimaxh3-timefreeze)",
+      "description": "時間停止の演出を強める実験版。15秒動画151本で学習。性器描写は弱く他LoRAとの併用が推奨。",
+      "usage": "時間停止（minimaxh3-timefreeze版）。作者推定トリガー文 'A fifteen-second photoreal time freeze video.'（学習キャプションで最頻出のため、と作者）。H3は元々time freeze概念を持ち、151本の15秒動画で強化した実験版。性器描写が弱いので他LoRA併用推奨。H3版の推奨強度は配布元に記載なし。",
+      "trigger": {
+        "words": [
+          "A fifteen-second photoreal time freeze video."
+        ],
+        "required": null,
+        "condition": "A fifteen-second photoreal time freeze video. で始め、誰が停止し誰が動くかを書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし。出典: 配布元に記載なし（H3版）"
+      },
+      "author": "pongjoo",
+      "author_url": "https://civitai.com/user/pongjoo",
+      "official_url": "https://civitai.com/models/2437696?modelVersionId=3383271",
+      "source_urls": [
+        "https://civarchive.com/models/2437696?modelVersionId=3383271",
+        "https://civitai.com/models/2437696?modelVersionId=3383271",
+        "https://civitai.com/images/144843277",
+        "https://civitai.com/images/145058771"
+      ],
+      "prompt_examples": [
+        "integrated_multimodal_description: The target video is photoreal live-action time freeze. [Shot 1] Live-action, photoreal, time freeze, a static top-down shot from directly above frames a young adult woman with wet blonde hair, blue eyes, glossy sweaty wet skin, ruined makeup, and runny mascara streaking her face, kneeling on a bare floor with her face turned upward and staring intensely into the camera. Only the woman is time-frozen; her body, hair, skin, facial muscles, and eyelids are locked in place, but she remains conscious and experiences what happens to her, so she cannot close her eyes. Four erect adult penises enter from the sides of the frame, two on the left side and two on the right side, all angled downward and aimed directly at her eyes. The cum produced by each penis is identical in color, density, gloss, and volume to the thick white goo that lands on her face, and the cum does not behave like ordinary liquid: it is sticky, viscous, ropey, and dense, so each strand, rope, and clump hits her face and stays glued there, stacking in thick ridges. At 00:00.000 her upper eyelids are lifted and open, her lower eyelids are open, her blue irises are clear, and the four penises are taut and aimed at her eyes. At 00:01.000 the two left-side penises begin shooting copious thick white cum, and sticky viscous strands hit her forehead, brows, and the skin around her open eyes while her upper eyelids remain lifted and open, her eyes are open, and her blue irises are still v …(truncated; full prompt at source)",
+        "This is a striking masterpiece in the style of Cinema Natural Shot, taken with Kodak Vision3 250D film, the aesthetic is high, masterpiece of cinematography, professional footage. Featuring a Young adult woman, medium long frozen in the middle of being whipped by strong wind hair, tousled bun hairstyle with blunt bangs, beautiful, thin lips, petite physique. Wearing Street Wear, youth outfit, headphones resting around neck, mint geometric graphic varsity jacket over tee; chain necklace; canvas tote over shoulder, cargo pants, platform sneakers. Running, as if late for something. Shown through Long Shot, distant framing where the Young woman occupies only a small portion of the frame, shown within substantial surrounding environment. Scene Time Stop, the scene time freezes as if a button was pressed，the Young woman is not moving, expression frozen, unblinking and unmoving eyes, inactive, maintaining the pose, the camera showcasing the Young woman perfectly frozen in the moment. Commute Scene, everyday urban setting, city crosswalk, commuters of varied ages, hair colors, hairstyles, and body types - all frozen in time in the middle of their actions - filling the scene in layered foreground, background and deeper in the distance; solo, in pairs and small groups with purpose, some chatting, others checking their phones; particles frozen in time give long exposure feel looking like pool of stars suspended in the air. Particles suspended in the air reminding of stars."
+      ],
+      "overlaps_with": [],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "cxy_kiss_lora_h3_v02_step1200.safetensors",
+      "display_name": "cxy_kiss_lora_h3_v02_step1200",
+      "in_release": false,
+      "sha256": "03f9c53550182405679f0ada588eb31362358bb393e9455153c4db333ddc3136",
+      "download_url": null,
+      "name": "H3 Cxy Kiss Lora v0.2（step1200）",
+      "description": "キスの動作を出すV0.2ベータの1200ステップ版。舌の動きを改善したが、まだ硬さが残る。",
+      "usage": "V0.2 Beta の1200ステップ版（同じ学習の1000ステップ版とどちらが良いか、作者も判断できていない）。V0.1から学習データを作り直し、解像度バケットを512→768に上げ、16:9の動画を多数追加。画像LoRA（cxy_kiss_image_v02、1024バケット）も併用する実験版。動画LoRA（キスの動き・アニメーション）と画像LoRA（ディテール・画質・ポーズの幅）を同時にロードするのが前提。V0.1の動画LoRAと画像LoRAの併用も可（強度は下げる）。既知の限界は舌の動きの硬さ。特別なトリガー語は無く動作を直接書く（V0.1の説明）。Civitai掲載は削除済みで、CivArchive/HFミラーのSHA256で確認。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー語なし。kiss / tongue kiss / passionately kiss / spit など動作をそのまま書く（作者のV0.1説明）"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.5〜1.0",
+        "note": "動画LoRA 0.5〜1.0、併用する画像LoRA 0.3〜0.8（V0.2の説明）。単一の推奨値は記載なし"
+      },
+      "author": "CxyGodKiss",
+      "author_url": "https://huggingface.co/CxyGodKiss",
+      "official_url": "https://civarchive.com/models/2842199?modelVersionId=3410507",
+      "source_urls": [
+        "https://civarchive.com/models/2842199?modelVersionId=3410507",
+        "https://civarchive.com/sha256/03f9c53550182405679f0ada588eb31362358bb393e9455153c4db333ddc3136"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "tongue_kiss_merge_e995_r8.safetensors",
+        "cxy_kiss_v3_000002200.safetensors",
+        "cxy_kiss_v03_000002000.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "MysticXXX_MMH3-V5.safetensors",
+      "display_name": "MysticXXX_MMH3-V5",
+      "in_release": true,
+      "sha256": "4168917daeb6e570a004bc6994f73d091b9f3e887f7e946bd00c0f2f7573e5f3",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/MysticXXX_MMH3-V5.safetensors",
+      "name": "[MMH3] Mystic XXX v5.0 (FL2VA & REF2VA)",
+      "description": "リアル系の汎用NSFWに音声を加えたv5.0。参照画像から作るREF2VAにも対応した。",
+      "usage": "汎用リアル系NSFW＋音声（V5）。トリガー語なし。強度0.2–1。Turboで見た目が変わるので調整。V5はREF2VA（参照画像）にも対応。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー不要。性行為を自然文で詳細に記述（REF2VA/FL2VA対応）"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.2〜1.0",
+        "note": "0.2〜1.0。出典: model page（バージョン共通の記載、版指定なし）。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 1"
+      },
+      "author": "alcaitiff",
+      "author_url": "https://civitai.com/user/alcaitiff",
+      "official_url": "https://civitai.com/models/2856467?modelVersionId=3416478",
+      "source_urls": [
+        "https://civarchive.com/models/2856467?modelVersionId=3416478",
+        "https://civitai.com/models/2856467?modelVersionId=3416478",
+        "https://civitai.com/images/146410100"
+      ],
+      "prompt_examples": [
+        "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] Photoreal live-action, high-angle first-person POV looking down at the two fun-loving young North American women on the white bed sheets. The brunette with dark wavy hair and bangs in the sheer white bra has her legs held wide, his slick veined shaft already buried partway in her pussy at the depth of <Picture 1>. Immediate hard vaginal fucking. He draws back through the full length until the glistening shaft slides almost all the way out and hangs wet and visible between her thighs, the same exposed length as the first frame, then drives the whole cock back in until it disappears and his pelvis slaps flush against her. Her body rocks hard against the sheets, her breasts bounce, shake, jiggle and sway on every slam, and her open mouth stays parted with frantic lashes and a sharp brow pinch each time he bottoms out. The camera shakes slightly with the thrusts. The freckled redhead with long curly red hair, shirt pushed up and black thigh-highs, watches with a hungry smile, lips closed and mouth moving in soft natural expressions, one hand resting on her own thigh. He repeats the full stroke at a heavy pace: almost-out shaft, then flush pelvis, skin meeting skin, her breasts bouncing on each hit. [Shot 2] At 00:06.000, the camera stays high-angle first-person POV as the redhead leans in and they start kissing sloppily, the br …(truncated; full prompt at source)"
+      ],
+      "overlaps_with": [
+        "NSFWunlocked3_e995_r12.safetensors",
+        "final_cut_e995_r6.safetensors",
+        "Mystic_FL2VA_v4.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "cxy_kiss_v3_000002200.safetensors",
+      "display_name": "cxy_kiss_v3_000002200",
+      "in_release": false,
+      "sha256": "a3a754ccbd217efd2d872bf3013050635cf3423e11f10e53220fbf50d0244061",
+      "download_url": null,
+      "name": "H3 Cxy Kiss Lora v0.3（2200ステップ版）",
+      "description": "キス動作LoRAのV0.3（2200ステップ版）。約300本の動画で学習し、キスの動きと連続性を改善。",
+      "usage": "V0.3 Beta の2200ステップ版（2000ステップ版と二本立てで公開、作者はどちらが良いか断言していない）。学習データを200→300本（6秒強）に増やし、キャプションを Codex で自動生成して全て作り直した実験版。既知の限界は舌の動きの硬さ・口の不自然な相互作用・反復運動。作者のHF READMEの推奨: キスLoRA強度 0.5〜1.0、ベースは MiniMax H3 Hybrid FL2VA / Ref2VA、Turbo LoRA V4 を強度1.0、Ref2VA ワークフロー推奨。Civitai掲載は削除済み。公式HF(CxyGodKiss/cxy_kiss_h3)に2200ステップ版のファイルは無く（v03_000002000 と v04_000000500 のみ）、CivArchive の SHA256 ページでファイル名とハッシュを確認。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー語なし。キスの動作をそのまま書く（作者）"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.5〜1.0",
+        "note": "作者のHF README（Kiss LoRA Settings）。CivArchiveのV0.3説明には強度記載なし"
+      },
+      "author": "CxyGodKiss",
+      "author_url": "https://huggingface.co/CxyGodKiss",
+      "official_url": "https://civarchive.com/models/2842199?modelVersionId=3424427",
+      "source_urls": [
+        "https://civarchive.com/models/2842199?modelVersionId=3424427",
+        "https://civarchive.com/sha256/a3a754ccbd217efd2d872bf3013050635cf3423e11f10e53220fbf50d0244061",
+        "https://huggingface.co/CxyGodKiss/cxy_kiss_h3"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "tongue_kiss_merge_e995_r8.safetensors",
+        "cxy_kiss_lora_h3_v02_step1200.safetensors",
+        "cxy_kiss_v03_000002000.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "h3-nipplesuck-step00007000-k3nk.safetensors",
+      "display_name": "h3-nipplesuck-step00007000-k3nk",
+      "in_release": true,
+      "sha256": "a8561078f72c9ffdee3fd2b758374a2cc9e4f210a648cf71ed04acc6dfe11cf4",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/h3-nipplesuck-step00007000-k3nk.safetensors",
+      "name": "Self Nipple Roping and Sucking LoRA - MiniMax H3 - K3NK v0.1",
+      "description": "自分の乳首を持ち上げて自分で吸う動作を出すv0.1。作者サンプルは動作を書くだけで発火。",
+      "usage": "自分の乳首を吸うLoRA（v0.1）。trainedWords は n1ppl3suck1ng だが作者サンプルプロンプトには含まれず、自然文の動作記述（固定カメラ・時刻指定）で発火している→トリガーは任意（作者サンプル13件すべて未使用）。推奨強度は配布元に記載なし。",
+      "trigger": {
+        "words": [
+          "n1ppl3suck1ng"
+        ],
+        "required": false,
+        "condition": "胸を口元へ引き寄せ自分の乳首を吸う動作を時刻付きで記述（trainedWord: n1ppl3suck1ng）"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし"
+      },
+      "author": "K3NK",
+      "author_url": "https://civitai.com/user/K3NK",
+      "official_url": "https://civitai.com/models/2984096?modelVersionId=3383093",
+      "source_urls": [
+        "https://civarchive.com/models/2984096?modelVersionId=3383093",
+        "https://civitai.com/models/2984096?modelVersionId=3383093",
+        "https://civitai.com/images/144655430"
+      ],
+      "prompt_examples": [
+        "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] At 0.00s, the video begins with <Picture 1>, showing a woman standing in a warmly lit room. She has long dark hair and is wearing a black tank top. At 0.50s, she bends forward slightly, pulling her left breast toward her mouth with her right hand. At 1.00s, she takes her nipple into her mouth, beginning to suckle gently. Her facial expression becomes focused and pleasured. At 2.00s, while maintaining her grip on the nipple with her mouth, she begins to applaud slowly with both hands, clapping rhythmically. The breast remains firmly attached to her lips as she continues clapping. At 4.00s, she keeps sucking and clapping simultaneously, her body swaying slightly to the rhythm. The camera holds a medium shot capturing her upper body and facial expression.\n\noverall_soundscape: Soft sucking sounds, rhythmic clapping, gentle breathing, subtle moans of pleasure.\n\nnon_diegetic_music: A slow, sensual beat with deep bass pulses matching the clapping rhythm."
+      ],
+      "overlaps_with": [
+        "breastplay_e995_r8.safetensors",
+        "slop_bounce_e995_r8.safetensors",
+        "lactation-minimax_h3-v1.e02850_rank6.safetensors",
+        "titfuck101_e995_r8.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "minimax-jav-voice.safetensors",
+      "display_name": "minimax-jav-voice",
+      "in_release": true,
+      "sha256": "6198a007b4d7c8e6f8fabdcb9b3fabfd584f0dcc40a4ff04120373d195031fd1",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/minimax-jav-voice.safetensors",
+      "name": "JAV moans/喘ぎ声 - Audio Only [Minimax H3] v1.0",
+      "description": "映像ではなく音声だけに効く、日本語の喘ぎ声LoRA。セリフも日本語で書くのが前提。",
+      "usage": "音声専用：日本語の喘ぎ声。トリガー jpnMoans。セリフは日本語で（英語は未検証）。推奨強度は配布元に記載なし（サンプルメタデータで1.0使用）。",
+      "trigger": {
+        "words": [
+          "jpnMoans"
+        ],
+        "required": true,
+        "condition": "jpnMoans, she moans and says \"気持ちいい\" のように書く（台詞は日本語）"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 1, 2"
+      },
+      "author": "TwoMoreLurker",
+      "author_url": "https://civitai.com/user/TwoMoreLurker",
+      "official_url": "https://civitai.com/models/2902825?modelVersionId=3282509",
+      "source_urls": [
+        "https://civarchive.com/models/2902825?modelVersionId=3282509",
+        "https://civitai.com/models/2902825?modelVersionId=3282509",
+        "https://civitai.com/models/2902825",
+        "https://civitai.com/images/141356414"
+      ],
+      "prompt_examples": [
+        "jpnMoans, she breathes heavily",
+        "jpnMoans, she moans [loudly/quietly]",
+        "jpnMoans, she moans and says \"気持ちいい\"",
+        "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: Live-action, cinematic, static shot. jpnMoans. \n[Shot 1] A shot begins from the composition established by <Picture 1>. She lies on her back while his hips drive forward repeatedly, slamming hard against her with every thrust so there is no gap between their bodies, burying his hard cock deep into her pussy with heavy impact on every stroke. <Subject 1> (S1) maintains eye contact with the viewer. She moans loudly, saying <d>[Japanese]あっ気持ちいい</d>\n\n\noverall_soundscape:\nThe room is completely silent, except for the dialogue delivered by <Subject 1> (S1).\n\nnon_diegetic_music:\nN/A"
+      ],
+      "overlaps_with": [],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "HMPussyV2.safetensors",
+      "display_name": "HMPussyV2",
+      "in_release": true,
+      "sha256": "7b9559077d8ac623d52b64b438d8ad60cb85b31b6fecf011aab238b70962a2ed",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/HMPussyV2.safetensors",
+      "name": "HMPussy - Pussy/Anus LoRA V2",
+      "description": "女性器と肛門の見た目を補正するV2。指で広げる・見せる動作で学習し、prunedモデル基準で再学習。",
+      "usage": "女性器/肛門の解剖学補正（V2, pruned基準で再学習）。trainedWords: Pussy, vagina, anus。指・広げる・見せる動作で学習。V2の推奨強度は配布元に記載なし（旧版説明: 静止画版1.0、動画版0.35）。",
+      "trigger": {
+        "words": [
+          "Pussy",
+          "vagina",
+          "anus"
+        ],
+        "required": null,
+        "condition": "vagina / pussy / anus を明示し、形状・陰毛・開き方・カメラ位置を描写"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし"
+      },
+      "author": "HearmemanAI",
+      "author_url": "https://civitai.com/user/HearmemanAI",
+      "official_url": "https://civitai.com/models/2846342?modelVersionId=3436891",
+      "source_urls": [
+        "https://civarchive.com/models/2846342?modelVersionId=3436891",
+        "https://civitai.com/models/2846342?modelVersionId=3436891",
+        "https://civitai.com/images/147196098"
+      ],
+      "prompt_examples": [
+        "A low angle video, focusing on a petite latina as she puts both feet high up in the air, the camera is positioned on what seems to be a mattress and completely focused on her vagina that has dense pubic hair around the vaginal opening and the pubic mons, her anus is puckered and appears below her vagina it has a darker tone, she uses both hands to spread her labia to reveal her vaginal opening, she has black nail polish and long feminine nails with silver rings on her fingers, at the top of the frame her face is visible, she has a delightful youthful looking apperance with thin lips and a calm expression"
+      ],
+      "overlaps_with": [
+        "synth_pussy_e995_r8.safetensors",
+        "Pussy_HM_v1.safetensors",
+        "Squirt_HM_v2.safetensors.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Rough.Sex.safetensors",
+      "display_name": "Rough.Sex",
+      "in_release": true,
+      "sha256": "7c212b6f904db4f3841f74b08a1be334cbf9c68512d74c51138496ac15b095fd",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Rough.Sex.safetensors",
+      "name": "Rough Sex/Fucked Silly (H3-3D-V1)",
+      "description": "3D/CGI風の激しく速いピストンのセックスを出す。trainedWordsの長文をプロンプト先頭に置く。",
+      "usage": "3D/CGI風の激しいセックス。trainedWordsの長文をプロンプト先頭に。推奨強度は配布元に記載なし（サンプルメタデータで0.3–1.0、0.8が多い）。",
+      "trigger": {
+        "words": [
+          "This is a cgi video depicting a rough, intense, penetrative sex with male character performing, intense, fast thrusting motion penetrating female character with his erect penis"
+        ],
+        "required": true,
+        "condition": "先頭にトリガー文（CGI video depicting a rough, intense, penetrative sex ...）を入れ、体位を記述"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし。サンプル動画のメタデータにある値（作者の推奨ではなく参考）: 0.3, 0.6, 0.8, 1"
+      },
+      "author": "Shrekman17",
+      "author_url": "https://civitai.com/user/Shrekman17",
+      "official_url": "https://civitai.com/models/1332917?modelVersionId=3402996",
+      "source_urls": [
+        "https://civarchive.com/models/1332917?modelVersionId=3402996",
+        "https://civitai.com/models/1332917?modelVersionId=3402996",
+        "https://civitai.com/images/145556691",
+        "https://civitai.com/images/145546148"
+      ],
+      "prompt_examples": [
+        "Realistic, detailed, CGI video depicting a rough, intense, penetrative sex with male character performing, intense, fast thrusting motion penetrating female character with his erect penis\n\nFantasy game style, scene set in a dark forest at night with moon in the background, the woman is pale blonde elf, man is green skinned orc.\nOrc man hold waist of the elf with both of his hands intense strong grip around elf waist, helping her move up and down, on his penis.\nElf remains on top in a riding position, straddling the orc man. His cock is already fully inserted deep inside her vagina and stays clearly penetrating her for the entire duration. From the very first frame she drives extremely rapid, high-cadence vertical hip motion with short, aggressive strokes — minimal dwell time at the bottom, instant separation, and immediate rebound. The pace is blistering and relentless with zero build-up, maximum visible speed maintained from start to finish. Her hips lift and drop in a continuous, dense rhythm while her breasts bounce heavily with every impact. extremely rapid high-cadence pelvic motion, compact short-stroke movement, instant rebound, uninterrupted maximum speed, no slow-motion, no acceleration phase. Clear wet penetration is visible as the cock slides rapidly in and out of her vaginal opening. overall_soundscape: Loud, dense, rhythmic wet skin-on-skin impacts are tightly synchronized with every rapid stroke. Heavier wet slaps land on the deeper thrusts. Continuous heavy bre …(truncated; full prompt at source)",
+        "This is a cgi video depicting a rough, intense, penetrative sex with male character performing, intense, fast thrusting motion penetrating female character with his erect penis captures a dynamic, intimate moment between a woman and a man in a dimly lit, industrial-style room. The woman, dressed in a green sleeveless leotard with black straps, black combat boots, and a red headband, is bent over a metal railing. Her blonde hair is tied in a two long braids and man is pulling them as he penetrates her. She has green tattoos on her upper thighs and is wearing black garter straps. Her facial expression is one of intense concentration or effort, with her mouth slightly open and eyes partially closed. The man, positioned behind her, is partially visible. He is wearing a dark red shirt and black sneakers with white soles. His right arm is extended, gripping the woman's left hip, while his left hand is out of the frame. The man's skin is light, and his facial features are mostly obscured due to the angle and his position. In the background, there is a large, arched window with blurred, illuminated city lights outside. The room's floor is made of metal or concrete, adding to the industrial feel. The photograph is slightly blurred, emphasizing the movement and intensity of the moment. The overall color palette is muted, with greens, blacks, and reds standing out against the gray and brown background."
+      ],
+      "overlaps_with": [
+        "ass_jiggle_e995_r13.safetensors",
+        "slop_bounce_e995_r8.safetensors",
+        "slop_twerk_e995_r8.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "H3_speed_slider_1.1.safetensors",
+      "display_name": "H3_speed_slider_1.1",
+      "in_release": true,
+      "sha256": "593b074e8eb17bf9f858c3586fc12f53038dbfdd9634e146fe34a17e2661ca40",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/H3_speed_slider_1.1.safetensors",
+      "name": "✦ Motion speed slider for H3 MiniMax - by FoS v1.0",
+      "description": "動きの速さを変えるスライダー。強度マイナスで遅く、プラスで速くなる。他LoRA併用で弱まることも。",
+      "usage": "動きの速さを調整するスライダーLoRA（v1.0内の H3_speed_slider_1.1 ファイル）。トリガー語不要（trainedWords: slow / fast は任意で追加可）。マイナスで動きが遅くなる：作者コメントでは \"a woman runs quickly along a sunny park path\" を -16 にすると走りが歩きになる。プラスは速くする方向（スライダー名・trainedWords fast より。プラス側の具体例は配布元に記載なし）。最適範囲 -8〜+8、±10付近からプロンプト追従が落ちる。他のLoRAと併用するとスライダー効果が弱まる/打ち消されることがある（作者注意）。サンプルに強度メタデータなし。",
+      "trigger": {
+        "words": [
+          "slow",
+          "fast"
+        ],
+        "required": false,
+        "condition": "トリガー不要。強度の符号で速度を指定（−で遅く、＋で速く）。動作は普通に記述し、必要なら slow / fast を添える"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "−8〜8",
+        "note": "−8〜+8。出典: model page（Optimal range +8/-8、±10付近からプロンプト追従が低下。推奨の単一値は配布元に記載なし）"
+      },
+      "author": "FrogOnStilts",
+      "author_url": "https://civitai.com/user/FrogOnStilts",
+      "official_url": "https://civitai.com/models/2951265?modelVersionId=3342524",
+      "source_urls": [
+        "https://civarchive.com/models/2951265?modelVersionId=3342524",
+        "https://civitai.com/models/2951265?modelVersionId=3342524",
+        "https://civitai.com/images/143304711"
+      ],
+      "prompt_examples": [
+        "a woman runs quickly along a sunny park path"
+      ],
+      "overlaps_with": [
+        "motion_booster_v2_mlp_e995_r8.safetensors",
+        "final_cut_e995_r6.safetensors",
+        "smooth_slowmotion_e995_r8.safetensors",
+        "PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "HMNSFW-Extreme-Realism.safetensors",
+      "display_name": "HMNSFW-Extreme-Realism",
+      "in_release": true,
+      "sha256": "55aa39239ea4b408dee601cb0fa49157ec13fe2a54eccbb2fb725b124e43c1b5",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/HMNSFW-Extreme-Realism.safetensors",
+      "name": "HMNSFW - AIO Sex LoRA V3 - Extreme Realism",
+      "description": "散文のプロンプトから音声と動きの付いたリアルなセックスを作る汎用AIOのV3。V2.5の後継。",
+      "usage": "汎用NSFW（AIO）の V3 = Extreme Realism（V2.5の後継、同じCivitaiモデル）。シンプルな散文プロンプトから音声・動き付きのリアルなセックスシーンを生成。トリガー語なし。強度0.6–1.0（バージョン説明）。作者設定: fl2va int8 convrot モデル、Euler/Beta、18 steps、Turbo LoRAなし（Turbo併用でも良好と作者）。既知の制限: 肛門を外すことがある・高強度でカクつく・粗い粒子の映像になることがある→シードを変えて再試行。作者サンプルは「Grainy handheld phone footage in ...」のように撮影スタイル・場所・人物・行為を散文で書く形式。サンプルに強度メタデータなし。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー不要。撮影スタイル（スマホ手持ち等）・場所・照明・人物・行為を散文で具体的に書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.6〜1.0",
+        "note": "0.6〜1.0。出典: version page（Recommended strength: 0.6-1.0。単一の推奨値は記載なし）"
+      },
+      "author": "HearmemanAI",
+      "author_url": "https://civitai.com/user/HearmemanAI",
+      "official_url": "https://civitai.com/models/2834417?modelVersionId=3446189",
+      "source_urls": [
+        "https://civarchive.com/models/2834417?modelVersionId=3446189",
+        "https://civitai.com/models/2834417?modelVersionId=3446189",
+        "https://civitai.com/images/147684968",
+        "https://civitai.com/images/147697105"
+      ],
+      "prompt_examples": [
+        "Grainy cellphone footage showing an intense sexual penetration scene, A 22-year-old slim, toned woman with light tan skin, visible abs and medium perky breasts lies on her back, her honey-blonde hair in two loose braids with curly strands framing her face. She wears big round orange glasses, a thin gold chain and a white crop tank with a colorful print, pulled up above her bare breasts. Her legs are spread wide and bent up, one hand holding the back of her thigh, the other gripping the pillow. In the bottom of the frame, His cock penetrates her shavd pussy in slow deliberate strokes, the viewer pulls back his hips completely to reveal his full penis followed by an immediate deep insertion, her lips stretching around the shaft of this penis and closing slightly each time he pulls away.\n\nShe moans in a high pitched voice, almost crying out loud, \"Ahh fuck, I can't wait to fool all the gooners with this shit\"\n Each thrust makes her breasts bounce and her stomach tighten. She looks straight into the lens through her glasses, panting and moaning with every stroke.",
+        "Grainy handheld phone footage in a mid-range hotel room at night, lit by one harsh bedside lamp, shot from an overhead angle of A man that is towering over a woman and thrusts his penis into her by moving his hips back and forth.\na room-service tray and the city glowing through sheer curtains. the camera is looking down at a 22-year-old tiny, petite woman with fair skin, a messy dark ponytail and tiny, almost flat tits with small pink nipples lies on her back on the left side of the bed, the man is gripping her hips, He drives his pelvis straight forward into her and pulls them straight back, in a horizontal back-and-forth thrust at a fast, steady pace. His thick veiny cock slides fully in and out of On the top of the frame, sitting on the bed is her 24-year-old fat friend sits propped against the headboard in an oversized hotel robe, arms crossed over her soft belly, eating fries. She doesn't look at them, just stares at the TV and rolls her eyes at every moan. She sighs and says, \"Babe, you said this was a girls' trip,\" then turns the TV volume up. Fast skin slaps, wet squelching, the bed creaking, the TV murmuring and high moans."
+      ],
+      "overlaps_with": [
+        "NSFWunlocked3_e995_r12.safetensors",
+        "final_cut_e995_r6.safetensors",
+        "HMNSFW-AIO-V2.5.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "h3-cunnilingus-step16000-k3nk-r16-k3nk.safetensors",
+      "display_name": "h3-cunnilingus-step16000-k3nk-r16-k3nk",
+      "in_release": true,
+      "sha256": "e9882c54a15fdc62ffe72af763527aee457758894c88cac6ed3ffd700402ffe7",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/h3-cunnilingus-step16000-k3nk-r16-k3nk.safetensors",
+      "name": "Cunnilingus - MiniMax H3 LoRa - K3NK MiniMax H3 - v1.0",
+      "description": "クンニリングス（女性器を舐める）を映像と音声で出す。T2V・I2V・REF2VAのプロンプト例がある。",
+      "usage": "クンニリングスLoRA（v1.0、作者 K3NK）。映像+音声で学習（121本、512x512、Rank 16）。trainedWords は cunn1l1ngu5。作者サンプル12件中6件（初期のT2V/スタイル例）は先頭に付与、残り6件（後から追加のT2V/I2V/REF2VA例）は未使用で自然文の動作記述で発火→トリガーは任意（付けると確実）。モデル説明に T2V / I2V / REF2VA のプロンプト例あり：I2Vは <Picture 1> の人物・背景・構図を固定し時刻指定で相手が入ってきて舐める流れ、音は overall_soundscape で指定。推奨強度は配布元に記載なし（サンプルメタデータにも本LoRAの強度なし。併用の Turbo/蒸留系LoRAは0.3–0.75）。ワークフローは作者動画に埋め込み。",
+      "trigger": {
+        "words": [
+          "cunn1l1ngu5"
+        ],
+        "required": false,
+        "condition": "cunn1l1ngu5 を先頭に付けると確実（任意）。脚を開いた相手の間で舌で陰核・陰唇を舐め吸う動作を時刻付きで記述、音は overall_soundscape で指定"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし"
+      },
+      "author": "K3NK",
+      "author_url": "https://civitai.com/user/K3NK",
+      "official_url": "https://civitai.com/models/3013815?modelVersionId=3420786",
+      "source_urls": [
+        "https://civarchive.com/models/3013815?modelVersionId=3420786",
+        "https://civitai.com/models/3013815?modelVersionId=3420786",
+        "https://civitai.com/images/146387556",
+        "https://civitai.com/images/147373523",
+        "https://civitai.com/images/147373540"
+      ],
+      "prompt_examples": [
+        "cunn1l1ngu5, A woman is lying on her back with her legs spread apart, revealinging her vulva. The man is positioned between her legs, performing cunnilingus. He is using his tongue to lick and suck the clitoris and labia of the woman. His hands are placed on her hips, holding her steady while he performs the act. The woman's facial expressions suggest she is enjoying the experience, with her eyes closed and a relaxed posture. the camera then zoom in onto a closeup of the womna's vagina being licked by th eman. The lighting in bright, illuminatingating the scene, highlighting the details of their bodies and the action taking place.",
+        "A woman lies on her back with her legs spread apart, exposing her vulva. Another woman is positioned between her legs, performing cunnilingus. She uses her tongue to lick and suck the clitoris and labia in a rhythmic pattern. Her hands are placed on the other woman's hips, holding her steady while she performs the act. The woman receiving the cunnilingus has her eyes closed and a relaxed posture, enjoying the experience. Visible muscle tension and slight movements of the hips show her pleasure. The woman performing cunnilingus has her mouth open, actively engaged in the act throughout the 14-second video. Bright lighting illuminates the scene, highlighting the details of their bodies and the action taking place.\n",
+        "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] The video opens exactly on <Picture 1>, preserving the woman's appearance, clothing, hair, camera framing, lighting, AND THE ENTIRE BACKGROUND AND ENVIRONMENT exactly as in the reference image throughout the entire 14-second video. The background never changes — it remains identical to <Picture 1> from start to finish. No furniture or objects are added or removed. At 00:00.000 she lies on her back with her legs spread apart, her vulva already exposed and visible. From 00:00.000 to 00:03.000 another woman enters the frame from the side and kneels in front of her. From 00:03.000 to 00:14.000 she begins licking and sucking on the exposed clitoris and labia, her tongue moving in slow deliberate circles. Her hands are placed on the other woman's hips, holding her steady while she performs the act. The woman receiving the cunnilingus has her eyes closed and a relaxed posture, enjoying the experience. Visible muscle tension and slight movements of the hips show her pleasure. The woman performing cunnilingus has her mouth open, actively engaged in the act throughout the remainder of the shot.\n\noverall_soundscape: Wet oral sucking sounds, tongue movements, both women's moans and sighs of pleasure, their breathing, skin contact sounds, continuous throughout the 14 seconds.\n\nnon_diegetic_music: None.\n"
+      ],
+      "overlaps_with": [],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "cxy_kiss_v03_000002000.safetensors",
+      "display_name": "cxy_kiss_v03_000002000",
+      "in_release": true,
+      "sha256": "0cea499704d8532bceda8d80ff6afd99923beedad1ef648efcb09e37326ed868",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/cxy_kiss_v03_000002000.safetensors",
+      "name": "H3 Cxy Kiss Lora v0.3",
+      "description": "キス動作LoRAのV0.3（2000ステップ版）。口の接触と連続性を改善したが、舌の硬さが残る。",
+      "usage": "キス動作LoRA（V0.3 Beta、2000ステップ版、作者 CxyGodKiss）。約300本の動画で学習。トリガー語なし。キスの動き・口の接触・連続性を改善する目的。既知の限界として、舌の動きが硬い・口の相互作用が不自然・反復運動が出ることがある。推奨強度は 0.5–1.0（作者のHugging Face README。CivArchive/CivitaiのV0.3説明には強度記載なし）。推奨ベースは MiniMax H3 Hybrid FL2VA / Ref2VA、Turbo LoRA v4 強度1.0、Ref2VAワークフロー推奨。作者サンプルにプロンプト本文はなく、ワークフローメタ（hybrid fl2va、Turbo v4 強度1、res_multistep、8 steps）のみ。Civitaiの掲載は2026-10-26に削除済みで、同一SHA256をCivArchive（modelVersionId=3424427、ファイル名は cxy_kiss_v3_000002000.safetensors）と公式HF（https://huggingface.co/CxyGodKiss/cxy_kiss_h3）で確認。同モデルにv0.1/v0.2があり、HFにはより新しいV0.4（500ステップ、別ハッシュ）もあるが、本リリースのファイルはV0.3の2000ステップ。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー不要。二人のキス動作（口の接触・動きの連続）を自然文で具体的に書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.5〜1.0",
+        "note": "0.5〜1.0（作者HF README）。出典: Hugging Face README (CxyGodKiss/cxy_kiss_h3)"
+      },
+      "author": "CxyGodKiss",
+      "author_url": "https://huggingface.co/CxyGodKiss",
+      "official_url": "https://civarchive.com/models/2842199?modelVersionId=3424427",
+      "source_urls": [
+        "https://civarchive.com/models/2842199?modelVersionId=3424427",
+        "https://civitai.com/models/2842199?modelVersionId=3424427",
+        "https://huggingface.co/CxyGodKiss/cxy_kiss_h3"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "tongue_kiss_merge_e995_r8.safetensors",
+        "cxy_kiss_lora_h3_v02_step1200.safetensors",
+        "cxy_kiss_v3_000002200.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "analMinimax_v1.safetensors",
+      "display_name": "analMinimax_v1",
+      "in_release": true,
+      "sha256": "b644eac3bc5b1ae49214d0fb8b45a471af8d22f0a41adddc13cb4277aced40d0",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/analMinimax_v1.safetensors",
+      "name": "Anal - MiniMax",
+      "description": "アナルセックスを主観（POV）視点で出すLoRA。作者の説明は「Anal pov lora」の一文のみ。",
+      "usage": "アナルセックス（POV）用LoRA（v1、作者 promptedpixel）。モデル説明は 'Anal pov lora for anal sex' のみ。トリガー語なし（trainedWords空）。推奨強度は配布元に記載なし（作者サンプルにも強度メタデータなし。プロンプトは 'Anal' のみ）。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー不要。アナルセックス（POV）を自然文で記述"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし"
+      },
+      "author": "promptedpixel",
+      "author_url": "https://civitai.com/user/promptedpixel",
+      "official_url": "https://civitai.com/models/3031553?modelVersionId=3443995",
+      "source_urls": [
+        "https://civarchive.com/models/3031553?modelVersionId=3443995",
+        "https://civitai.com/models/3031553?modelVersionId=3443995",
+        "https://civitai.com/images/147582289",
+        "https://civitai.com/images/147582758"
+      ],
+      "prompt_examples": [
+        "Anal"
+      ],
+      "overlaps_with": [
+        "silver_anel_warmup_mlp_e995_r8.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "H3_VBVR_Pro-V2.safetensors",
+      "display_name": "H3_VBVR_Pro-V2",
+      "in_release": true,
+      "sha256": "cb3e9f2e395f63e0325213c0b802f26e6d4b6b1caf3f714a969b9aa56242bccb",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/H3_VBVR_Pro-V2.safetensors",
+      "name": "H3 VBVR Pro V2",
+      "description": "画風を変えずに、指示への従い方と動きのつながりを良くする推論LoRA。モーションLoRAと併用可。",
+      "usage": "一般用途のビデオ推論（VBVR）LoRA（H3 VBVR Pro V2、作者 MisticRain69）。視覚スタイルは変えず、プロンプト追従・時間的一貫性・意図的な動きを改善する（モーションLoRAではなく、それらと併用可）。NSFW/非NSFWのどちらでも使えると作者が明記。V2は VBVR Pro SFTデータセットのサブセットを、より高解像度・Rank 128（V1は16）・改善したハイパーパラメータで学習し、V1より指示に忠実。stock MiniMax H3 と Eros max beta 6 での開始強度は 1.0（V1でEros時に0.5へ下げる案内はV2では不要。作例も1.0）。sexy / physics / busty / curvy などの語は強調されやすいので、中立的な体型にしたい場合は書かない。トリガー語なし。動作は順を追って具体的・字義どおりに書く。作者のV2サンプルはI2V形式（<Picture 1>参照）。T2Vの検証状況はV2説明に記載なし。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー不要。起こる動作を順を追って具体的・字義どおりに書く（一般用途のプロンプト追従LoRA）"
+      },
+      "strength": {
+        "recommended": 1.0,
+        "range": null,
+        "note": "1.0。出典: version description (CivArchive)"
+      },
+      "author": "MisticRain69",
+      "author_url": "https://civitai.com/user/MisticRain69",
+      "official_url": "https://civitai.com/models/2497207?modelVersionId=3449495",
+      "source_urls": [
+        "https://civarchive.com/models/2497207?modelVersionId=3449495",
+        "https://civitai.com/models/2497207?modelVersionId=3449495",
+        "https://civitai.com/images/147868347",
+        "https://civitai.com/images/147849631"
+      ],
+      "prompt_examples": [
+        "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.\n\nintegrated_multimodal_description: [Shot 1] 2D-animated, the gray-and-white female wolf with red eyes from <Picture 1> moves both hands away from her breasts and his penis and places them up near her face. She bends both arms and presses the points of her elbows firmly into the outer sides of her breasts to squeeze them together around his penis. She tilts her head up and looks at him with her muzzle facing upward while she slides her breasts up and down along the shaft, keeping the elbows locked against her chest and the breasts pressed flat around it.\n\noverall_soundscape: The female wolf’s soft breathing over quiet room ambience.\n\nnon_diegetic_music: N/A",
+        "For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced. integrated_multimodal_description: [Shot 1] 2D-animated, cel-shaded with bold black outlines, a medium shot frames the white-furred wolf woman with black hair and red eyes from <Picture 1> gathers her breasts around the penis. She quickly slides her breasts up and down the mans penis with smooth continuous motion. She blinks a few times. overall_soundscape: Wet cupped claps and the wolf woman’s soft panting and moaning over quiet room ambience. non_diegetic_music: N/A"
+      ],
+      "overlaps_with": [
+        "VBVR_e995_r48.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Cinema-MH3-V02_000010000.safetensors",
+      "display_name": "Cinema-MH3-V02_000010000",
+      "in_release": true,
+      "sha256": "cf7d8e1aeec12c757e0b557591fe493b2f50590a1e0e7b017e29e7268a39496b",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Cinema-MH3-V02_000010000.safetensors",
+      "name": "Cinematic Style LoRA + Detail Enhancer for MiniMax H3",
+      "description": "画角・レンズ・照明・フィルム感を強める映画風スタイルLoRA。動きや人物はプロンプトで指定。",
+      "usage": "映画的な画作りのスタイルLoRA（v2.0 + Detail Enhancer、作者 Astroburner）。キャラクターLoRAではなく、特定の作品ルックを固定するものでもない。画角・カメラ位置・レンズ・照明・フィルム質感を強める一般用途のシネマトグラフィLoRAで、ジャンルや人物・衣装・動作はプロンプト側で指定する。トリガー ASTROCINEMAV01K2T を integrated_multimodal_description の先頭付近に置く（K2Tの表記は学習どおり変更不可）。ショットサイズ・カメラの高さ/角度・レンズ・動き・光源を具体的に書く（「cinematic」だけは非推奨）。動き・演技・音声はH3本体の役割なので別途記述。推奨強度は配布元に記載なし（サンプルにも本LoRAの強度メタデータなし。作者サンプルは Euler、20 steps、cfg 1）。",
+      "trigger": {
+        "words": [
+          "ASTROCINEMAV01K2T"
+        ],
+        "required": true,
+        "condition": "integrated_multimodal_description の先頭付近に ASTROCINEMAV01K2T を置き、ショットサイズ・カメラ位置・レンズ・照明を具体的に書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし"
+      },
+      "author": "Astroburner",
+      "author_url": "https://civitai.com/user/Astroburner",
+      "official_url": "https://civitai.com/models/2849726?modelVersionId=3278719",
+      "source_urls": [
+        "https://civarchive.com/models/2849726?modelVersionId=3278719",
+        "https://civitai.com/models/2849726?modelVersionId=3278719",
+        "https://civitai.com/images/141232513",
+        "https://civitai.com/images/141232272"
+      ],
+      "prompt_examples": [
+        "integrated_multimodal_description: [Shot 1] ASTROCINEMAV01K2T depicts the atmospheric opening image of a live-action mystery film in a native 16:9 widescreen composition. No cuts; one continuous shot throughout. Before sunrise, an isolated one-story desert motel sits beside an empty two-lane highway, its turquoise doors and sun-faded peach walls barely visible beneath a vast indigo sky. A tall roadside sign reading \"VACANCY\" has only three working red neon letters, and a shallow swimming pool is empty except for windblown tumbleweed and a single white plastic chair lying on its side. A pale blue 1980s sedan enters from the extreme-left background with one headlight dimmer than the other, slows without signaling, and turns into the gravel lot. No driver is clearly visible through the windshield. The camera begins six inches above the cracked asphalt in a very low-angle extreme-wide frame on a 24 mm anamorphic lens, with blurred thorny weeds crossing the immediate foreground. It performs a slow, perfectly controlled dolly backward with medium amplitude as the car approaches, preserving the motel sign high in the left third and the empty pool on the right. When the sedan passes close to the lens, its headlight creates a restrained horizontal flare and briefly overexposes dust suspended in the air; exposure recovers naturally rather than snapping. The camera continues backward until the vehicle stops outside room \"07\", now framed as a balanced but uneasy wide shot. The engine remains running. One warm bathroom light switches on inside the room although nobody has left the car. A thin curtain moves behind the glass, then becomes still. Use tactile 35 mm film grain, slightly faded cyan and coral color separation, cool predawn ambient light, dirty red neon halation, gentle gate weave, controlled black levels, soft edge falloff, and subtle heat-haze distortion beginning near the horizon even at this early hour. There is no dialogue and no explanatory action. Hold on the running car, illuminated room, and empty exterior corridor long enough for the audience to understand that the motel was waiting before the traveler arrived.\noverall_soundscape: Dry desert wind moves through scrub, neon transformers buzz unevenly, the sedan's tired engine idles with a faint belt squeal, gravel settles beneath cooling tires, a distant freight train gives one low horn, and an unseen metal sign taps softly against its mounting. The bathroom switch produces one dry click from inside room 07, followed by the quiet flutter of a curtain.\nnon_diegetic_music: A single sustained bass-clarinet tone and a nearly inaudible bowed-vibraphone harmonic enter only after the room light activates. Both remain static and unresolved, fading beneath the idling engine rather than announcing danger.",
+        "integrated_multimodal_description: [Shot 1] ASTROCINEMAV01K2T depicts a slow-burn live-action psychological mystery in a native 16:9 widescreen composition, photographed on a 50 mm spherical lens with a desaturated green-and-tobacco palette, underexposed 35 mm grain, mild gate weave, creamy halation around practical fluorescents, and softly rolled highlights. An older South Asian man in his early sixties waits alone on an underground railway platform after midnight, placed far to the right of an asymmetrical extreme-wide frame. He wears a carefully buttoned camel overcoat over a burgundy waistcoat, white shirt, loosened tie, polished brown shoes, and carries an old black leather doctor's case. The camera remains static at a slightly high angle from across the tracks; empty tiled space dominates the left side, a broken analog clock reads \"12:17\", and pale fluorescent tubes flicker in sequence toward a tunnel. A newspaper page skitters along the platform although the air is still. [Shot 2] At 00:03.700, the camera pushes in with small amplitude at an almost imperceptible speed, tightening to a medium-long frame as a train wind begins without any visible train. The man (S1), with a dry baritone, slow deliberate diction, and educated Indian-English accent, looks toward the black tunnel and asks <d>[English] Did you follow me here?</d> No one answers. His grip tightens on the case, and every fluorescent light behind him switches off one by one, each pop advancing toward his position. [Shot 3] At 00:07.100, the camera cuts to an extreme close-up of the clock face at a steep Dutch angle; the second hand runs backward and stops. Focus racks to the convex reflection in the clock glass, where a small girl in a red wool coat stands directly behind the man, though the platform itself remains empty when the camera tilts down. The final fluorescent tube dies, leaving only a cold blue tunnel light and the glint of his frightened eye. A child's soft inhale is heard immediately beside the microphone.\noverall_soundscape: Distant ventilation hum, faint electrical buzz, the scratch of paper over tile, intermittent fluorescent pops, leather creaking under the man's hand, and a growing subterranean wind create a sparse three-dimensional station ambience. The impossible backward clock adds a dry mechanical ticking that ceases just before the final breath.\nnon_diegetic_music: A nearly subliminal cluster of bowed vibraphone, bass clarinet, and glass harmonics grows without a clear beat. One muted piano note sounds when the red-coated reflection appears, then its resonance is allowed to decay into darkness."
+      ],
+      "overlaps_with": [],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors",
+      "display_name": "PornMaster_MMH3_Fast_motion_slider_V1_000000060",
+      "in_release": true,
+      "sha256": "bcc0f764971a4c790d156d303547e3827b44eb8f6c74bc55062d051f827319a4",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors",
+      "name": "PornMaster MMH3 Fast Motion Slider V1",
+      "description": "動きの速さのスライダー。プラスで速く、マイナスで遅い。H3内蔵の速さ表現を極端にする。",
+      "usage": "動きの速さスライダーLoRA（PornMaster MMH3 Fast Motion Slider V1、作者 iamddtla）。H3 に内蔵の fast / slow motion をより極端にするもので、新しい概念は追加しない。LoRA強度のプラスで動作が速く、マイナスで遅くなる。作者の範囲は +5〜−5（±5を超えると速すぎ／遅すぎになる）。トリガー語は不要（作者）。任意で、プラス強度のとき 'the person moves at fast speed, performing the action quickly and energetically. fast motion.'、マイナス強度のとき 'the person moves at slow speed, performing the action slowly and deliberately. slow motion.' を入れられる。強度を変える場合は全編に効く（動画の途中だけ変えるのは不可。作者は分割生成を推奨）。同作者に V2（範囲 +10〜−10、ファイルが小さく背景への影響を減らした版、別ハッシュ）があるが、本リリースのファイルは V1（SHA256一致）。サンプル動画にプロンプトメタデータは無く、プロンプト例は作者のトリガー文のみ。既存の H3_speed_slider_1.1（FrogOnStilts）とは別の作者のスライダー。",
+      "trigger": {
+        "words": [
+          "the person moves at fast speed, performing the action quickly and energetically. fast motion.",
+          "the person moves at slow speed, performing the action slowly and deliberately. slow motion."
+        ],
+        "required": false,
+        "condition": "トリガー不要。強度の符号で速度を指定（＋で速く、−で遅く、範囲 ±5）。任意でトリガー文を添える"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "−5〜5",
+        "note": "−5〜+5。出典: version description (Civitai / CivArchive)。±5超は速すぎ／遅すぎ。推奨の単一値は配布元に記載なし"
+      },
+      "author": "iamddtla",
+      "author_url": "https://civitai.com/user/iamddtla",
+      "official_url": "https://civitai.com/models/2948513?modelVersionId=3339145",
+      "source_urls": [
+        "https://civarchive.com/models/2948513?modelVersionId=3339145",
+        "https://civitai.com/models/2948513?modelVersionId=3339145"
+      ],
+      "prompt_examples": [
+        "the person moves at fast speed, performing the action quickly and energetically. fast motion.",
+        "the person moves at slow speed, performing the action slowly and deliberately. slow motion."
+      ],
+      "overlaps_with": [
+        "motion_booster_v2_mlp_e995_r8.safetensors",
+        "final_cut_e995_r6.safetensors",
+        "smooth_slowmotion_e995_r8.safetensors",
+        "H3_speed_slider_1.1.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "h3_base_dildo_v1.0_9250.safetensors",
+      "display_name": "h3_base_dildo_v1.0_9250",
+      "in_release": true,
+      "sha256": "7225366303616fb9cd432c3e3d2fcca7878cc4768c6fb1f6d0131e2f47939051",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/h3_base_dildo_v1.0_9250.safetensors",
+      "name": "v1.0-H3 Solo Dildo",
+      "description": "ディルドが膣に出入りする動きを出す。仰向け・横向き・吸盤ディルドに乗る姿勢で学習した。",
+      "usage": "ディルドが膣に出入りする動きを出すLoRA（Solo Dildo の MiniMax H3 版 v1.0、作者 Generation3dX）。H3ベース(Int8 convrot)に ai-toolkit で学習。ステップ0–3000: 仰向けでおもちゃを挿入した実写の女性31本(5秒)、3000–6000: 横向き(後ろから)24本、6000–9250: 吸盤ディルドの上で上下に跳ねる48本。作者は TenStrip の 10ErosMax との併用を強く推奨（H3ベースでも使えるが、H3は陰唇・膣の広がりをほぼ理解しておらずLoRAだけでは補えない。10Eros単体ではこの動作が苦手で、10Eros＋本LoRAが最良）。FL2VA と Ref2VA の両方で動作（10Erosはハイブリッド）。2人が映るカットはH3では緻密な構造のプロンプトが必要（作者の作例を参照）。同じモデルページに LTX 版・Wan2.2 版もあるが別ファイル（本ファイルは H3 版 v1.0、9250ステップ）。H3版に trainedWords は無い。サンプル動画にプロンプトのメタデータは無い。",
+      "trigger": {
+        "words": [],
+        "required": null,
+        "condition": "トリガー語の記載なし（H3版に trainedWords なし）。ディルドが膣に出入りする動作を自然文で書く。10ErosMax と併用、強度1.0"
+      },
+      "strength": {
+        "recommended": 1.0,
+        "range": null,
+        "note": "1.0（全テストで使用）。出典: model page (Civitai)。作者『全テスト・作例で強度1.0を使用。他の強度は効果が変わる可能性があるので実験を』"
+      },
+      "author": "Generation3dX",
+      "author_url": "https://civitai.com/user/Generation3dX",
+      "official_url": "https://civitai.com/models/1707303?modelVersionId=3378450",
+      "source_urls": [
+        "https://civitai.com/models/1707303?modelVersionId=3378450"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "MM-H3.2520-.2520Dildo.2520Ride.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "MM-H3.2520-.2520Dildo.2520Ride.safetensors",
+      "display_name": "MM-H3 - Dildo Ride",
+      "in_release": true,
+      "sha256": "99e00ccfe03e0e1da34def7509c88a998d68b1bec033e3d80dc24457b98eee8a",
+      "download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/MM-H3.2520-.2520Dildo.2520Ride.safetensors",
+      "name": "Dildo Ride Minimax H3",
+      "description": "女性がディルドにまたがり、体を上下させて出し入れする動作を出す。前後や高低の視点を指定できる。",
+      "usage": "女性がディルドにまたがり、体を上下させてディルドが膣に出入りする動作のLoRA（作者 kermitfrog1202）。作者記載のトリガー文を書き、視点は 'viewed from the front' / 'viewed from behind' / 'viewed from a high angle' / 'viewed from a low angle' のいずれかを加えて指定する。作者は自作の Free Pussy LoRA との併用を推奨。利用者コメント: Ref2V でも動く（強度は下げた方がよい。ディルド等の物体を参照画像に足せる）。推奨強度は配布元に記載なし。サンプルにプロンプトのメタデータは無い。元作者はCivitaiでBAN済みで、CivArchive経由で確認（SHA256一致）。",
+      "trigger": {
+        "words": [
+          "She rides a dildo, moving her body up and down as the dildo slides in and out of her vagina."
+        ],
+        "required": true,
+        "condition": "作者記載のトリガー文をそのまま書き、視点（front / behind / high angle / low angle）を追加"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "配布元に記載なし"
+      },
+      "author": "kermitfrog1202",
+      "author_url": "https://civarchive.com/users/kermitfrog1202",
+      "official_url": "https://civarchive.com/models/3000176?modelVersionId=3403118",
+      "source_urls": [
+        "https://civarchive.com/models/3000176?modelVersionId=3403118",
+        "https://civitai.com/models/3000176?modelVersionId=3403118",
+        "https://civarchive.com/sha256/99e00ccfe03e0e1da34def7509c88a998d68b1bec033e3d80dc24457b98eee8a"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "h3_base_dildo_v1.0_9250.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "personal",
+      "filename": "Ending_Reaction_Booster.safetensors",
+      "display_name": "Ending Reaction Booster",
+      "in_release": false,
+      "sha256": "0b5eca00e8c1a80eea01e41f0cac7ef495a46915ebd0eb1a62786007e0a79cfc",
+      "download_url": null,
+      "name": "Can't Stop Shaking! | H3 Ending Reaction Booster",
+      "description": "行為の後の余韻を出す。絶頂後に太もも・腰が細かく震え、背中を反らす反応と表情を作る。",
+      "usage": "行為が終わった後の余韻（絶頂後の細かい震え）を出す『エンディングショット用』LoRA。動作全体を作る主LoRAではない。FourBunnyの Motion Booster が過程、本LoRAが終わった後の反応を担当する使い分け。使い方: 先に男性が止まってフレームから出る → その後に彼女の余韻の反応を書く。太もも・膝・腰・下腹部の高頻度・低振幅の震えを細かく書く（大きく暴れる動きは苦手）。背中を反らす・頭をのけぞらせる・体を丸める動きと組み合わせる。表情は痛みではなく快感に圧倒された様子で書く。FL2VA 推奨（強度0.85）。REF2VA は不安定で非推奨（専用版は今後予定）。顔の一貫性が落ちたら表情描写を簡単にし、重みを少し下げる。主に騎乗位・正常位・後背位で学習。性器は学習していないので、細部は他のLoRAと併用。実験的なプレビュー版。",
+      "trigger": {
+        "words": [
+          "endbody1",
+          "endface1"
+        ],
+        "required": true,
+        "condition": "endbody1 が体の反応、endface1 が表情を制御。両方の併用も可（作者）"
+      },
+      "strength": {
+        "recommended": 0.85,
+        "range": null,
+        "note": "作者の推奨重み（FL2VAでの使用）。REF2VAは非推奨"
+      },
+      "author": "FourBunny",
+      "author_url": "https://civitai.com/user/FourBunny",
+      "official_url": "https://civitai.com/models/2867574?modelVersionId=3239680",
+      "source_urls": [
+        "https://civitai.com/models/2867574?modelVersionId=3239680"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "Motion_FL2VA_v2.safetensors"
+      ],
+      "confidence": "推定"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "NSFWunlocked3_e995_r12.safetensors",
+      "display_name": "NSFWunlocked3_e995_r12.safetensors",
+      "in_release": false,
+      "sha256": "18c15cf680f4ffce20d505627a95c0fcfbedf3bb2b74e5091362be160fb6cef7",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/NSFWunlocked3_e995_r12.safetensors",
+      "name": "NSFW Unlocked（The_Midnight_Lab）の抽出版",
+      "description": "モデルの性描写全般をさらに強める汎用版。挿入・抜去や音声など複雑な場面に役立つ。",
+      "usage": "モデルが元々持っている性描写をさらに強める汎用版。挿入・抜去・音声のある複雑で露骨な連続シーンに役立つことがある（TenStripのカード）。ランクを高めに残してあるため、強度1.0では見た目への影響とプロンプトへの影響がはっきり出る。そのため0.4〜0.8で使う。Eros / Sulphur3 系モデルに重ねる補強用。",
+      "trigger": {
+        "words": [],
+        "required": null,
+        "condition": "モデルカードにトリガーの記載なし。元LoRA（旧版 M3_Unlocked_v2）のトリガーは nude, topless, bare breasts, naked, completely unclothed。この抽出版で必要かは不明"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.4〜0.8",
+        "note": "TenStripのカード。強度1.0だと影響が大きいため"
+      },
+      "author": "元LoRA: The_Midnight_Lab ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/The_Midnight_Lab",
+      "original_authors": [
+        {
+          "name": "The_Midnight_Lab",
+          "url": "https://civitai.com/user/The_Midnight_Lab"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2925727/minimax-h3-nsfw-unlocked",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/NSFWunlocked3_e995_r12.safetensors",
+        "https://civitai.com/models/2925727/minimax-h3-nsfw-unlocked"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "M3_Unlocked_v2.safetensors",
+        "HMNSFW-AIO-V2.5.safetensors",
+        "HMNSFW-Extreme-Realism.safetensors",
+        "Mystic_FL2VA_v4.safetensors",
+        "MysticXXX_MMH3-V5.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "VBVR_e995_r48.safetensors",
+      "display_name": "VBVR_e995_r48.safetensors",
+      "in_release": false,
+      "sha256": "ebb19f8832984c885c58de2488bed228b14545da273c9f22a562f01fd5fb2721",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/VBVR_e995_r48.safetensors",
+      "name": "VBVR Pro v2（MisticRain69）の抽出版",
+      "description": "主にNSFW向けの推論LoRAの抽出版。3D/アニメ調の動きを強め、1.0を大きく超えて使う。",
+      "usage": "推論(reasoning)LoRAで、主にNSFW向けとして使う。元が128ランクと大きく、抽出で拾える量が少ないため、1.0を大きく超えて使う。カードでは強度2.0前後で本来の効果が全部出るとされ、その効果は主に3D風・アニメ風の動きの強化。元LoRA(H3_VBVR_Pro-V2)の作者の書き方は、起きる動作を順に具体的・字義どおりに書くこと。",
+      "trigger": {
+        "words": [],
+        "required": null,
+        "condition": "モデルカードにトリガーの記載なし。元LoRA(H3_VBVR_Pro-V2)はトリガー語なし。動作を順に具体的に書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "1.0超〜約2.0",
+        "note": "TenStripのカード:『1.0を大きく超えて動く。2.0前後がフル効果』"
+      },
+      "author": "元LoRA: MisticRain69 ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/MisticRain69",
+      "original_authors": [
+        {
+          "name": "MisticRain69",
+          "url": "https://civitai.com/user/MisticRain69"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2497207?modelVersionId=3449495",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/VBVR_e995_r48.safetensors",
+        "https://civitai.com/models/2497207?modelVersionId=3449495"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "H3_VBVR_Pro-V2.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "animeNSFW_e995_r8.safetensors",
+      "display_name": "animeNSFW_e995_r8.safetensors",
+      "in_release": true,
+      "release_filename": "Eros_AnimeNSFW.safetensors",
+      "sha256": "6c350388b28792ad90b7c9467a073bd23485093ebe37591747c99e7ff3095b17",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/animeNSFW_e995_r8.safetensors",
+      "release_download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Eros_AnimeNSFW.safetensors",
+      "name": "Eros Anime NSFW (animeNSFW_e995_r8)",
+      "description": "アニメ・エロアニメ調の絵柄、音、動きをI2Vで補強する。プロンプトと入力画像と合わせて使う。",
+      "usage": "アニメ／エロアニメ調の絵柄・音・動きの補強（I2V向け。プロンプトと入力画像と併用）。元LoRAの説明では『2d anime style』を常に入れる指定（このパッチでの要否は配布元に記載なし）。強度は作者目安 0.7–1.0以上。TenStrip 公開の「energy downranked MLP-only extraction」版（元LoRAからMLP層だけを低ランクで抽出）。Eros / Sulphur3 のマージ・調整モデルに重ねて使う前提で、すでに解剖・ヌード・一般的な動きを持つモデルへの『補強・修正役』として働く（通常のフルLoRAを重ねると、ぼやけ・格子状・プロンプト無視が出やすいため）。 配布元の元ファイル名は animeNSFW_e995_r8.safetensors（HFのLFS sha256 とリリースのファイルが一致）。作例のプロンプトメタデータはCivitai側に無く、プロンプト例は配布元／元LoRA説明の文のみ。Civitaiに投稿する場合は元LoRAの作者をクレジット（作者の依頼）。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー記載なし。アニメ調を自然文で書き、入力画像と併用（元LoRAは '2d anime style' を推奨）"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.7〜1.0+",
+        "note": "0.7〜1.0以上。出典: Hugging Face README (TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches)"
+      },
+      "author": "元LoRA: tazmannner379 ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/tazmannner379",
+      "original_authors": [
+        {
+          "name": "tazmannner379",
+          "url": "https://civitai.com/user/tazmannner379"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2861135?modelVersionId=3386948",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/animeNSFW_e995_r8.safetensors",
+        "https://civitai.com/models/2861135?modelVersionId=3386948"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "ass_jiggle_e995_r13.safetensors",
+      "display_name": "ass_jiggle_e995_r13.safetensors",
+      "in_release": true,
+      "release_filename": "Eros_AssJiggle.safetensors",
+      "sha256": "6335eaba65449038c4cb68c1e4968f5386c94a1e316abe613bb9a073fe87c447",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/ass_jiggle_e995_r13.safetensors",
+      "release_download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Eros_AssJiggle.safetensors",
+      "name": "Eros Ass Jiggle (ass_jiggle_e995_r13)",
+      "description": "後背位で後ろから打ちつける動きと音、衝撃でお尻が揺れる様子を出す。3D寄りの動きになる。",
+      "usage": "後背位／後ろからの突き込みと、衝突に伴うお尻の揺れ・音。リアル寄りではなく3Dっぽい動きになりやすい（作者）。強度は作者目安 0.4–1.0。元LoRAの説明は I2V 用で強度 0.8–1.0、H3テンプレートで 'her ass jiggles from impact' などの語を使う。TenStrip 公開の「energy downranked MLP-only extraction」版（元LoRAからMLP層だけを低ランクで抽出）。Eros / Sulphur3 のマージ・調整モデルに重ねて使う前提で、すでに解剖・ヌード・一般的な動きを持つモデルへの『補強・修正役』として働く（通常のフルLoRAを重ねると、ぼやけ・格子状・プロンプト無視が出やすいため）。 配布元の元ファイル名は ass_jiggle_e995_r13.safetensors（HFのLFS sha256 とリリースのファイルが一致）。作例のプロンプトメタデータはCivitai側に無く、プロンプト例は配布元／元LoRA説明の文のみ。Civitaiに投稿する場合は元LoRAの作者をクレジット（作者の依頼）。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー記載なし。後ろからの突きと『衝突でお尻が揺れる』を自然文で書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.4〜1.0",
+        "note": "0.4〜1.0。出典: Hugging Face README (TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches)"
+      },
+      "author": "元LoRA: blo01 ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/blo01",
+      "original_authors": [
+        {
+          "name": "blo01",
+          "url": "https://civitai.com/user/blo01"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2880033",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/ass_jiggle_e995_r13.safetensors",
+        "https://civitai.com/models/2880033"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "Rough.Sex.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "breastplay_e995_r8.safetensors",
+      "display_name": "breastplay_e995_r8.safetensors",
+      "in_release": false,
+      "sha256": "f94ff73bff541d5674dbf653d5c3c6d4d104075a059696453c9a8626b168d5c8",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/breastplay_e995_r8.safetensors",
+      "name": "Breast Play & Jiggle v2（definitelynotadog）の抽出版",
+      "description": "プロンプトに合わせ、手で胸を揉む動きを弱〜強の範囲で細かくする。元はBreast Play v2。",
+      "usage": "プロンプトに応じて、手で胸を掴む・揉む動きを細かくする（弱い補正から強い補正まで）。元LoRAは v2.0 で、揺れよりも揉む・吸うなどのブレストプレイを重視。吸う動作は良好、舐める動作は不安定（元ページ）。元LoRAはFL2V向けに学習され、Ref利用時は強度を下げる。",
+      "trigger": {
+        "words": [],
+        "required": null,
+        "condition": "モデルカードにトリガーの記載なし。元LoRA(breastplayjiggle_h3_v2)はトリガー語なし。胸を揉む・掴む・吸う動作を自然文で具体的に書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.4〜1.0以上",
+        "note": "TenStripのカード"
+      },
+      "author": "元LoRA: definitelynotadog ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/definitelynotadog",
+      "original_authors": [
+        {
+          "name": "definitelynotadog",
+          "url": "https://civitai.com/user/definitelynotadog"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2856004?modelVersionId=3278283",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/breastplay_e995_r8.safetensors",
+        "https://civitai.com/models/2856004?modelVersionId=3278283"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "breastplayjiggle_h3_v2.safetensors",
+        "Nipple_v2.safetensors",
+        "h3-nipplesuck-step00007000-k3nk.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "cum_merge_e995_r8.safetensors",
+      "display_name": "cum_merge_e995_r8.safetensors",
+      "in_release": true,
+      "release_filename": "Eros_CumMerge.safetensors",
+      "sha256": "6ea6a4386581b0e162962f45e7484b2916ff65f749ca092bac4dc2e959551922",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/cum_merge_e995_r8.safetensors",
+      "release_download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Eros_CumMerge.safetensors",
+      "name": "Eros Cum Merge (cum_merge_e995_r8)",
+      "description": "Furry CumshotとHMCumshot v2を混ぜ、射精の勢い・見た目・付着を補強する。行き先は要記述。",
+      "usage": "射精の物理・見た目・結果（単独、ボディショット、顔射）の補強。作者は1.0強度で混ぜて目標の発火補強に仕上げたもの。強度の目安は配布元に記載なし。動きと行き先はプロンプトで具体的に書く必要がある（作者）。TenStrip 公開の「energy downranked MLP-only extraction」版（元LoRAからMLP層だけを低ランクで抽出）。Eros / Sulphur3 のマージ・調整モデルに重ねて使う前提で、すでに解剖・ヌード・一般的な動きを持つモデルへの『補強・修正役』として働く（通常のフルLoRAを重ねると、ぼやけ・格子状・プロンプト無視が出やすいため）。 配布元の元ファイル名は cum_merge_e995_r8.safetensors（HFのLFS sha256 とリリースのファイルが一致）。作例のプロンプトメタデータはCivitai側に無く、プロンプト例は配布元／元LoRA説明の文のみ。Civitaiに投稿する場合は元LoRAの作者をクレジット（作者の依頼）。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー記載なし。射精の動き（先端から長く糸を引いて飛ぶ等）と着地点を具体的に書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "記載なし（作成時に1.0で混合）"
+      },
+      "author": "元LoRA: Opossum_ / HearmemanAI ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/Opossum_",
+      "original_authors": [
+        {
+          "name": "Opossum_",
+          "url": "https://civitai.com/user/Opossum_"
+        },
+        {
+          "name": "HearmemanAI",
+          "url": "https://civitai.com/user/HearmemanAI"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2854342?modelVersionId=3242952",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/cum_merge_e995_r8.safetensors",
+        "https://civitai.com/models/2854342?modelVersionId=3242952",
+        "https://civitai.com/models/2857340"
+      ],
+      "prompt_examples": [
+        "...the penis begins ejaculating a powerful long stringy rope of cum out of the very top of the penis that flies up into the air and then lands on...."
+      ],
+      "overlaps_with": [
+        "HMCumshot_V2.safetensors",
+        "Cumshot_HM_v1.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "female_masturbation_e995_r8.safetensors",
+      "display_name": "female_masturbation_e995_r8.safetensors",
+      "in_release": false,
+      "sha256": "f7e846033aec8007b6e402d8419ace2ceda92249dec86439f456f44ba3dded56",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/female_masturbation_e995_r8.safetensors",
+      "name": "female_masturbation_e995_r8（説明なし）",
+      "description": "不明（モデルカードに説明なし。アップロードのコミットにも説明なし）",
+      "usage": null,
+      "trigger": {
+        "words": [],
+        "required": null,
+        "condition": null
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": null
+      },
+      "author": "TenStrip（アップロード者。元LoRAは不明）",
+      "author_url": null,
+      "original_authors": [],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": null,
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/female_masturbation_e995_r8.safetensors"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [],
+      "confidence": "不明"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "final_cut_e995_r6.safetensors",
+      "display_name": "final_cut_e995_r6.safetensors",
+      "in_release": true,
+      "release_filename": "Eros_FinalCut.safetensors",
+      "sha256": "5b67f40589bae364373638130de0d91dd4659ec42e3db46126b0bab7cf98267e",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/final_cut_e995_r6.safetensors",
+      "release_download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Eros_FinalCut.safetensors",
+      "name": "Eros FinalCut (final_cut_e995_r6)",
+      "description": "大量のポルノで学習した汎用LoRAの抽出版。性行為の動き・効果音・喘ぎ声を強め、動きを増やす。",
+      "usage": "アダルト全般の動き・性的な効果音・喘ぎ声を強める汎用ブースター（作者いわく『ポルノ全般で学習した、テーマ／動きブースター』）。強度は作者目安 0.2–1.0。元モデルは見つからず、出典の確認不可。TenStrip 公開の「energy downranked MLP-only extraction」版（元LoRAからMLP層だけを低ランクで抽出）。Eros / Sulphur3 のマージ・調整モデルに重ねて使う前提で、すでに解剖・ヌード・一般的な動きを持つモデルへの『補強・修正役』として働く（通常のフルLoRAを重ねると、ぼやけ・格子状・プロンプト無視が出やすいため）。 配布元の元ファイル名は final_cut_e995_r6.safetensors（HFのLFS sha256 とリリースのファイルが一致）。作例のプロンプトメタデータはCivitai側に無く、プロンプト例は配布元／元LoRA説明の文のみ。Civitaiに投稿する場合は元LoRAの作者をクレジット（作者の依頼）。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー記載なし。性的な動き・音・喘ぎ声を自然文で記述"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.2〜1.0",
+        "note": "0.2〜1.0。出典: Hugging Face README (TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches)"
+      },
+      "author": "元LoRA: Felldude ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/Felldude",
+      "original_authors": [
+        {
+          "name": "Felldude",
+          "url": "https://civitai.com/user/Felldude"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2970219?modelVersionId=3365799",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/final_cut_e995_r6.safetensors",
+        "https://civitai.com/models/2970219?modelVersionId=3365799"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "Motion_FL2VA_v2.safetensors",
+        "H3_speed_slider_1.1.safetensors",
+        "PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors",
+        "M3_Unlocked_v2.safetensors",
+        "HMNSFW-AIO-V2.5.safetensors",
+        "HMNSFW-Extreme-Realism.safetensors",
+        "Mystic_FL2VA_v4.safetensors",
+        "MysticXXX_MMH3-V5.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "lactation-minimax_h3-v1.e02850_rank6.safetensors",
+      "display_name": "lactation-minimax_h3-v1.e02850_rank6.safetensors",
+      "in_release": false,
+      "sha256": "a67ba4258e652c0c72b600e578be7b2042bd36b87760e18709f8c3e68f60f4b4",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/lactation-minimax_h3-v1.e02850_rank6.safetensors",
+      "name": "Lactation（2_as_1）の抽出版",
+      "description": "母乳が滴る・噴き出す描写を出す。噴出はかなり強めで、結果はほぼプロンプトの書き方次第。",
+      "usage": "母乳が出る描写。噴き出す勢いはかなり強く、ほぼプロンプトの書き方で決まる（TenStripのカード）。元LoRAは72本の2〜5秒クリップで学習。流れの強さはプロンプトの 'dripping milk'（滴る）/ 'spraying milk'（噴き出す）/ 'squeezing her breasts'（胸を絞る）で調整する（元ページ）。抽出はLokkenJPのプルリクエストで追加されたファイル（コミット履歴）。",
+      "trigger": {
+        "words": [
+          "lactating"
+        ],
+        "required": null,
+        "condition": "モデルカードにトリガーの記載なし（例文のみ: dripping milk / spraying milk, squeezing her breasts）。元LoRAの trainedWords は lactating。この抽出版で必要かは不明"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "モデルカードに強度の記載なし"
+      },
+      "author": "元LoRA: 2_as_1 ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/2_as_1",
+      "original_authors": [
+        {
+          "name": "2_as_1",
+          "url": "https://civitai.com/user/2_as_1"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [
+        {
+          "name": "LokkenJP",
+          "url": "https://huggingface.co/LokkenJP"
+        }
+      ],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/3043582?modelVersionId=3459759",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/lactation-minimax_h3-v1.e02850_rank6.safetensors",
+        "https://civitai.com/models/3043582?modelVersionId=3459759"
+      ],
+      "prompt_examples": [
+        "dripping milk / spraying milk, squeezing her breasts"
+      ],
+      "overlaps_with": [
+        "breastplayjiggle_h3_v2.safetensors",
+        "Nipple_v2.safetensors",
+        "h3-nipplesuck-step00007000-k3nk.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "missionary_e995_r8.safetensors",
+      "display_name": "missionary_e995_r8.safetensors",
+      "in_release": false,
+      "sha256": "c1af81ded7fca58893b61c0155ffe1bd8b07233b3059b40626a77787bb071f7f",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/missionary_e995_r8.safetensors",
+      "name": "Missionary（nsfwstudio、Renderoverse Edition）の抽出版",
+      "description": "正常位を出す。S3やv1でも出せるが、全身が映る構図や特定の姿勢でより強く固定できる。",
+      "usage": "正常位の動作。Sulphur3(S3)や v1 でも元々できるが、全身が映る構図や特定の姿勢では、このLoRAでより強く固定できる（TenStripのカード）。元LoRAはランク16のI2V用で、作者はH3のI2Vワークフローで強度0.6から始めるよう案内している（抽出版の値ではない）。",
+      "trigger": {
+        "words": [
+          "missionary_renderoverse"
+        ],
+        "required": null,
+        "condition": "モデルカードにトリガーの記載なし。元LoRAの作者は missionary_renderoverse を使うよう案内。この抽出版で必要かは不明"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "モデルカードに強度の記載なし。参考: 元LoRA作者の開始値は0.6（H3 I2V）"
+      },
+      "author": "元LoRA: nsfwstudio ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/nsfwstudio",
+      "original_authors": [
+        {
+          "name": "nsfwstudio",
+          "url": "https://civitai.com/user/nsfwstudio"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/3071886?modelVersionId=3499342",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/missionary_e995_r8.safetensors",
+        "https://civitai.com/models/3071886?modelVersionId=3499342"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "motion_booster_v2_mlp_e995_r8.safetensors",
+      "display_name": "motion_booster_v2_mlp_e995_r8.safetensors",
+      "in_release": true,
+      "release_filename": "Eros_MotionBooster_V2.safetensors",
+      "sha256": "838b736c8273f277301beed517534fb4fd274ab6b1c3563825904dff1bd61d38",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/motion_booster_v2_mlp_e995_r8.safetensors",
+      "release_download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Eros_MotionBooster_V2.safetensors",
+      "name": "Eros Motion Booster V2 (motion_booster_v2_mlp_e995_r8)",
+      "description": "動き全体の強さのスライダー。−2でゆっくり、+2で非常に激しくなる。作者は最も有用と評価。",
+      "usage": "突き動作の速さと揺れ・バウンドの増強。強度は作者目安 0.5–1.0以上。元LoRA（実写版V0.2）はトリガー dynv2、推奨0.6–0.8、I2V推奨。喘ぎ声は台詞として動作文に入れ、overall_soundscape には衣擦れ・濡れた音・部屋の環境音だけを書くと口が動く（元LoRAの説明）。パッチでのトリガー要否は配布元に記載なし。TenStrip 公開の「energy downranked MLP-only extraction」版（元LoRAからMLP層だけを低ランクで抽出）。Eros / Sulphur3 のマージ・調整モデルに重ねて使う前提で、すでに解剖・ヌード・一般的な動きを持つモデルへの『補強・修正役』として働く（通常のフルLoRAを重ねると、ぼやけ・格子状・プロンプト無視が出やすいため）。 配布元の元ファイル名は motion_booster_v2_mlp_e995_r8.safetensors（HFのLFS sha256 とリリースのファイルが一致）。作例のプロンプトメタデータはCivitai側に無く、プロンプト例は配布元／元LoRA説明の文のみ。Civitaiに投稿する場合は元LoRAの作者をクレジット（作者の依頼）。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー記載なし（元LoRAは dynv2）。動きの方向・リズム・接触・反動を具体的に書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.5〜1.0+",
+        "note": "−2〜+2。出典: Hugging Face README (TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches)"
+      },
+      "author": "元LoRA: FourBunny ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/FourBunny",
+      "original_authors": [
+        {
+          "name": "FourBunny",
+          "url": "https://civitai.com/user/FourBunny"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2840146?modelVersionId=3228867",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/motion_booster_v2_mlp_e995_r8.safetensors",
+        "https://civitai.com/models/2840146?modelVersionId=3228867"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "Motion_FL2VA_v2.safetensors",
+        "H3_speed_slider_1.1.safetensors",
+        "PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "plora_mlp_e995_r4.safetensors",
+      "display_name": "plora_mlp_e995_r4.safetensors",
+      "in_release": true,
+      "release_filename": "Eros_PLoRA.safetensors",
+      "sha256": "9917c25de4ec178260272c33569eac51b60220f47b876a903685dfb559d306a4",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/plora_mlp_e995_r4.safetensors",
+      "release_download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Eros_PLoRA.safetensors",
+      "name": "Eros PLoRA (plora_mlp_e995_r4)",
+      "description": "ペニスと睾丸を正面（下側）から見た描写を補助する。元はmisterxrexのPenis Lora。",
+      "usage": "ペニスと睾丸を下側（正面）から見た描写の補助。強度は作者目安 0.7–1.0以上。元LoRAは正面・側面のみで学習（POV視点は無し）、トリガー 'PENISLORA'（'Live action PENISLORA'）。パッチでのトリガー要否は配布元に記載なし。TenStrip 公開の「energy downranked MLP-only extraction」版（元LoRAからMLP層だけを低ランクで抽出）。Eros / Sulphur3 のマージ・調整モデルに重ねて使う前提で、すでに解剖・ヌード・一般的な動きを持つモデルへの『補強・修正役』として働く（通常のフルLoRAを重ねると、ぼやけ・格子状・プロンプト無視が出やすいため）。 配布元の元ファイル名は plora_mlp_e995_r4.safetensors（HFのLFS sha256 とリリースのファイルが一致）。作例のプロンプトメタデータはCivitai側に無く、プロンプト例は配布元／元LoRA説明の文のみ。Civitaiに投稿する場合は元LoRAの作者をクレジット（作者の依頼）。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー記載なし（元LoRAは PENISLORA）。ペニスが正面／側面から見える旨を書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.7〜1.0+",
+        "note": "0.7〜1.0以上。出典: Hugging Face README (TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches)"
+      },
+      "author": "元LoRA: misterxrex ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/misterxrex",
+      "original_authors": [
+        {
+          "name": "misterxrex",
+          "url": "https://civitai.com/user/misterxrex"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2895526?modelVersionId=3273413",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/plora_mlp_e995_r4.safetensors",
+        "https://civitai.com/models/2895526?modelVersionId=3273413"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "Penis_HM_v2.safetensors",
+        "JerkOff_H3.safetensors"
+      ],
+      "confidence": "推定"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "silver_anel_warmup_mlp_e995_r8.safetensors",
+      "display_name": "silver_anel_warmup_mlp_e995_r8.safetensors",
+      "in_release": true,
+      "release_filename": "Eros_SilverAnel_Warmup.safetensors",
+      "sha256": "667c2807c3a3628917f1a4013a27dbf086c5bbd8b9d925e6a830f5117b899391",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/silver_anel_warmup_mlp_e995_r8.safetensors",
+      "release_download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Eros_SilverAnel_Warmup.safetensors",
+      "name": "Eros Silver Anel Warmup (silver_anel_warmup_mlp_e995_r8)",
+      "description": "アナル挿入の狙いとセックスの動きを補助する。主に男女向け。元はsilveroxidesのAnel。",
+      "usage": "アナル挿入の対象指定とセックス補助（主に異性間）。強度は作者目安 0.6–1.0。ファイル名の warmup が元LoRAのどの版かは配布元に記載なし。TenStrip 公開の「energy downranked MLP-only extraction」版（元LoRAからMLP層だけを低ランクで抽出）。Eros / Sulphur3 のマージ・調整モデルに重ねて使う前提で、すでに解剖・ヌード・一般的な動きを持つモデルへの『補強・修正役』として働く（通常のフルLoRAを重ねると、ぼやけ・格子状・プロンプト無視が出やすいため）。 配布元の元ファイル名は silver_anel_warmup_mlp_e995_r8.safetensors（HFのLFS sha256 とリリースのファイルが一致）。作例のプロンプトメタデータはCivitai側に無く、プロンプト例は配布元／元LoRA説明の文のみ。Civitaiに投稿する場合は元LoRAの作者をクレジット（作者の依頼）。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー記載なし。アナル挿入の動作を自然文で記述"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.6〜1.0",
+        "note": "0.6〜1.0。出典: Hugging Face README (TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches)"
+      },
+      "author": "元LoRA: silveroxides ／ Eros用に変換: TenStrip",
+      "author_url": "https://huggingface.co/silveroxides",
+      "original_authors": [
+        {
+          "name": "silveroxides",
+          "url": "https://huggingface.co/silveroxides"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://huggingface.co/silveroxides/mmh3-anel-lora",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/silver_anel_warmup_mlp_e995_r8.safetensors",
+        "https://huggingface.co/silveroxides/mmh3-anel-lora"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "analMinimax_v1.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "skinny-fat_slider_e995_r10.safetensors",
+      "display_name": "skinny-fat_slider_e995_r10.safetensors",
+      "in_release": false,
+      "sha256": "8aec4fc052a460380f3434139a269cd3a0f46b86a2dbb0a8e2bd04be63bb78e7",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/skinny-fat_slider_e995_r10.safetensors",
+      "name": "Body weight - Skinny to Fat slider（playtimeAI）の抽出版",
+      "description": "体型を変えるスライダー。−5でとても細く、+5で太くなる。T2VやI2Vで体型を大きく変える。",
+      "usage": "体型（体重）を変えるスライダー。強度−5でとても細く、+5で太くなる。T2V、または体型を大きく変えたいI2Vで使う（TenStripのカード）。元のHFページには作例動画のみで、トリガー・強度の説明はない。",
+      "trigger": {
+        "words": [],
+        "required": null,
+        "condition": "モデルカードにトリガーの記載なし。強度の符号で体型を指定するスライダー"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "−5〜+5",
+        "note": "TenStripのカード（−5でとても細く、+5で太る）"
+      },
+      "author": "元LoRA: Playtime-AI ／ Eros用に変換: TenStrip",
+      "author_url": "https://huggingface.co/Playtime-AI",
+      "original_authors": [
+        {
+          "name": "Playtime-AI",
+          "url": "https://huggingface.co/Playtime-AI"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://huggingface.co/Playtime-AI/MM-H3-Skinny_Fat_Slider",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/skinny-fat_slider_e995_r10.safetensors",
+        "https://huggingface.co/Playtime-AI/MM-H3-Skinny_Fat_Slider"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "slop_bounce_e995_r8.safetensors",
+      "display_name": "slop_bounce_e995_r8.safetensors",
+      "in_release": true,
+      "release_filename": "Eros_SlopBounce.safetensors",
+      "sha256": "97b83c7aea9e3cd644ce82e8a3dc1b99c743a66649f73222eccf0ba09f07f62f",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/slop_bounce_e995_r8.safetensors",
+      "release_download_url": "https://github.com/shuichisaitofd/h3-lora-assets/releases/download/h3-loras-v1/Eros_SlopBounce.safetensors",
+      "name": "Eros Slop Bounce (slop_bounce_e995_r8)",
+      "description": "Wan2.2や3D風の、ゆっくり弾む揺れの動きを出す。元LoRAは腰を振って胸を揺らす書き方の例。",
+      "usage": "Wan2.2／3D風のゆっくりした揺れ・バウンド。強度は作者目安 0.3–1.0。元LoRAの説明: 'shakes her hips side to side causing her breasts to bounce, shake, jiggle and sway' のように書く。服が消える場合は服を明記。TenStrip 公開の「energy downranked MLP-only extraction」版（元LoRAからMLP層だけを低ランクで抽出）。Eros / Sulphur3 のマージ・調整モデルに重ねて使う前提で、すでに解剖・ヌード・一般的な動きを持つモデルへの『補強・修正役』として働く（通常のフルLoRAを重ねると、ぼやけ・格子状・プロンプト無視が出やすいため）。 配布元の元ファイル名は slop_bounce_e995_r8.safetensors（HFのLFS sha256 とリリースのファイルが一致）。作例のプロンプトメタデータはCivitai側に無く、プロンプト例は配布元／元LoRA説明の文のみ。Civitaiに投稿する場合は元LoRAの作者をクレジット（作者の依頼）。",
+      "trigger": {
+        "words": [],
+        "required": false,
+        "condition": "トリガー記載なし。揺れ・バウンドの動作を具体的に書く（服は明記）"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.3〜1.0",
+        "note": "0.3〜1.0以上。出典: Hugging Face README (TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches)"
+      },
+      "author": "元LoRA: bhopping ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/bhopping",
+      "original_authors": [
+        {
+          "name": "bhopping",
+          "url": "https://civitai.com/user/bhopping"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2876282",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/slop_bounce_e995_r8.safetensors",
+        "https://civitai.com/models/2876282"
+      ],
+      "prompt_examples": [
+        "shakes her hips side to side causing her breasts to bounce, shake, jiggle and sway"
+      ],
+      "overlaps_with": [
+        "breastplayjiggle_h3_v2.safetensors",
+        "Nipple_v2.safetensors",
+        "h3-nipplesuck-step00007000-k3nk.safetensors",
+        "Rough.Sex.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "slop_twerk_e995_r8.safetensors",
+      "display_name": "slop_twerk_e995_r8.safetensors",
+      "in_release": false,
+      "sha256": "200d9da3306c8853ce49d5703c6f70b71f2c7c8fdecb8afe9bfbde7557353dbd",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/slop_twerk_e995_r8.safetensors",
+      "name": "Slop Twerk（bhopping）の抽出版",
+      "description": "Slop Bounceと同系統で、お尻の肉の揺れに効く。1.5前後で極端になるスライダーとしても使える。",
+      "usage": "Slop Bounce と同系統で、お尻の肉の揺れに効く。1.0を大きく超えても使えるスライダーで、1.5前後でより極端になる（TenStripのカード）。元ページ: プロンプトに 'twerks causing her ass to jiggle and shake' のような文を入れる。体が大きくなりすぎるときは体型LoRAと併用して強度を少し下げる。服が消えるときは服をプロンプトに書く。",
+      "trigger": {
+        "words": [],
+        "required": null,
+        "condition": "モデルカードにトリガーの記載なし。元LoRAのトリガー語もなし。'twerks causing her ass to jiggle and shake' のような文を書く（元ページ）"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.5〜2.0以上",
+        "note": "TenStripのカード。元ページは強度1.0で最大の揺れ、0.5でT2Vのアジア人化を抑える"
+      },
+      "author": "元LoRA: bhopping ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/bhopping",
+      "original_authors": [
+        {
+          "name": "bhopping",
+          "url": "https://civitai.com/user/bhopping"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2885070",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/slop_twerk_e995_r8.safetensors",
+        "https://civitai.com/models/2885070"
+      ],
+      "prompt_examples": [
+        "twerks causing her ass to jiggle and shake"
+      ],
+      "overlaps_with": [
+        "Rough.Sex.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "smooth_slowmotion_e995_r8.safetensors",
+      "display_name": "smooth_slowmotion_e995_r8.safetensors",
+      "in_release": false,
+      "sha256": "bf05d2659fcc16d8c2a9809711838784fd9800dcd636de9af8647772a47d45c5",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/smooth_slowmotion_e995_r8.safetensors",
+      "name": "SSS Rank - Smooth, Slow, Sync（Felldude）の抽出版",
+      "description": "1人のゆっくりした見せ方やダンス向け。大げさな動きを抑え、プロンプトや音声も変える。",
+      "usage": "1人でゆっくり見せる場面や、自然なソロのモデル撮影・ダンスに向く。大げさな動きを抑え、プロンプトと音声も変える（TenStripのカード）。元ページ: アニメーションを遅く滑らかにする。SFW/NSFW・実写/アニメを問わず使え、音声入力と合わせて同期できる。入力音声がなく、プロンプトでも音を指示しないと、多くの場合音声が消える。",
+      "trigger": {
+        "words": [],
+        "required": null,
+        "condition": "モデルカードにトリガーの記載なし。元LoRAの trainedWords もなし"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.4〜1.0以上",
+        "note": "TenStripのカード"
+      },
+      "author": "元LoRA: Felldude ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/Felldude",
+      "original_authors": [
+        {
+          "name": "Felldude",
+          "url": "https://civitai.com/user/Felldude"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2985070?modelVersionId=3384273",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/smooth_slowmotion_e995_r8.safetensors",
+        "https://civitai.com/models/2985070?modelVersionId=3384273"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "Motion_FL2VA_v2.safetensors",
+        "H3_speed_slider_1.1.safetensors",
+        "PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors"
+      ],
+      "confidence": "推定"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "synth_pussy_e995_r8.safetensors",
+      "display_name": "synth_pussy_e995_r8.safetensors",
+      "in_release": false,
+      "sha256": "d0bead16f10ca3f421da0d6c6819320a8e8d90524543237e492bb3fd9b12cd56",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/synth_pussy_e995_r8.safetensors",
+      "name": "Synth Pussy（QualityControl）の抽出版",
+      "description": "女性器の形をしっかり補正し、肛門の描写も細かくする。AI画像で学習し、その画風が出る。",
+      "usage": "女性器の形をしっかり学習した（過学習ぎりぎりの）補正LoRAで、肛門のディテールも補う。AI生成の合成データで学習したため、プロンプトに関係なくその画風が出る（TenStripのカード）。元ページ: 動画は使わず画像約500枚で学習。指・広げる・物体の挿入はプロンプトで出せるが、ディルドの動きは別のLoRAが必要。",
+      "trigger": {
+        "words": [],
+        "required": null,
+        "condition": "モデルカードにトリガーの記載なし。元LoRAの trainedWords もなし"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "モデルカードに強度の記載なし"
+      },
+      "author": "元LoRA: QualityControl ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/QualityControl",
+      "original_authors": [
+        {
+          "name": "QualityControl",
+          "url": "https://civitai.com/user/QualityControl"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2509189",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/synth_pussy_e995_r8.safetensors",
+        "https://civitai.com/models/2509189"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "Pussy_HM_v1.safetensors",
+        "HMPussyV2.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "throatfuck_e995_r11.safetensors",
+      "display_name": "throatfuck_e995_r11.safetensors",
+      "in_release": false,
+      "sha256": "203bf7994aeaa31c68ff738d8346c89a1202d81ac5a6736b5a14a68d5bcc91f7",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/throatfuck_e995_r11.safetensors",
+      "name": "ThroatFucking Blowjob（K3NK）の抽出版",
+      "description": "イラマチオの音を主に補助し、動きも出す。強度1.0では音が強すぎ、ずれることがある。",
+      "usage": "イラマチオ（喉の奥まで入れる行為）の音を主に補助するLoRAで、動きも出せる。音を出すには 'rhythmic GWA GWA vocalizations' または 'quacking' と書く。強度を上げすぎると音が強烈になり、映像とずれることがあるので0.5〜0.8で使う（TenStripのカード）。元LoRAは音声(FL2VA)付きで学習し、元ページの推奨は0.4〜0.9。",
+      "trigger": {
+        "words": [],
+        "required": null,
+        "condition": "モデルカードにトリガーの記載なし。音の指定に 'rhythmic GWA GWA vocalizations' または 'quacking' を書く"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.5〜0.8",
+        "note": "TenStripのカード。元LoRAの作者の推奨は0.4〜0.9"
+      },
+      "author": "元LoRA: K3NK ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/K3NK",
+      "original_authors": [
+        {
+          "name": "K3NK",
+          "url": "https://civitai.com/user/K3NK"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/3055636?modelVersionId=3475834",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/throatfuck_e995_r11.safetensors",
+        "https://civitai.com/models/3055636?modelVersionId=3475834"
+      ],
+      "prompt_examples": [
+        "rhythmic GWA GWA vocalizations",
+        "quacking"
+      ],
+      "overlaps_with": [
+        "BJ_v3.safetensors",
+        "deepthroat_v02.safetensors",
+        "Deepthroat_Ultimate_v1.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "titfuck101_e995_r8.safetensors",
+      "display_name": "titfuck101_e995_r8.safetensors",
+      "in_release": false,
+      "sha256": "b5ba8c2948e7938cd353bf62e38682d90928744d822a7d4b77d5516051e01d6e",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/titfuck101_e995_r8.safetensors",
+      "name": "Tit Fuck 101（crafted101）の抽出版",
+      "description": "パイズリの動きを補強する。普通に書くとペニスが胸に突き刺さってしまう失敗を直す。",
+      "usage": "パイズリの動きを補強する。基本的なプロンプトだと、ペニスが胸の間に入らず胸に突き当たってしまうことがあるが、それを直す（TenStripのカード）。元ページ: 胸が竿を包んで締め付け、手で胸を寄せる・根元を持つなど自然な手の位置になる。膝立ち・座位・立位に対応し、T2V/I2V/Ref2Vで使える。",
+      "trigger": {
+        "words": [],
+        "required": null,
+        "condition": "モデルカードにトリガーの記載なし。元LoRAの trainedWords もなし"
+      },
+      "strength": {
+        "recommended": null,
+        "range": null,
+        "note": "モデルカードに強度の記載なし"
+      },
+      "author": "元LoRA: crafted101 ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/crafted101",
+      "original_authors": [
+        {
+          "name": "crafted101",
+          "url": "https://civitai.com/user/crafted101"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/3034804",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/titfuck101_e995_r8.safetensors",
+        "https://civitai.com/models/3034804"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "breastplayjiggle_h3_v2.safetensors",
+        "Nipple_v2.safetensors",
+        "h3-nipplesuck-step00007000-k3nk.safetensors"
+      ],
+      "confidence": "確実"
+    },
+    {
+      "group": "tenstrip_eros",
+      "filename": "tongue_kiss_merge_e995_r8.safetensors",
+      "display_name": "tongue_kiss_merge_e995_r8.safetensors",
+      "in_release": false,
+      "sha256": "ffb1f72791861522b8f361d21c3a6ba9dff27d6f792478abed8a1033de7676db",
+      "download_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/tongue_kiss_merge_e995_r8.safetensors",
+      "name": "Tongue kiss merge（3つのキスLoRAの混合）",
+      "description": "3つのキスLoRAを混ぜたもの。プロンプトに沿って、濃厚なキスの動きと音を強く変える。",
+      "usage": "Playtime の passionate kiss、Kissing Together（Ai_Art_Vision）、Kiss Tongue Roll（nsfwstudio）を混ぜたもの。プロンプトに応じて、濃厚なキスの動きと音を強く変える（TenStripのカード）。元ページ: Kissing Together のトリガーは kiss_tg、Kiss Tongue Roll のトリガーは kiss_tongue_roll。",
+      "trigger": {
+        "words": [
+          "kiss_tg",
+          "kiss_tongue_roll"
+        ],
+        "required": null,
+        "condition": "モデルカードにトリガーの記載なし。混合元のトリガー（Kissing Together: kiss_tg、Kiss Tongue Roll: kiss_tongue_roll）はあるが、混合版で必要かは不明"
+      },
+      "strength": {
+        "recommended": null,
+        "range": "0.2〜1.0",
+        "note": "TenStripのカード"
+      },
+      "author": "元LoRA: Playtime（カードの表記のみ。URLなし） / Ai_Art_Vision / nsfwstudio ／ Eros用に変換: TenStrip",
+      "author_url": "https://civitai.com/user/Ai_Art_Vision",
+      "original_authors": [
+        {
+          "name": "Playtime（カードの表記のみ。URLなし）",
+          "url": null
+        },
+        {
+          "name": "Ai_Art_Vision",
+          "url": "https://civitai.com/user/Ai_Art_Vision"
+        },
+        {
+          "name": "nsfwstudio",
+          "url": "https://civitai.com/user/nsfwstudio"
+        }
+      ],
+      "converter": {
+        "name": "TenStrip",
+        "url": "https://huggingface.co/TenStrip"
+      },
+      "extractors": [],
+      "official_url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+      "original_url": "https://civitai.com/models/2914094?modelVersionId=3296582",
+      "source_urls": [
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/README.md",
+        "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/tongue_kiss_merge_e995_r8.safetensors",
+        "https://civitai.com/models/2914094?modelVersionId=3296582",
+        "https://civitai.com/models/3061831?modelVersionId=3484854"
+      ],
+      "prompt_examples": [],
+      "overlaps_with": [
+        "Passionate_Kiss.safetensors",
+        "cxy_kiss_lora_h3_v02_step1200.safetensors",
+        "cxy_kiss_v3_000002200.safetensors",
+        "cxy_kiss_v03_000002000.safetensors"
+      ],
+      "confidence": "確実"
+    }
+  ],
+  "overlaps": [
+    {
+      "type": "対象A×対象B",
+      "topic": "キス",
+      "group_a": [
+        "Passionate_Kiss.safetensors",
+        "cxy_kiss_lora_h3_v02_step1200.safetensors",
+        "cxy_kiss_v3_000002200.safetensors",
+        "cxy_kiss_v03_000002000.safetensors"
+      ],
+      "group_b": [
+        "tongue_kiss_merge_e995_r8.safetensors"
+      ],
+      "note": "tongue_kiss_merge の元の1つは『Playtime's passionate kiss』。kermitfrog1202 の Passionate_Kiss と同じものかはカードに書かれておらず未確認"
+    },
+    {
+      "type": "対象A×対象B",
+      "topic": "射精",
+      "group_a": [
+        "HMCumshot_V2.safetensors",
+        "Cumshot_HM_v1.safetensors"
+      ],
+      "group_b": [
+        "cum_merge_e995_r8.safetensors"
+      ],
+      "note": "cum_merge の元の1つが HMCumshot v2 そのもの"
+    },
+    {
+      "type": "対象A×対象B",
+      "topic": "胸（愛撫・揺れ・乳首・母乳・パイズリ）",
+      "group_a": [
+        "breastplayjiggle_h3_v2.safetensors",
+        "Nipple_v2.safetensors",
+        "h3-nipplesuck-step00007000-k3nk.safetensors"
+      ],
+      "group_b": [
+        "breastplay_e995_r8.safetensors",
+        "slop_bounce_e995_r8.safetensors",
+        "lactation-minimax_h3-v1.e02850_rank6.safetensors",
+        "titfuck101_e995_r8.safetensors"
+      ],
+      "note": "breastplay_e995_r8 は breastplayjiggle_h3_v2 と同じ元（modelVersionId 3278283）の抽出版"
+    },
+    {
+      "type": "対象A×対象B",
+      "topic": "VBVR",
+      "group_a": [
+        "H3_VBVR_Pro-V2.safetensors"
+      ],
+      "group_b": [
+        "VBVR_e995_r48.safetensors"
+      ],
+      "note": "同じ元（MisticRain69、modelVersionId 3449495）"
+    },
+    {
+      "type": "対象A×対象B",
+      "topic": "モーション・速度",
+      "group_a": [
+        "Motion_FL2VA_v2.safetensors",
+        "H3_speed_slider_1.1.safetensors",
+        "PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors"
+      ],
+      "group_b": [
+        "motion_booster_v2_mlp_e995_r8.safetensors",
+        "final_cut_e995_r6.safetensors",
+        "smooth_slowmotion_e995_r8.safetensors"
+      ],
+      "note": "motion_booster_v2 は Motion_FL2VA_v2 と同じ元（FourBunny、3228867）"
+    },
+    {
+      "type": "対象A×対象B",
+      "topic": "アナル",
+      "group_a": [
+        "analMinimax_v1.safetensors"
+      ],
+      "group_b": [
+        "silver_anel_warmup_mlp_e995_r8.safetensors"
+      ],
+      "note": null
+    },
+    {
+      "type": "対象A×対象B",
+      "topic": "ペニス",
+      "group_a": [
+        "Penis_HM_v2.safetensors",
+        "JerkOff_H3.safetensors"
+      ],
+      "group_b": [
+        "plora_mlp_e995_r4.safetensors"
+      ],
+      "note": "JerkOff_H3 の作者はペニスLoRAとの併用を推奨"
+    },
+    {
+      "type": "対象A×対象B",
+      "topic": "女性器・肛門の描写",
+      "group_a": [
+        "Pussy_HM_v1.safetensors",
+        "HMPussyV2.safetensors"
+      ],
+      "group_b": [
+        "synth_pussy_e995_r8.safetensors"
+      ],
+      "note": null
+    },
+    {
+      "type": "対象A×対象B",
+      "topic": "汎用NSFW",
+      "group_a": [
+        "M3_Unlocked_v2.safetensors",
+        "HMNSFW-AIO-V2.5.safetensors",
+        "HMNSFW-Extreme-Realism.safetensors",
+        "Mystic_FL2VA_v4.safetensors",
+        "MysticXXX_MMH3-V5.safetensors"
+      ],
+      "group_b": [
+        "NSFWunlocked3_e995_r12.safetensors",
+        "final_cut_e995_r6.safetensors"
+      ],
+      "note": "NSFWunlocked3 は M3_Unlocked_v2 と同じ作者・同じモデルページ（2925727）"
+    },
+    {
+      "type": "対象A×対象B",
+      "topic": "フェラ・ディープスロート・イラマチオ",
+      "group_a": [
+        "BJ_v3.safetensors",
+        "deepthroat_v02.safetensors",
+        "Deepthroat_Ultimate_v1.safetensors"
+      ],
+      "group_b": [
+        "throatfuck_e995_r11.safetensors"
+      ],
+      "note": "throatfuck の元は K3NK で、Deepthroat_Ultimate_v1 と同じ作者"
+    },
+    {
+      "type": "対象A×対象B",
+      "topic": "3D調・後背位の激しい動き",
+      "group_a": [
+        "Rough.Sex.safetensors"
+      ],
+      "group_b": [
+        "ass_jiggle_e995_r13.safetensors",
+        "slop_bounce_e995_r8.safetensors",
+        "slop_twerk_e995_r8.safetensors"
+      ],
+      "note": null
+    },
+    {
+      "type": "対象A内",
+      "topic": "HearmemanAI の新旧版・併用",
+      "files": [
+        "Cumshot_HM_v1.safetensors",
+        "HMCumshot_V2.safetensors"
+      ],
+      "note": "同じモデル 2857340 の旧版(v1.0)と新版(V2)"
+    },
+    {
+      "type": "対象A内",
+      "topic": "HearmemanAI の新旧版・併用",
+      "files": [
+        "Pussy_HM_v1.safetensors",
+        "HMPussyV2.safetensors"
+      ],
+      "note": "同じモデル 2846342（V1 静止画学習 → V2 再学習）"
+    },
+    {
+      "type": "対象A内",
+      "topic": "HearmemanAI の新旧版・併用",
+      "files": [
+        "HMNSFW-AIO-V2.5.safetensors",
+        "HMNSFW-Extreme-Realism.safetensors"
+      ],
+      "note": "同じモデル 2834417（V3 は V2.5 の後継）"
+    },
+    {
+      "type": "対象A内",
+      "topic": "HearmemanAI の新旧版・併用",
+      "files": [
+        "Squirt_HM_v2.safetensors.safetensors",
+        "Pussy_HM_v1.safetensors",
+        "HMPussyV2.safetensors"
+      ],
+      "note": "Squirt_HM_v2 の作者説明は HMPussy 0.4〜0.8 の併用を求めている"
+    },
+    {
+      "type": "対象A内",
+      "topic": "CxyGodKiss のキスLoRA",
+      "files": [
+        "cxy_kiss_lora_h3_v02_step1200.safetensors",
+        "cxy_kiss_v3_000002200.safetensors",
+        "cxy_kiss_v03_000002000.safetensors"
+      ],
+      "note": "V0.2 と V0.3。V0.3 の2200/2000ステップ版は同じ学習の別チェックポイントで、作者もどちらが良いか決めていない"
+    },
+    {
+      "type": "対象A内",
+      "topic": "alcaitiff の Mystic XXX",
+      "files": [
+        "Mystic_FL2VA_v4.safetensors",
+        "MysticXXX_MMH3-V5.safetensors"
+      ],
+      "note": "同じモデル 2856467 の v4.0 と v5.0"
+    },
+    {
+      "type": "対象A内",
+      "topic": "kermitfrog1202 の手による女性オナニー",
+      "files": [
+        "Panties_v1.safetensors",
+        "MM-H3.-.Fingering.v4.safetensors"
+      ],
+      "note": "パンツの中でこする／指を挿入、どちらも手による女性オナニー"
+    },
+    {
+      "type": "対象A内",
+      "topic": "FourBunny の補完関係",
+      "files": [
+        "Motion_FL2VA_v2.safetensors",
+        "Ending_Reaction_Booster.safetensors"
+      ],
+      "note": "作者の説明: Motion Booster が行為の過程、Ending Reaction Booster が終わった後の余韻を担当"
+    },
+    {
+      "type": "対象A内",
+      "topic": "動きの速さスライダー（別作者）",
+      "files": [
+        "H3_speed_slider_1.1.safetensors",
+        "PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors"
+      ],
+      "note": "どちらも強度の符号で速さを変えるスライダー"
+    },
+    {
+      "type": "対象A内",
+      "topic": "指挿入・オナニー系（別作者）",
+      "files": [
+        "Finger_BEAN_v1.safetensors",
+        "Finger_Insert_3323149.safetensors",
+        "MM-H3.-.Fingering.v4.safetensors",
+        "Orgasm_Masturbate_v1.4.safetensors",
+        "Panties_v1.safetensors",
+        "Squirt_HM_v2.safetensors.safetensors"
+      ],
+      "note": "女性の指・手によるオナニー動作"
+    },
+    {
+      "type": "対象A内",
+      "topic": "ディルド（別作者）",
+      "files": [
+        "h3_base_dildo_v1.0_9250.safetensors",
+        "MM-H3.2520-.2520Dildo.2520Ride.safetensors"
+      ],
+      "note": "どちらもディルドが出入りする動作（Generation3dX は吸盤ディルドに乗る動きを含み、kermitfrog1202 はディルドにまたがって上下）"
+    },
+    {
+      "type": "対象A内",
+      "topic": "フェラ・ディープスロート（別作者）",
+      "files": [
+        "BJ_v3.safetensors",
+        "deepthroat_v02.safetensors",
+        "Deepthroat_Ultimate_v1.safetensors"
+      ],
+      "note": "口の動作系"
+    }
+  ],
+  "unknown": [
+    {
+      "filename": "female_masturbation_e995_r8.safetensors",
+      "group": "tenstrip_eros",
+      "reason": "モデルカード・コミット履歴・Discussions のどこにも、このファイルの説明・元LoRA・作者・強度・トリガーの記載がない。名前からは推測しない",
+      "searched": [
+        "HFモデルカード（README.md）",
+        "HFコミット履歴（『Upload female_masturbation_e995_r8.safetensors』、メッセージ空）",
+        "HF Discussions #1〜#4",
+        "HF Files（ファイルの存在とLFS sha256のみ）"
+      ]
+    }
+  ]
+}

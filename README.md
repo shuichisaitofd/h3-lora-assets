@@ -6,7 +6,7 @@ H3 Mobile用LoRAの非公開保管場所です。
 
 ## LoRA一覧 (h3-loras-v1)
 
-機械可読版は [loras.json](loras.json)。出典はSHA256でCivitai / CivArchiveから照合。base model: すべて MiniMax H3（Eros_*.safetensors の8件は Eros / Sulphur3 マージモデル向けの TenStrip 製 MLP パッチLoRAで、出典は Hugging Face。HFのLFS sha256 で照合）。トリガー・強度・例文は各ファイルのハッシュに一致する modelVersionId の記載とそのバージョンのサンプルのみで確認（2026-10-31）。「—」は配布元に記載なし。
+機械可読版は [loras.json](loras.json)（各LoRAの説明書は [lora-guide.json](lora-guide.json)、下の「説明書」節）。出典はSHA256でCivitai / CivArchiveから照合。base model: すべて MiniMax H3（Eros_*.safetensors の8件は Eros / Sulphur3 マージモデル向けの TenStrip 製 MLP パッチLoRAで、出典は Hugging Face。HFのLFS sha256 で照合）。トリガー・強度・例文は各ファイルのハッシュに一致する modelVersionId の記載とそのバージョンのサンプルのみで確認（2026-10-31）。「—」は配布元に記載なし。
 
 | File | Triggers | 必須 | Strength (rec / range) | 発火のさせ方 | Source |
 |---|---|---|---|---|---|
@@ -51,6 +51,8 @@ H3 Mobile用LoRAの非公開保管場所です。
 | `Eros_SilverAnel_Warmup.safetensors` | — | No | — / 0.6–1.0 | トリガー記載なし。アナル挿入の動作を自然文で記述 | [Eros Silver Anel Warmup (silver_anel_warmup_mlp_e995_r8)](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/silver_anel_warmup_mlp_e995_r8.safetensors) |
 | `Eros_SlopBounce.safetensors` | — | No | — / 0.3–1.0 | トリガー記載なし。揺れ・バウンドの動作を具体的に書く（服は明記） | [Eros Slop Bounce (slop_bounce_e995_r8)](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/blob/main/slop_bounce_e995_r8.safetensors) |
 | `PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors` | `the person moves at fast speed, performing the action quickly and energetically. fast motion.`<br>`the person moves at slow speed, performing the action slowly and deliberately. slow motion.` | No | — / -5–5 | トリガー不要。強度の符号で速度を指定（＋で速く、−で遅く、範囲 ±5）。任意でトリガー文を添える | [PornMaster MMH3 Fast Motion Slider V1](https://civarchive.com/models/2948513?modelVersionId=3339145) |
+| `h3_base_dildo_v1.0_9250.safetensors` | — | ? | 1.0 / — | トリガー語の記載なし（H3版に trainedWords なし）。ディルドが膣に出入りする動作を自然文で書く。10ErosMax と併用、強度1.0 | [v1.0-H3 Solo Dildo](https://civitai.com/models/1707303?modelVersionId=3378450) |
+| `MM-H3.2520-.2520Dildo.2520Ride.safetensors` | `She rides a dildo, moving her body up and down as the dildo slides in and out of her vagina.` | Yes | — / — | 作者記載のトリガー文をそのまま書き、視点（front / behind / high angle / low angle）を追加 | [Dildo Ride Minimax H3](https://civarchive.com/models/3000176?modelVersionId=3403118) |
 
 ## 使い方メモ
 
@@ -95,3 +97,86 @@ H3 Mobile用LoRAの非公開保管場所です。
 - **Eros_SilverAnel_Warmup.safetensors** — Eros Silver Anel Warmup (silver_anel_warmup_mlp_e995_r8)（TenStrip（元LoRA: Anel, silveroxides））。アナル挿入の対象指定とセックス補助（主に異性間）。強度は作者目安 0.6–1.0。ファイル名の warmup が元LoRAのどの版かは配布元に記載なし。TenStrip 公開の「energy downranked MLP-only extraction」版（元LoRAからMLP層だけを低ランクで抽出）。Eros / Sulphur3 のマージ・調整モデルに重ねて使う前提で、すでに解剖・ヌード・一般的な動きを持つモデルへの『補強・修正役』として働く（通常のフルLoRAを重ねると、ぼやけ・格子状・プロンプト無視が出やすいため）。
 - **Eros_SlopBounce.safetensors** — Eros Slop Bounce (slop_bounce_e995_r8)（TenStrip（元LoRA: slop bounce MiniMax H3 LoRa, bhopping））。Wan2.2／3D風のゆっくりした揺れ・バウンド。強度は作者目安 0.3–1.0。元LoRAの説明: 'shakes her hips side to side causing her breasts to bounce, shake, jiggle and sway' のように書く。服が消える場合は服を明記。TenStrip 公開の「energy downranked MLP-only extraction」版（元LoRAからMLP層だけを低ランクで抽出）。Eros / Sulphur3 のマージ・調整モデルに重ねて使う前提で、すでに解剖・ヌード・一般的な動きを持つモデルへの『補強・修正役』として働く（通常のフルLoRAを重ねると、ぼやけ・格子状・プロンプト無視が出やすいため）。
 - **PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors** — 動きの速さスライダーLoRA（PornMaster MMH3 Fast Motion Slider V1、作者 iamddtla）。H3 に内蔵の fast / slow motion をより極端にするもので、新しい概念は追加しない。LoRA強度のプラスで動作が速く、マイナスで遅くなる。作者の範囲は +5〜−5（±5を超えると速すぎ／遅すぎになる）。トリガー語は不要（作者）。任意で、プラス強度のとき 'the person moves at fast speed, performing the action quickly and energetically. fast motion.'、マイナス強度のとき 'the person moves at slow speed, performing the action slowly and deliberately. slow motion.' を入れられる。強度を変える場合は全編に効く（動画の途中だけ変えるのは不可。作者は分割生成を推奨）。同作者に V2（範囲 +10〜−10、ファイルが小さく背景への影響を減らした版、別ハッシュ）があるが、本リリースのファイルは V1（SHA256一致）。サンプル動画にプロンプトメタデータは無く、プロンプト例は作者のトリガー文のみ。既存の H3_speed_slider_1.1（FrogOnStilts）とは別の作者のスライダー。
+- **h3_base_dildo_v1.0_9250.safetensors** — ディルドが膣に出入りする動きを出すLoRA（Solo Dildo の MiniMax H3 版 v1.0、作者 Generation3dX）。H3ベース(Int8 convrot)に ai-toolkit で学習。ステップ0–3000: 仰向けでおもちゃを挿入した実写の女性31本(5秒)、3000–6000: 横向き(後ろから)24本、6000–9250: 吸盤ディルドの上で上下に跳ねる48本。作者は TenStrip の 10ErosMax との併用を強く推奨（H3ベースでも使えるが、H3は陰唇・膣の広がりをほぼ理解しておらずLoRAだけでは補えない。10Eros単体ではこの動作が苦手で、10Eros＋本LoRAが最良）。FL2VA と Ref2VA の両方で動作（10Erosはハイブリッド）。2人が映るカットはH3では緻密な構造のプロンプトが必要（作者の作例を参照）。同じモデルページに LTX 版・Wan2.2 版もあるが別ファイル（本ファイルは H3 版 v1.0、9250ステップ）。H3版に trainedWords は無い。サンプル動画にプロンプトのメタデータは無い。
+- **MM-H3.2520-.2520Dildo.2520Ride.safetensors** — 女性がディルドにまたがり、体を上下させてディルドが膣に出入りする動作のLoRA（作者 kermitfrog1202）。作者記載のトリガー文を書き、視点は 'viewed from the front' / 'viewed from behind' / 'viewed from a high angle' / 'viewed from a low angle' のいずれかを加えて指定する。作者は自作の Free Pussy LoRA との併用を推奨。利用者コメント: Ref2V でも動く（強度は下げた方がよい。ディルド等の物体を参照画像に足せる）。推奨強度は配布元に記載なし。サンプルにプロンプトのメタデータは無い。元作者はCivitaiでBAN済みで、CivArchive経由で確認（SHA256一致）。
+
+## 説明書（lora-guide.json）
+
+[lora-guide.json](lora-guide.json) は、MiniMax H3 用LoRA 61本の説明書です（機械可読。2026-12-05 作成）。上の一覧（loras.json）がリリースのファイルを検証済みの情報で記録したものに対し、こちらは対象を広げ、**使い方・発火条件・作者と配布元のURL・プロンプト例・内容が重なるLoRA**までまとめています。
+
+- **中身**：各LoRAの 説明（日本語40〜60字）、使い方（併用の推奨・注意点・プロンプトの書き方）、トリガー（語・必須かどうか・発火条件）、作者推奨の強さ、作者と作者ページ、公式URL、根拠URL、プロンプト例、重なるLoRA。末尾に「重なり」一覧と「不明」一覧があります。
+- **group**：`personal` = 個人で集めたLoRA 40本（リリース内は35本）、`tenstrip_eros` = TenStrip さんの Eros 専用パッチLoRA一式 21本（リリース内は8本）。
+- **対象B（tenstrip_eros）は Eros / Sulphur3 専用**です。通常の MiniMax H3 に重ねる用ではなく、Eros / Sulphur3 系のマージ・調整モデルに重ねる補強用です（元LoRAからMLP層だけを低ランクで抽出したもの。[配布元](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches)のモデルカードより）。リリースにあるのは `Eros_*.safetensors` の8本で、JSONの `filename` は Hugging Face 上の名前、`release_filename` がリリース上の名前です。
+- **確度の意味**：**確実** = ハッシュ一致など、ファイルと出典ページの対応が確認できたもの。**推定** = 名前や作者シリーズで出典ページを特定したが、ハッシュ照合はできていないもの。**不明** = 根拠なし。今回は 確実 57、推定 3、不明 1 です。
+- 数値・作者名・トリガーは出典に書かれているものだけを載せ、書かれていないものは「記載なし」や null にしています。サンプル動画のメタデータにある強度は、作者の推奨ではないため `note` に参考として書いています。
+
+### 個人LoRA（personal）
+
+| ファイル名 | 説明 | トリガー | 強さ | 公式リンク | 確度 |
+|---|---|---|---|---|---|
+| `BJ_v3.safetensors` | フェラ（口淫）の動作を出すLoRA。T2V学習だがRef2Vでも動く報告あり。強度1.0が作者の目安。 | `bl0w_j0b`（必須） | 1.0 | [CivArchive](https://civarchive.com/models/2845331?modelVersionId=3285598) | 確実 |
+| `deepthroat_v02.safetensors` | 映像と音声を同時に作るディープスロート用。15秒まで動作が続き、MMF/FFMにも対応する。 | 不要 | 記載なし | [Civitai](https://civitai.com/models/2476698?modelVersionId=3226989) | 確実 |
+| `Finger_BEAN_v1.safetensors` | 指を挿入する女性オナニーを音声付きで出す。手が触れていない最初のフレームからでも始められる。 | `BEANFLK`（必須） | 0.4 | [Civitai](https://civitai.com/models/2829335?modelVersionId=3267091) | 確実 |
+| `HMCumshot_V2.safetensors` | 射精シーン用のアクションLoRAのV2。学習データを増やし対応する体位が増えた。女性視点は弱い。 | `cumshot`（任意） | 記載なし | [Civitai](https://civitai.com/models/2857340?modelVersionId=3441237) | 確実 |
+| `Motion_FL2VA_v2.safetensors` | 動きを速く強くするモーションブースター（実写版V0.2）。リズム・接触・反動・音を強める。 | `dynv2`（必須） | 0.7（0.6〜0.8） | [Civitai](https://civitai.com/models/2840146?modelVersionId=3228867) | 確実 |
+| `Mystic_FL2VA_v4.safetensors` | リアル系の汎用NSFW（v4.0、FL2VA）。特定の行為に限らずリアルな性描写全般を強める。 | 不要 | 1.0（0.2〜1.0） | [Civitai](https://civitai.com/models/2856467?modelVersionId=3266628) | 確実 |
+| `Nipple_v2.safetensors` | 乳首を指先で弾く・つまむ動作を出す。吸う動作は不安定なので吸う系LoRAとの併用が推奨。 | 不要 | 1.0 | [Civitai](https://civitai.com/models/2888071?modelVersionId=3295051) | 確実 |
+| `Orgasm_Masturbate_v1.4.safetensors` | 女性オナニーと絶頂時の収縮を出す。電マ・マッサージガン・手を使った流れを順に書く。 | `she is sitting with open legs while masturbating with a wand…`, `her pussy and anus to have strong orgasmic contractions visi…`, `She has an orgasm that causes her to ...`, `she falls back into a relaxed state, audibly catching her br…`（必須） | 記載なし | [Civitai](https://civitai.com/models/2926109?modelVersionId=3311155) | 確実 |
+| `Panties_v1.safetensors` | パンツの中に手を入れて女性器をこするオナニーの動作を出す。トリガー文を3種類使い分ける。 | `She has her hand in her panties.`, `She slides her hand in her panties.`, `She rubs her vagina.`（必須） | 記載なし | [CivArchive](https://civarchive.com/models/2839440?modelVersionId=3205014) | 確実 |
+| `Passionate_Kiss.safetensors` | 情熱的なキスの動作を出す。男女・女女は強度1.0、男男は約0.7が作者の目安になっている。 | `They kiss passionately.`（必須） | 1.0（0.7〜1.0） | [CivArchive](https://civarchive.com/models/2908508?modelVersionId=3289478) | 確実 |
+| `Penis_HM_v2.safetensors` | 男性器の形を補正する解剖学LoRA（v2）。正面・後ろ・横の向きを明記し、中〜大サイズ向き。 | `HMPenis`, `penis`（必須） | 記載なし | [Civitai](https://civitai.com/models/2849923?modelVersionId=3247473) | 確実 |
+| `Pussy_HM_v1.safetensors` | 女性器の見た目を補正するLoRA（V1、静止画で学習）。剃毛・有毛・肛門にも対応する。 | `pussy`（要否は不明） | 1.0 | [Civitai](https://civitai.com/models/2846342?modelVersionId=3252213) | 確実 |
+| `Squirt_HM_v2.safetensors.safetensors` | 女性オナニーと潮吹きを出す実験的なv2.0。Turbo LoRAとHMPussyの併用がほぼ必須。 | 不要 | 記載なし | [Civitai](https://civitai.com/models/2893742?modelVersionId=3310312) | 確実 |
+| `MM-H3.-.Fingering.v4.safetensors` | 2本の指を膣に出し入れする指挿入オナニーを出す（v4）。トリガー文をそのまま書いて使う。 | `She slides two fingers into her vagina. She moves her finger…`（必須） | 記載なし | [CivArchive](https://civarchive.com/models/2923170?modelVersionId=3342915) | 確実 |
+| `Cumshot_HM_v1.safetensors` | 射精シーン用アクションLoRAの旧版v1.0。精液の質感描写が効き、HMPenis/HMPussy併用が前提。 | 不要 | 0.7（0.7〜0.9） | [Civitai](https://civitai.com/models/2857340?modelVersionId=3329529) | 確実 |
+| `Deepthroat_Ultimate_v1.safetensors` | 喉の奥まで咥えるディープスロートと、裏筋を舐める版をまとめたLoRA。動作を書けば発火する。 | 不要 | 記載なし | [Civitai](https://civitai.com/models/2904180?modelVersionId=3284171) | 確実 |
+| `Finger_Insert_3323149.safetensors` | 指を挿入するオナニー（Perfect Fingering v1.0）。潮吹きの描写を任意で加えることもできる。 | `sensual_fingering`（必須） | 記載なし | [Civitai](https://civitai.com/models/2935787?modelVersionId=3323149) | 確実 |
+| `JerkOff_H3.safetensors` | 男性器を手でしごく手コキ・オナニーの動作を出す。作者はペニスLoRAとの併用を勧めている。 | `[He/She] is jerking off.`（必須） | 記載なし | [CivArchive](https://civarchive.com/models/2933701?modelVersionId=3320556) | 確実 |
+| `M3_Unlocked_v2.safetensors` | H3全体のNSFW表現を解放・強化する汎用LoRA。nudeやnakedなどの語を被写体の記述に混ぜる。 | `nude`, `topless`, `bare breasts`, `naked`, `completely unclothed`（任意） | 0.5（0.3〜1.0） | [Civitai](https://civitai.com/models/2925727?modelVersionId=3310653) | 確実 |
+| `HMNSFW-AIO-V2.5.safetensors` | 散文のプロンプトから音声と動きの付いたセックスシーンを作る汎用AIO版V2.5。I2Vで特に良好。 | 不要 | 0.5〜0.9 | [Civitai](https://civitai.com/models/2834417?modelVersionId=3268303) | 確実 |
+| `breastplayjiggle_h3_v2.safetensors` | 胸を揉む・吸うなどの胸への愛撫を出すv2.0。揺れより愛撫重視で、舐める動作は不安定。 | 不要 | 記載なし | [Civitai](https://civitai.com/models/2856004?modelVersionId=3278283) | 確実 |
+| `minimax-timefreeze_000003020.safetensors` | 時間停止の演出を強める実験版。15秒動画151本で学習。性器描写は弱く他LoRAとの併用が推奨。 | `A fifteen-second photoreal time freeze video.`（要否は不明） | 記載なし | [Civitai](https://civitai.com/models/2437696?modelVersionId=3383271) | 確実 |
+| `cxy_kiss_lora_h3_v02_step1200.safetensors` | キスの動作を出すV0.2ベータの1200ステップ版。舌の動きを改善したが、まだ硬さが残る。 | 不要 | 0.5〜1.0 | [CivArchive](https://civarchive.com/models/2842199?modelVersionId=3410507) | 確実 |
+| `MysticXXX_MMH3-V5.safetensors` | リアル系の汎用NSFWに音声を加えたv5.0。参照画像から作るREF2VAにも対応した。 | 不要 | 0.2〜1.0 | [Civitai](https://civitai.com/models/2856467?modelVersionId=3416478) | 確実 |
+| `cxy_kiss_v3_000002200.safetensors` | キス動作LoRAのV0.3（2200ステップ版）。約300本の動画で学習し、キスの動きと連続性を改善。 | 不要 | 0.5〜1.0 | [CivArchive](https://civarchive.com/models/2842199?modelVersionId=3424427) | 確実 |
+| `h3-nipplesuck-step00007000-k3nk.safetensors` | 自分の乳首を持ち上げて自分で吸う動作を出すv0.1。作者サンプルは動作を書くだけで発火。 | `n1ppl3suck1ng`（任意） | 記載なし | [Civitai](https://civitai.com/models/2984096?modelVersionId=3383093) | 確実 |
+| `minimax-jav-voice.safetensors` | 映像ではなく音声だけに効く、日本語の喘ぎ声LoRA。セリフも日本語で書くのが前提。 | `jpnMoans`（必須） | 記載なし | [Civitai](https://civitai.com/models/2902825?modelVersionId=3282509) | 確実 |
+| `HMPussyV2.safetensors` | 女性器と肛門の見た目を補正するV2。指で広げる・見せる動作で学習し、prunedモデル基準で再学習。 | `Pussy`, `vagina`, `anus`（要否は不明） | 記載なし | [Civitai](https://civitai.com/models/2846342?modelVersionId=3436891) | 確実 |
+| `Rough.Sex.safetensors` | 3D/CGI風の激しく速いピストンのセックスを出す。trainedWordsの長文をプロンプト先頭に置く。 | `This is a cgi video depicting a rough, intense, penetrative …`（必須） | 記載なし | [Civitai](https://civitai.com/models/1332917?modelVersionId=3402996) | 確実 |
+| `H3_speed_slider_1.1.safetensors` | 動きの速さを変えるスライダー。強度マイナスで遅く、プラスで速くなる。他LoRA併用で弱まることも。 | `slow`, `fast`（任意） | −8〜8 | [Civitai](https://civitai.com/models/2951265?modelVersionId=3342524) | 確実 |
+| `HMNSFW-Extreme-Realism.safetensors` | 散文のプロンプトから音声と動きの付いたリアルなセックスを作る汎用AIOのV3。V2.5の後継。 | 不要 | 0.6〜1.0 | [Civitai](https://civitai.com/models/2834417?modelVersionId=3446189) | 確実 |
+| `h3-cunnilingus-step16000-k3nk-r16-k3nk.safetensors` | クンニリングス（女性器を舐める）を映像と音声で出す。T2V・I2V・REF2VAのプロンプト例がある。 | `cunn1l1ngu5`（任意） | 記載なし | [Civitai](https://civitai.com/models/3013815?modelVersionId=3420786) | 確実 |
+| `cxy_kiss_v03_000002000.safetensors` | キス動作LoRAのV0.3（2000ステップ版）。口の接触と連続性を改善したが、舌の硬さが残る。 | 不要 | 0.5〜1.0 | [CivArchive](https://civarchive.com/models/2842199?modelVersionId=3424427) | 確実 |
+| `analMinimax_v1.safetensors` | アナルセックスを主観（POV）視点で出すLoRA。作者の説明は「Anal pov lora」の一文のみ。 | 不要 | 記載なし | [Civitai](https://civitai.com/models/3031553?modelVersionId=3443995) | 確実 |
+| `H3_VBVR_Pro-V2.safetensors` | 画風を変えずに、指示への従い方と動きのつながりを良くする推論LoRA。モーションLoRAと併用可。 | 不要 | 1.0 | [Civitai](https://civitai.com/models/2497207?modelVersionId=3449495) | 確実 |
+| `Cinema-MH3-V02_000010000.safetensors` | 画角・レンズ・照明・フィルム感を強める映画風スタイルLoRA。動きや人物はプロンプトで指定。 | `ASTROCINEMAV01K2T`（必須） | 記載なし | [Civitai](https://civitai.com/models/2849726?modelVersionId=3278719) | 確実 |
+| `PornMaster_MMH3_Fast_motion_slider_V1_000000060.safetensors` | 動きの速さのスライダー。プラスで速く、マイナスで遅い。H3内蔵の速さ表現を極端にする。 | `the person moves at fast speed, performing the action quickl…`, `the person moves at slow speed, performing the action slowly…`（任意） | −5〜5 | [Civitai](https://civitai.com/models/2948513?modelVersionId=3339145) | 確実 |
+| `h3_base_dildo_v1.0_9250.safetensors` | ディルドが膣に出入りする動きを出す。仰向け・横向き・吸盤ディルドに乗る姿勢で学習した。 | 記載なし | 1.0 | [Civitai](https://civitai.com/models/1707303?modelVersionId=3378450) | 確実 |
+| `MM-H3.2520-.2520Dildo.2520Ride.safetensors` | 女性がディルドにまたがり、体を上下させて出し入れする動作を出す。前後や高低の視点を指定できる。 | `She rides a dildo, moving her body up and down as the dildo …`（必須） | 記載なし | [CivArchive](https://civarchive.com/models/3000176?modelVersionId=3403118) | 確実 |
+| `Ending_Reaction_Booster.safetensors` | 行為の後の余韻を出す。絶頂後に太もも・腰が細かく震え、背中を反らす反応と表情を作る。 | `endbody1`, `endface1`（必須） | 0.85 | [Civitai](https://civitai.com/models/2867574?modelVersionId=3239680) | 推定 |
+
+### Eros 専用パッチLoRA（tenstrip_eros、Eros / Sulphur3 専用）
+
+| ファイル名 | 説明 | トリガー | 強さ | 公式リンク | 確度 |
+|---|---|---|---|---|---|
+| `NSFWunlocked3_e995_r12.safetensors` | モデルの性描写全般をさらに強める汎用版。挿入・抜去や音声など複雑な場面に役立つ。 | 記載なし | 0.4〜0.8 | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2925727/minimax-h3-nsfw-unlocked) | 確実 |
+| `VBVR_e995_r48.safetensors` | 主にNSFW向けの推論LoRAの抽出版。3D/アニメ調の動きを強め、1.0を大きく超えて使う。 | 記載なし | 1.0超〜約2.0 | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2497207?modelVersionId=3449495) | 確実 |
+| `animeNSFW_e995_r8.safetensors` | アニメ・エロアニメ調の絵柄、音、動きをI2Vで補強する。プロンプトと入力画像と合わせて使う。 | 不要 | 0.7〜1.0+ | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2861135?modelVersionId=3386948) | 確実 |
+| `ass_jiggle_e995_r13.safetensors` | 後背位で後ろから打ちつける動きと音、衝撃でお尻が揺れる様子を出す。3D寄りの動きになる。 | 不要 | 0.4〜1.0 | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2880033) | 確実 |
+| `breastplay_e995_r8.safetensors` | プロンプトに合わせ、手で胸を揉む動きを弱〜強の範囲で細かくする。元はBreast Play v2。 | 記載なし | 0.4〜1.0以上 | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2856004?modelVersionId=3278283) | 確実 |
+| `cum_merge_e995_r8.safetensors` | Furry CumshotとHMCumshot v2を混ぜ、射精の勢い・見た目・付着を補強する。行き先は要記述。 | 不要 | 記載なし | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2854342?modelVersionId=3242952) | 確実 |
+| `female_masturbation_e995_r8.safetensors` | 不明（モデルカードに説明なし。アップロードのコミットにも説明なし） | 記載なし | 記載なし | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) | 不明 |
+| `final_cut_e995_r6.safetensors` | 大量のポルノで学習した汎用LoRAの抽出版。性行為の動き・効果音・喘ぎ声を強め、動きを増やす。 | 不要 | 0.2〜1.0 | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2970219?modelVersionId=3365799) | 確実 |
+| `lactation-minimax_h3-v1.e02850_rank6.safetensors` | 母乳が滴る・噴き出す描写を出す。噴出はかなり強めで、結果はほぼプロンプトの書き方次第。 | `lactating`（要否は不明） | 記載なし | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/3043582?modelVersionId=3459759) | 確実 |
+| `missionary_e995_r8.safetensors` | 正常位を出す。S3やv1でも出せるが、全身が映る構図や特定の姿勢でより強く固定できる。 | `missionary_renderoverse`（要否は不明） | 記載なし | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/3071886?modelVersionId=3499342) | 確実 |
+| `motion_booster_v2_mlp_e995_r8.safetensors` | 動き全体の強さのスライダー。−2でゆっくり、+2で非常に激しくなる。作者は最も有用と評価。 | 不要 | 0.5〜1.0+ | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2840146?modelVersionId=3228867) | 確実 |
+| `plora_mlp_e995_r4.safetensors` | ペニスと睾丸を正面（下側）から見た描写を補助する。元はmisterxrexのPenis Lora。 | 不要 | 0.7〜1.0+ | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2895526?modelVersionId=3273413) | 推定 |
+| `silver_anel_warmup_mlp_e995_r8.safetensors` | アナル挿入の狙いとセックスの動きを補助する。主に男女向け。元はsilveroxidesのAnel。 | 不要 | 0.6〜1.0 | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://huggingface.co/silveroxides/mmh3-anel-lora) | 確実 |
+| `skinny-fat_slider_e995_r10.safetensors` | 体型を変えるスライダー。−5でとても細く、+5で太くなる。T2VやI2Vで体型を大きく変える。 | 記載なし | −5〜+5 | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://huggingface.co/Playtime-AI/MM-H3-Skinny_Fat_Slider) | 確実 |
+| `slop_bounce_e995_r8.safetensors` | Wan2.2や3D風の、ゆっくり弾む揺れの動きを出す。元LoRAは腰を振って胸を揺らす書き方の例。 | 不要 | 0.3〜1.0 | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2876282) | 確実 |
+| `slop_twerk_e995_r8.safetensors` | Slop Bounceと同系統で、お尻の肉の揺れに効く。1.5前後で極端になるスライダーとしても使える。 | 記載なし | 0.5〜2.0以上 | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2885070) | 確実 |
+| `smooth_slowmotion_e995_r8.safetensors` | 1人のゆっくりした見せ方やダンス向け。大げさな動きを抑え、プロンプトや音声も変える。 | 記載なし | 0.4〜1.0以上 | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2985070?modelVersionId=3384273) | 推定 |
+| `synth_pussy_e995_r8.safetensors` | 女性器の形をしっかり補正し、肛門の描写も細かくする。AI画像で学習し、その画風が出る。 | 記載なし | 記載なし | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2509189) | 確実 |
+| `throatfuck_e995_r11.safetensors` | イラマチオの音を主に補助し、動きも出す。強度1.0では音が強すぎ、ずれることがある。 | 記載なし | 0.5〜0.8 | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/3055636?modelVersionId=3475834) | 確実 |
+| `titfuck101_e995_r8.safetensors` | パイズリの動きを補強する。普通に書くとペニスが胸に突き刺さってしまう失敗を直す。 | 記載なし | 記載なし | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/3034804) | 確実 |
+| `tongue_kiss_merge_e995_r8.safetensors` | 3つのキスLoRAを混ぜたもの。プロンプトに沿って、濃厚なキスの動きと音を強く変える。 | `kiss_tg`, `kiss_tongue_roll`（要否は不明） | 0.2〜1.0 | [HF](https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches) / [元LoRA](https://civitai.com/models/2914094?modelVersionId=3296582) | 確実 |
